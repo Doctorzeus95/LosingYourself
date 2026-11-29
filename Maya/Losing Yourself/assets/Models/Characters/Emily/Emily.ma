@@ -1,9 +1,9 @@
 //Maya ASCII 2026 scene
 //Name: Emily.ma
-//Last modified: Thu, Nov 19, 2026 05:59:37 PM
+//Last modified: Sun, Nov 29, 2026 04:18:36 PM
 //Codeset: 1252
-file -rdi 1 -ns "BaseChar2" -rfn "BaseChar2RN" -op "v=0;" -typ "mayaAscii" "D:/Schoolwork/GAMES3660/LosingYourself/Maya/Models/Characters/Base/BaseChar2.ma";
-file -r -ns "BaseChar2" -dr 1 -rfn "BaseChar2RN" -op "v=0;" -typ "mayaAscii" "D:/Schoolwork/GAMES3660/LosingYourself/Maya/Models/Characters/Base/BaseChar2.ma";
+file -rdi 1 -ns "BaseChar2" -rfn "BaseChar2RN" -op "v=0;" -typ "mayaAscii" "D:/Schoolwork/GAMES3660/LosingYourself/Maya/Losing Yourself//assets/Models/Characters/Base/BaseChar2.ma";
+file -r -ns "BaseChar2" -dr 1 -rfn "BaseChar2RN" -op "v=0;" -typ "mayaAscii" "D:/Schoolwork/GAMES3660/LosingYourself/Maya/Losing Yourself//assets/Models/Characters/Base/BaseChar2.ma";
 requires maya "2026";
 requires "stereoCamera" "10.0";
 requires -nodeType "aiOptions" -nodeType "aiAOVDriver" -nodeType "aiAOVFilter" -nodeType "aiImagerDenoiserOidn"
@@ -14,12 +14,12 @@ fileInfo "product" "Maya 2026";
 fileInfo "version" "2026";
 fileInfo "cutIdentifier" "202510291147-60ec9eda33";
 fileInfo "osv" "Windows 11 Pro v2009 (Build: 26200)";
-fileInfo "UUID" "7A18BE18-452B-DA4A-2768-228CB74FB49A";
+fileInfo "UUID" "3F7CE03F-4AC2-1A27-EC01-F681FCC2FC62";
 createNode transform -s -n "persp";
 	rename -uid "E06E3B13-4660-EEB8-859C-188C9E0028DB";
 	setAttr ".v" no;
-	setAttr ".t" -type "double3" 21.814195105850462 180.16596854223351 179.01867488492658 ;
-	setAttr ".r" -type "double3" -20.138352729603554 9.800000000000292 8.0691323013502502e-16 ;
+	setAttr ".t" -type "double3" 42.879543026911527 175.61584372581271 175.96259581006822 ;
+	setAttr ".r" -type "double3" -18.938352729603583 15.400000000000318 0 ;
 createNode camera -s -n "perspShape" -p "persp";
 	rename -uid "C649B645-4C9F-AA99-8D27-38AC36581DB6";
 	setAttr -k off ".v" no;
@@ -82,20 +82,20 @@ createNode camera -s -n "sideShape" -p "side";
 createNode transform -n "Emily";
 	rename -uid "548F9723-408D-5A47-66F6-0A89D610E28E";
 createNode lightLinker -s -n "lightLinker1";
-	rename -uid "56D72A8C-49FE-D9E6-4955-27BD98777CF2";
+	rename -uid "12FF9BB6-480F-FC00-7752-46BBB8B0D30F";
 	setAttr -s 5 ".lnk";
 	setAttr -s 5 ".slnk";
 createNode shapeEditorManager -n "shapeEditorManager";
-	rename -uid "1F7CE67E-4476-9F6D-78B8-3481EC87658E";
+	rename -uid "4675910E-4498-DD5C-38E7-C3983D401F06";
 createNode poseInterpolatorManager -n "poseInterpolatorManager";
-	rename -uid "7715E27A-4A41-08FB-D994-B28CF3582C1D";
+	rename -uid "695ADE0E-46F0-64BC-4B8B-EAB2525F2A95";
 createNode displayLayerManager -n "layerManager";
-	rename -uid "2FBC46B8-42D0-126F-8ABC-688518C455C8";
+	rename -uid "8DC694ED-4EB9-4984-D9E1-43AA1EA5DA7C";
 createNode displayLayer -n "defaultLayer";
 	rename -uid "D245804E-4BEF-FB07-7751-A986E453886B";
 	setAttr ".ufem" -type "stringArray" 0  ;
 createNode renderLayerManager -n "renderLayerManager";
-	rename -uid "7C7C8098-4051-F8CD-DA33-89AD4A07FDE9";
+	rename -uid "D17BD487-4AA7-0E88-42C1-DF84F5A0971E";
 createNode renderLayer -n "defaultRenderLayer";
 	rename -uid "5B563E89-4756-2032-9E49-0BAE8810AE5D";
 	setAttr ".g" yes;
