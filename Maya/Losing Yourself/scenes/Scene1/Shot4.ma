@@ -1,18 +1,18 @@
 //Maya ASCII 2026 scene
 //Name: Shot4.ma
-//Last modified: Thu, Nov 19, 2026 06:13:28 PM
+//Last modified: Sun, Nov 29, 2026 09:45:40 PM
 //Codeset: 1252
 file -rdi 1 -ns "RestaurantMap" -rfn "RestaurantMapRN" -op "v=0;" -typ "mayaAscii"
 		 "D:/Schoolwork/GAMES3660/LosingYourself/Maya/Losing Yourself//assets/Maps/Restaurant/RestaurantMap.ma";
 file -rdi 1 -ns "Faceless" -rfn "FacelessRN" -op "v=0;" -typ "mayaAscii" "D:/Schoolwork/GAMES3660/LosingYourself/Maya/Losing Yourself//assets/Models/Characters/Faceless/Faceless.ma";
 file -rdi 2 -ns "BaseChar2" -rfn "Faceless:BaseChar2RN" -op "v=0;" -typ "mayaAscii"
-		 "D:/Schoolwork/GAMES3660/LosingYourself/Maya/Models/Characters/Base/BaseChar2.ma";
+		 "D:/Schoolwork/GAMES3660/LosingYourself/Maya/Losing Yourself//assets/Models/Characters/Base/BaseChar2.ma";
 file -rdi 1 -ns "Emily" -rfn "EmilyRN" -op "v=0;" -typ "mayaAscii" "D:/Schoolwork/GAMES3660/LosingYourself/Maya/Losing Yourself//assets/Models/Characters/Emily/Emily.ma";
 file -rdi 2 -ns "BaseChar2" -rfn "Emily:BaseChar2RN" -op "v=0;" -typ "mayaAscii"
-		 "D:/Schoolwork/GAMES3660/LosingYourself/Maya/Models/Characters/Base/BaseChar2.ma";
+		 "D:/Schoolwork/GAMES3660/LosingYourself/Maya/Losing Yourself//assets/Models/Characters/Base/BaseChar2.ma";
 file -rdi 1 -ns "Jake" -rfn "JakeRN" -op "v=0;" -typ "mayaAscii" "D:/Schoolwork/GAMES3660/LosingYourself/Maya/Losing Yourself//assets/Models/Characters/Jake/Jake.ma";
 file -rdi 2 -ns "BaseChar2" -rfn "Jake:BaseChar2RN" -op "v=0;" -typ "mayaAscii"
-		 "D:/Schoolwork/GAMES3660/LosingYourself/Maya/Models/Characters/Base/BaseChar2.ma";
+		 "D:/Schoolwork/GAMES3660/LosingYourself/Maya/Losing Yourself//assets/Models/Characters/Base/BaseChar2.ma";
 file -r -ns "RestaurantMap" -dr 1 -rfn "RestaurantMapRN" -op "v=0;" -typ "mayaAscii"
 		 "D:/Schoolwork/GAMES3660/LosingYourself/Maya/Losing Yourself//assets/Maps/Restaurant/RestaurantMap.ma";
 file -r -ns "Faceless" -dr 1 -rfn "FacelessRN" -op "v=0;" -typ "mayaAscii" "D:/Schoolwork/GAMES3660/LosingYourself/Maya/Losing Yourself//assets/Models/Characters/Faceless/Faceless.ma";
@@ -20,6 +20,7 @@ file -r -ns "Emily" -dr 1 -rfn "EmilyRN" -op "v=0;" -typ "mayaAscii" "D:/Schoolw
 file -r -ns "Jake" -dr 1 -rfn "JakeRN" -op "v=0;" -typ "mayaAscii" "D:/Schoolwork/GAMES3660/LosingYourself/Maya/Losing Yourself//assets/Models/Characters/Jake/Jake.ma";
 requires maya "2026";
 requires "stereoCamera" "10.0";
+requires -nodeType "gameFbxExporter" "gameFbxExporter" "1.0";
 requires -nodeType "aiOptions" -nodeType "aiAOVDriver" -nodeType "aiAOVFilter" -nodeType "aiImagerDenoiserOidn"
 		 "mtoa" "5.5.4.2";
 currentUnit -l centimeter -a degree -t film;
@@ -28,7 +29,7 @@ fileInfo "product" "Maya 2026";
 fileInfo "version" "2026";
 fileInfo "cutIdentifier" "202510291147-60ec9eda33";
 fileInfo "osv" "Windows 11 Pro v2009 (Build: 26200)";
-fileInfo "UUID" "8E37B971-49C8-6469-BA53-F385618A5A56";
+fileInfo "UUID" "10D96521-46D7-7467-5D39-36B605E2E9BC";
 createNode transform -s -n "persp";
 	rename -uid "FEA0BBDE-4B4A-37E4-465B-2EB92DEFB844";
 	setAttr ".t" -type "double3" 376.76446198908457 192.1385215033921 278.82625027207905 ;
@@ -132,7 +133,7 @@ createNode imagePlane -n "imagePlaneShape1" -p "imagePlane1";
 	setAttr ".h" 10.799999999999999;
 	setAttr ".cs" -type "string" "sRGB Encoded Rec.709 (sRGB)";
 createNode fosterParent -n "JakeRNfosterParent1";
-	rename -uid "2BE62078-4CF6-7281-0106-0DAEB638A2E5";
+	rename -uid "196E815C-428C-798B-3CAB-F5A65F4697AF";
 createNode transform -n "Core" -p "JakeRNfosterParent1";
 	rename -uid "0AD19601-4D69-3513-A692-FCBD3CF99853";
 	setAttr ".t" -type "double3" -5.6843418860808015e-14 -14.718057829417411 -31.435942788315302 ;
@@ -1019,20 +1020,20 @@ createNode ikEffector -n "effector2" -p "IKElbowJoint_L";
 	setAttr ".t" -type "double3" -30.338399887085281 4.9311760028041517e-12 -2.630673051839949e-06 ;
 	setAttr ".hd" yes;
 createNode lightLinker -s -n "lightLinker1";
-	rename -uid "F35FED11-4B79-5736-52DE-86973796714C";
+	rename -uid "3AABFB83-434D-98D5-AACB-AD856881FFDF";
 	setAttr -s 28 ".lnk";
 	setAttr -s 28 ".slnk";
 createNode shapeEditorManager -n "shapeEditorManager";
-	rename -uid "B2AC94BE-4551-BF48-F85C-0FBFF19ED7CF";
+	rename -uid "190653D5-4EFE-E305-8D70-3182B04316A0";
 createNode poseInterpolatorManager -n "poseInterpolatorManager";
-	rename -uid "FAE06A24-413F-9CC2-DDC3-3385648C046B";
+	rename -uid "4D35AAA0-4E7F-E37A-8860-319DF0E394A3";
 createNode displayLayerManager -n "layerManager";
-	rename -uid "71C762FB-4179-41A3-D9AD-ADA02230F35E";
+	rename -uid "6F7BC6BE-4747-9988-14FA-44B0F662D0F3";
 createNode displayLayer -n "defaultLayer";
 	rename -uid "0347D686-4F46-F882-99A0-578008DFA0F4";
 	setAttr ".ufem" -type "stringArray" 0  ;
 createNode renderLayerManager -n "renderLayerManager";
-	rename -uid "6B1CE37C-4AC7-6B80-4A0D-47AD0194A0A5";
+	rename -uid "544A4F02-4D45-0ABB-96F2-B88B489CF3AD";
 createNode renderLayer -n "defaultRenderLayer";
 	rename -uid "5B0FA69A-43C5-D2D1-5D73-F7BB22012EBB";
 	setAttr ".g" yes;
@@ -4647,8 +4648,8 @@ createNode reference -n "FacelessRN";
 	rename -uid "DA9A602C-408E-D200-482F-59AF9AE40801";
 	setAttr ".ed" -type "dataReferenceEdits" 
 		"FacelessRN"
-		"Faceless:BaseChar2RN" 0
 		"FacelessRN" 0
+		"Faceless:BaseChar2RN" 0
 		"Faceless:BaseChar2RN" 24
 		2 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root" 
 		"translate" " -type \"double3\" 277.51891400383499331 0 117.55339678217751498"
@@ -8648,6 +8649,24 @@ createNode reference -n "EmilyRN";
 		"overrideColorA" " 1"
 		2 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:IKArm_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKShoulderJoint_L|Emily:BaseChar2:IKElbowJoint_L|Emily:BaseChar2:effector2" 
 		"blendIKWristJointL" " -k 1 0"
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_L|Emily:BaseChar2:IKKneeJoint_L|Emily:BaseChar2:IKAnkleJoint_L.translateX" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_L|Emily:BaseChar2:IKKneeJoint_L|Emily:BaseChar2:effector3.translateX" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_L|Emily:BaseChar2:IKKneeJoint_L|Emily:BaseChar2:IKAnkleJoint_L.translateY" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_L|Emily:BaseChar2:IKKneeJoint_L|Emily:BaseChar2:effector3.translateY" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_L|Emily:BaseChar2:IKKneeJoint_L|Emily:BaseChar2:IKAnkleJoint_L.translateZ" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_L|Emily:BaseChar2:IKKneeJoint_L|Emily:BaseChar2:effector3.translateZ" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:Head|Emily:BaseChar2:Head_parentConstraint1.constraintTranslateX" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:Head.translateX" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:Head|Emily:BaseChar2:Head_parentConstraint1.constraintTranslateY" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:Head.translateY" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:Head|Emily:BaseChar2:Head_parentConstraint1.constraintTranslateZ" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:Head.translateZ" 
+		""
 		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:IKArm_R|Emily:BaseChar2:Joints|Emily:BaseChar2:IKShoulderJoint_R|Emily:BaseChar2:IKElbowJoint_R|Emily:BaseChar2:IKWristJoint_R.translateX" 
 		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:IKArm_R|Emily:BaseChar2:Joints|Emily:BaseChar2:IKShoulderJoint_R|Emily:BaseChar2:IKElbowJoint_R|Emily:BaseChar2:effector1.translateX" 
 		""
@@ -8657,15 +8676,6 @@ createNode reference -n "EmilyRN";
 		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:IKArm_R|Emily:BaseChar2:Joints|Emily:BaseChar2:IKShoulderJoint_R|Emily:BaseChar2:IKElbowJoint_R|Emily:BaseChar2:IKWristJoint_R.translateZ" 
 		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:IKArm_R|Emily:BaseChar2:Joints|Emily:BaseChar2:IKShoulderJoint_R|Emily:BaseChar2:IKElbowJoint_R|Emily:BaseChar2:effector1.translateZ" 
 		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:IKArm_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKShoulderJoint_L|Emily:BaseChar2:IKElbowJoint_L|Emily:BaseChar2:IKWristJoint_L.translateX" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:IKArm_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKShoulderJoint_L|Emily:BaseChar2:IKElbowJoint_L|Emily:BaseChar2:effector2.translateX" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:IKArm_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKShoulderJoint_L|Emily:BaseChar2:IKElbowJoint_L|Emily:BaseChar2:IKWristJoint_L.translateY" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:IKArm_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKShoulderJoint_L|Emily:BaseChar2:IKElbowJoint_L|Emily:BaseChar2:effector2.translateY" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:IKArm_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKShoulderJoint_L|Emily:BaseChar2:IKElbowJoint_L|Emily:BaseChar2:IKWristJoint_L.translateZ" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:IKArm_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKShoulderJoint_L|Emily:BaseChar2:IKElbowJoint_L|Emily:BaseChar2:effector2.translateZ" 
-		""
 		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_L|Emily:BaseChar2:IKKneeJoint_L|Emily:BaseChar2:IKAnkleJoint_L|Emily:BaseChar2:IKAnkleJoint_L_orientConstraint1.constraintRotateX" 
 		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_L|Emily:BaseChar2:IKKneeJoint_L|Emily:BaseChar2:IKAnkleJoint_L.rotateX" 
 		""
@@ -8674,6 +8684,15 @@ createNode reference -n "EmilyRN";
 		""
 		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_L|Emily:BaseChar2:IKKneeJoint_L|Emily:BaseChar2:IKAnkleJoint_L|Emily:BaseChar2:IKAnkleJoint_L_orientConstraint1.constraintRotateZ" 
 		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_L|Emily:BaseChar2:IKKneeJoint_L|Emily:BaseChar2:IKAnkleJoint_L.rotateZ" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:IKArm_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKShoulderJoint_L|Emily:BaseChar2:IKElbowJoint_L|Emily:BaseChar2:IKWristJoint_L.translateX" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:IKArm_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKShoulderJoint_L|Emily:BaseChar2:IKElbowJoint_L|Emily:BaseChar2:effector2.translateX" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:IKArm_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKShoulderJoint_L|Emily:BaseChar2:IKElbowJoint_L|Emily:BaseChar2:IKWristJoint_L.translateY" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:IKArm_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKShoulderJoint_L|Emily:BaseChar2:IKElbowJoint_L|Emily:BaseChar2:effector2.translateY" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:IKArm_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKShoulderJoint_L|Emily:BaseChar2:IKElbowJoint_L|Emily:BaseChar2:IKWristJoint_L.translateZ" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:IKArm_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKShoulderJoint_L|Emily:BaseChar2:IKElbowJoint_L|Emily:BaseChar2:effector2.translateZ" 
 		""
 		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_R|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_R|Emily:BaseChar2:IKKneeJoint_R|Emily:BaseChar2:IKAnkleJoint_R.translateX" 
 		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_R|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_R|Emily:BaseChar2:IKKneeJoint_R|Emily:BaseChar2:effector4.translateX" 
@@ -8692,24 +8711,6 @@ createNode reference -n "EmilyRN";
 		""
 		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_R|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_R|Emily:BaseChar2:IKKneeJoint_R|Emily:BaseChar2:IKAnkleJoint_R|Emily:BaseChar2:IKAnkleJoint_R_orientConstraint1.constraintRotateZ" 
 		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_R|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_R|Emily:BaseChar2:IKKneeJoint_R|Emily:BaseChar2:IKAnkleJoint_R.rotateZ" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:Head|Emily:BaseChar2:Head_parentConstraint1.constraintTranslateX" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:Head.translateX" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:Head|Emily:BaseChar2:Head_parentConstraint1.constraintTranslateY" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:Head.translateY" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:Head|Emily:BaseChar2:Head_parentConstraint1.constraintTranslateZ" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:Head.translateZ" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_L|Emily:BaseChar2:IKKneeJoint_L|Emily:BaseChar2:IKAnkleJoint_L.translateX" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_L|Emily:BaseChar2:IKKneeJoint_L|Emily:BaseChar2:effector3.translateX" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_L|Emily:BaseChar2:IKKneeJoint_L|Emily:BaseChar2:IKAnkleJoint_L.translateY" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_L|Emily:BaseChar2:IKKneeJoint_L|Emily:BaseChar2:effector3.translateY" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_L|Emily:BaseChar2:IKKneeJoint_L|Emily:BaseChar2:IKAnkleJoint_L.translateZ" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_L|Emily:BaseChar2:IKKneeJoint_L|Emily:BaseChar2:effector3.translateZ" 
 		""
 		5 4 "EmilyRN" "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig.visibility" 
 		"EmilyRN.placeHolderList[1]" ""
@@ -13467,8 +13468,38 @@ createNode animCurveTU -n "Head_blendParent2";
 	setAttr ".wgt" no;
 	setAttr ".ktv[0]"  39 0;
 	setAttr ".kot[0]"  5;
+createNode gameFbxExporter -n "gameExporterPreset1";
+	rename -uid "E1139277-463E-5DBD-92D9-559FD8F766CD";
+	setAttr ".pn" -type "string" "Model Default";
+	setAttr ".ils" yes;
+	setAttr ".ebm" yes;
+	setAttr ".ich" yes;
+	setAttr ".inc" yes;
+	setAttr ".fv" -type "string" "FBX201800";
+createNode gameFbxExporter -n "gameExporterPreset2";
+	rename -uid "558F9092-44EF-A8D5-B7F1-ECA2050323BE";
+	setAttr ".pn" -type "string" "Anim Default";
+	setAttr ".ils" yes;
+	setAttr ".ilu" yes;
+	setAttr ".eti" 2;
+	setAttr ".ac[0].acn" -type "string" "em";
+	setAttr ".ac[0].ace" 127;
+	setAttr ".spt" 2;
+	setAttr ".ic" no;
+	setAttr ".ebm" yes;
+	setAttr ".fv" -type "string" "FBX201800";
+	setAttr ".exp" -type "string" "D:/Schoolwork/GAMES3660/LosingYourself/LosingMyselfUnreal/file_imports/Scene1";
+	setAttr ".exf" -type "string" "s1h4";
+createNode gameFbxExporter -n "gameExporterPreset3";
+	rename -uid "99BCACD2-45B1-FAF0-8AEC-62A4C8103AA2";
+	setAttr ".pn" -type "string" "TE Anim Default";
+	setAttr ".ils" yes;
+	setAttr ".eti" 3;
+	setAttr ".ebm" yes;
+	setAttr ".fv" -type "string" "FBX201800";
 select -ne :time1;
-	setAttr ".o" 0;
+	setAttr ".o" 11;
+	setAttr ".unw" 11;
 select -ne :hardwareRenderingGlobals;
 	setAttr ".otfna" -type "stringArray" 22 "NURBS Curves" "NURBS Surfaces" "Polygons" "Subdiv Surface" "Particles" "Particle Instance" "Fluids" "Strokes" "Image Planes" "UI" "Lights" "Cameras" "Locators" "Joints" "IK Handles" "Deformers" "Motion Trails" "Components" "Hair Systems" "Follicles" "Misc. UI" "Ornaments"  ;
 	setAttr ".otfva" -type "Int32Array" 22 0 1 1 1 1 1
