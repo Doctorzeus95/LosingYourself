@@ -1,0 +1,8 @@
+[30812:31096:1117/224711.600:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[30812:3404:1117/224712.208:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[30812:31096:1117/224712.498:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[30812:31096:1117/224720.066:ERROR:device_event_log_impl.cc(196)] [22:47:19.742] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[40012:40340:1117/224720.738:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-005328A390BB90C57E48EDB9F70AFD38 will be ignored
+[30812:31096:1117/225204.670:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[30812:31096:1117/225209.679:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[30812:31096:1117/225214.387:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
