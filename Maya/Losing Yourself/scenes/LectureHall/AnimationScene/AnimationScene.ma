@@ -1,6 +1,6 @@
 //Maya ASCII 2027ff03 scene
 //Name: AnimationScene.ma
-//Last modified: Thu, Dec 03, 2026 12:03:52 AM
+//Last modified: Thu, Dec 03, 2026 12:34:11 AM
 //Codeset: 1252
 file -rdi 1 -ns "LecHall" -rfn "LecHallRN" -op "v=0;" -typ "mayaAscii" "C:/Users/andyj/OneDrive/Documents/GitHub/LosingYourself/Maya/Losing Yourself//scenes/LectureHall/LecHall.ma";
 file -rdi 1 -ns "Faceless" -rfn "FacelessRN" -op "v=0;" -typ "mayaAscii" "C:/Users/andyj/OneDrive/Documents/GitHub/LosingYourself/Maya/Losing Yourself//assets/Models/Characters/Faceless/Faceless.ma";
@@ -24,7 +24,7 @@ fileInfo "product" "Maya 2027";
 fileInfo "version" "2027";
 fileInfo "cutIdentifier" "202611131425-e0ccee1081";
 fileInfo "osv" "Windows 11 Pro v2009 (Build: 26300)";
-fileInfo "UUID" "38F71622-4078-2DB3-AA0B-64B8A9260143";
+fileInfo "UUID" "6EE99B44-48C9-8C27-DBF0-BB8E10E5CF08";
 createNode transform -s -n "persp";
 	rename -uid "D01DCBFD-401F-EC67-3D36-E8BF56C6A671";
 	setAttr ".v" no;
@@ -63,13 +63,13 @@ createNode camera -s -n "topShape" -p "top";
 createNode transform -s -n "front";
 	rename -uid "4D20405E-405D-73EB-B13A-3ABD8D74A2D5";
 	setAttr ".v" no;
-	setAttr ".t" -type "double3" 13.148266455207683 563.91533630269976 -2.2809565231066102 ;
-	setAttr ".r" -type "double3" -38.400000000002841 35.600000000000229 3.9116365816309593e-15 ;
+	setAttr ".t" -type "double3" -238.55584594996523 267.52246436639052 -344.60233616509771 ;
+	setAttr ".r" -type "double3" -49.199999999993864 39.600000000000016 4.1278390881453342e-15 ;
 createNode camera -s -n "frontShape" -p "front";
 	rename -uid "4DBE52B5-40B3-51AE-D9D6-77A48EBD1670";
 	setAttr -k off ".v" no;
 	setAttr ".rnd" no;
-	setAttr ".coi" 871.74441528965031;
+	setAttr ".coi" 254.87623888241586;
 	setAttr ".ow" 112.2022175896216;
 	setAttr ".imn" -type "string" "front";
 	setAttr ".den" -type "string" "front_depth";
@@ -102,12 +102,12 @@ createNode camera -n "CameraShape" -p "Camera";
 	setAttr ".rnd" no;
 	setAttr ".cap" -type "double2" 1.41732 0.94488 ;
 	setAttr ".ff" 0;
-	setAttr ".coi" 373.09171404260826;
+	setAttr ".coi" 24.721319083270103;
 	setAttr ".ow" 30;
 	setAttr ".imn" -type "string" "camera1";
 	setAttr ".den" -type "string" "camera1_depth";
 	setAttr ".man" -type "string" "camera1_mask";
-	setAttr ".tp" -type "double3" -352.55523815384129 131.80883013934641 -468.43226247526684 ;
+	setAttr ".tp" -type "double3" -401.14517039507484 159.32646309561122 -158.05593809398263 ;
 	setAttr ".ai_translator" -type "string" "perspective";
 createNode lightLinker -s -n "lightLinker1";
 	rename -uid "0F5E738C-46B9-D932-FC56-CFB4377BC537";
@@ -2720,7 +2720,7 @@ createNode timeEditor -s -n "timeEditor";
 	setAttr ".ac" 0;
 createNode reference -n "JakeRN";
 	rename -uid "5CB26446-42D1-EB39-B6C9-29A4623AE4C7";
-	setAttr -s 603 ".phl";
+	setAttr -s 686 ".phl";
 	setAttr ".phl[1]" 0;
 	setAttr ".phl[2]" 0;
 	setAttr ".phl[3]" 0;
@@ -3324,11 +3324,94 @@ createNode reference -n "JakeRN";
 	setAttr ".phl[601]" 0;
 	setAttr ".phl[602]" 0;
 	setAttr ".phl[603]" 0;
+	setAttr ".phl[604]" 0;
+	setAttr ".phl[605]" 0;
+	setAttr ".phl[606]" 0;
+	setAttr ".phl[607]" 0;
+	setAttr ".phl[608]" 0;
+	setAttr ".phl[609]" 0;
+	setAttr ".phl[610]" 0;
+	setAttr ".phl[611]" 0;
+	setAttr ".phl[612]" 0;
+	setAttr ".phl[613]" 0;
+	setAttr ".phl[614]" 0;
+	setAttr ".phl[615]" 0;
+	setAttr ".phl[616]" 0;
+	setAttr ".phl[617]" 0;
+	setAttr ".phl[618]" 0;
+	setAttr ".phl[619]" 0;
+	setAttr ".phl[620]" 0;
+	setAttr ".phl[621]" 0;
+	setAttr ".phl[622]" 0;
+	setAttr ".phl[623]" 0;
+	setAttr ".phl[624]" 0;
+	setAttr ".phl[625]" 0;
+	setAttr ".phl[626]" 0;
+	setAttr ".phl[627]" 0;
+	setAttr ".phl[628]" 0;
+	setAttr ".phl[629]" 0;
+	setAttr ".phl[630]" 0;
+	setAttr ".phl[631]" 0;
+	setAttr ".phl[632]" 0;
+	setAttr ".phl[633]" 0;
+	setAttr ".phl[634]" 0;
+	setAttr ".phl[635]" 0;
+	setAttr ".phl[636]" 0;
+	setAttr ".phl[637]" 0;
+	setAttr ".phl[638]" 0;
+	setAttr ".phl[639]" 0;
+	setAttr ".phl[640]" 0;
+	setAttr ".phl[641]" 0;
+	setAttr ".phl[642]" 0;
+	setAttr ".phl[643]" 0;
+	setAttr ".phl[644]" 0;
+	setAttr ".phl[645]" 0;
+	setAttr ".phl[646]" 0;
+	setAttr ".phl[647]" 0;
+	setAttr ".phl[648]" 0;
+	setAttr ".phl[649]" 0;
+	setAttr ".phl[650]" 0;
+	setAttr ".phl[651]" 0;
+	setAttr ".phl[652]" 0;
+	setAttr ".phl[653]" 0;
+	setAttr ".phl[654]" 0;
+	setAttr ".phl[655]" 0;
+	setAttr ".phl[656]" 0;
+	setAttr ".phl[657]" 0;
+	setAttr ".phl[658]" 0;
+	setAttr ".phl[659]" 0;
+	setAttr ".phl[660]" 0;
+	setAttr ".phl[661]" 0;
+	setAttr ".phl[662]" 0;
+	setAttr ".phl[663]" 0;
+	setAttr ".phl[664]" 0;
+	setAttr ".phl[665]" 0;
+	setAttr ".phl[666]" 0;
+	setAttr ".phl[667]" 0;
+	setAttr ".phl[668]" 0;
+	setAttr ".phl[669]" 0;
+	setAttr ".phl[670]" 0;
+	setAttr ".phl[671]" 0;
+	setAttr ".phl[672]" 0;
+	setAttr ".phl[673]" 0;
+	setAttr ".phl[674]" 0;
+	setAttr ".phl[675]" 0;
+	setAttr ".phl[676]" 0;
+	setAttr ".phl[677]" 0;
+	setAttr ".phl[678]" 0;
+	setAttr ".phl[679]" 0;
+	setAttr ".phl[680]" 0;
+	setAttr ".phl[681]" 0;
+	setAttr ".phl[682]" 0;
+	setAttr ".phl[683]" 0;
+	setAttr ".phl[684]" 0;
+	setAttr ".phl[685]" 0;
+	setAttr ".phl[686]" 0;
 	setAttr ".ed" -type "dataReferenceEdits" 
 		"JakeRN"
 		"Jake:BaseChar2RN" 0
 		"JakeRN" 0
-		"Jake:BaseChar2RN" 752
+		"Jake:BaseChar2RN" 838
 		1 "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:IKAnkleJoint_L" 
 		"blendOrient1" "blendOrient1" " -ci 1 -k 1 -dv 1 -smn 0 -smx 1 -at \"double\""
 		1 "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:effector3" 
@@ -3473,6 +3556,8 @@ createNode reference -n "JakeRN";
 		"translateY" " -k 0"
 		2 "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L|Jake:BaseChar2:ikHandle2|Jake:BaseChar2:ikHandle2_poleVectorConstraint1" 
 		"translateZ" " -k 0"
+		2 "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core" 
+		"rotatePivotTranslate" " -type \"double3\" 0 0 0"
 		2 "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:CoreShape" 
 		"alwaysDrawOnTop" " 1"
 		2 "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:HipsShape" 
@@ -3533,12 +3618,16 @@ createNode reference -n "JakeRN";
 		"translateZ" " -k 0"
 		2 "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:effector4" 
 		"blendIKAnkleJointR" " -k 1"
+		2 "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper" 
+		"rotatePivotTranslate" " -type \"double3\" 0 0 0"
 		2 "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:WaistUpperShape" 
 		"alwaysDrawOnTop" " 1"
 		2 "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1" 
 		"rotatePivotTranslate" " -type \"double3\" 0 0 0"
 		2 "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:Spine1Shape" 
 		"alwaysDrawOnTop" " 1"
+		2 "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders" 
+		"rotatePivotTranslate" " -type \"double3\" 0 0 0"
 		2 "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:SpineShouldersShape" 
 		"alwaysDrawOnTop" " 1"
 		2 "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:NeckLow" 
@@ -3903,962 +3992,1128 @@ createNode reference -n "JakeRN";
 		"JakeRN.placeHolderList[124]" ""
 		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm.visibility" 
 		"JakeRN.placeHolderList[125]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R.translateX" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R.translateX" 
 		"JakeRN.placeHolderList[126]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R.translateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R.translateX" 
 		"JakeRN.placeHolderList[127]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R.translateY" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R.translateZ" 
 		"JakeRN.placeHolderList[128]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R.rotateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R.translateZ" 
 		"JakeRN.placeHolderList[129]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R.rotateY" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R.translateY" 
 		"JakeRN.placeHolderList[130]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R.rotateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R.translateY" 
 		"JakeRN.placeHolderList[131]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R.visibility" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R.rotateX" 
 		"JakeRN.placeHolderList[132]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R.scaleX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R.rotateX" 
 		"JakeRN.placeHolderList[133]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R.scaleY" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R.rotateY" 
 		"JakeRN.placeHolderList[134]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R.scaleZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R.rotateY" 
 		"JakeRN.placeHolderList[135]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R|Jake:BaseChar2:ikHandle1.translateX" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R.rotateZ" 
 		"JakeRN.placeHolderList[136]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R|Jake:BaseChar2:ikHandle1.translateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R.rotateZ" 
 		"JakeRN.placeHolderList[137]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R|Jake:BaseChar2:ikHandle1.translateY" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R.visibility" 
 		"JakeRN.placeHolderList[138]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R|Jake:BaseChar2:ikHandle1.visibility" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R.visibility" 
 		"JakeRN.placeHolderList[139]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R|Jake:BaseChar2:ikHandle1.rotateX" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R.scaleX" 
 		"JakeRN.placeHolderList[140]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R|Jake:BaseChar2:ikHandle1.rotateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R.scaleX" 
 		"JakeRN.placeHolderList[141]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R|Jake:BaseChar2:ikHandle1.rotateZ" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R.scaleY" 
 		"JakeRN.placeHolderList[142]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R|Jake:BaseChar2:ikHandle1.scaleX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R.scaleY" 
 		"JakeRN.placeHolderList[143]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R|Jake:BaseChar2:ikHandle1.scaleY" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R.scaleZ" 
 		"JakeRN.placeHolderList[144]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R|Jake:BaseChar2:ikHandle1.scaleZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R.scaleZ" 
 		"JakeRN.placeHolderList[145]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R|Jake:BaseChar2:ikHandle1.offset" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R|Jake:BaseChar2:ikHandle1.translateX" 
 		"JakeRN.placeHolderList[146]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R|Jake:BaseChar2:ikHandle1.roll" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R|Jake:BaseChar2:ikHandle1.translateZ" 
 		"JakeRN.placeHolderList[147]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R|Jake:BaseChar2:ikHandle1.twist" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R|Jake:BaseChar2:ikHandle1.translateY" 
 		"JakeRN.placeHolderList[148]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R|Jake:BaseChar2:ikHandle1.ikBlend" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R|Jake:BaseChar2:ikHandle1.visibility" 
 		"JakeRN.placeHolderList[149]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R|Jake:BaseChar2:ikHandle1|Jake:BaseChar2:ikHandle1_poleVectorConstraint1.nodeState" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R|Jake:BaseChar2:ikHandle1.rotateX" 
 		"JakeRN.placeHolderList[150]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R|Jake:BaseChar2:ikHandle1|Jake:BaseChar2:ikHandle1_poleVectorConstraint1.IKElbowTarget_RW0" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R|Jake:BaseChar2:ikHandle1.rotateY" 
 		"JakeRN.placeHolderList[151]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R|Jake:BaseChar2:ikHandle1|Jake:BaseChar2:ikHandle1_poleVectorConstraint1.offsetX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R|Jake:BaseChar2:ikHandle1.rotateZ" 
 		"JakeRN.placeHolderList[152]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R|Jake:BaseChar2:ikHandle1|Jake:BaseChar2:ikHandle1_poleVectorConstraint1.offsetY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R|Jake:BaseChar2:ikHandle1.scaleX" 
 		"JakeRN.placeHolderList[153]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R|Jake:BaseChar2:ikHandle1|Jake:BaseChar2:ikHandle1_poleVectorConstraint1.offsetZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R|Jake:BaseChar2:ikHandle1.scaleY" 
 		"JakeRN.placeHolderList[154]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKElbowTarget_R.translateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R|Jake:BaseChar2:ikHandle1.scaleZ" 
 		"JakeRN.placeHolderList[155]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKElbowTarget_R.translateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R|Jake:BaseChar2:ikHandle1.offset" 
 		"JakeRN.placeHolderList[156]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKElbowTarget_R.translateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R|Jake:BaseChar2:ikHandle1.roll" 
 		"JakeRN.placeHolderList[157]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKElbowTarget_R.rotateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R|Jake:BaseChar2:ikHandle1.twist" 
 		"JakeRN.placeHolderList[158]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKElbowTarget_R.rotateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R|Jake:BaseChar2:ikHandle1.ikBlend" 
 		"JakeRN.placeHolderList[159]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKElbowTarget_R.rotateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R|Jake:BaseChar2:ikHandle1|Jake:BaseChar2:ikHandle1_poleVectorConstraint1.nodeState" 
 		"JakeRN.placeHolderList[160]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKElbowTarget_R.visibility" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R|Jake:BaseChar2:ikHandle1|Jake:BaseChar2:ikHandle1_poleVectorConstraint1.IKElbowTarget_RW0" 
 		"JakeRN.placeHolderList[161]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKElbowTarget_R.scaleX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R|Jake:BaseChar2:ikHandle1|Jake:BaseChar2:ikHandle1_poleVectorConstraint1.offsetX" 
 		"JakeRN.placeHolderList[162]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKElbowTarget_R.scaleY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R|Jake:BaseChar2:ikHandle1|Jake:BaseChar2:ikHandle1_poleVectorConstraint1.offsetY" 
 		"JakeRN.placeHolderList[163]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKElbowTarget_R.scaleZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKArmTarget_R|Jake:BaseChar2:ikHandle1|Jake:BaseChar2:ikHandle1_poleVectorConstraint1.offsetZ" 
 		"JakeRN.placeHolderList[164]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1.visibility" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKElbowTarget_R.translateX" 
 		"JakeRN.placeHolderList[165]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKElbowTarget_L.translateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKElbowTarget_R.translateZ" 
 		"JakeRN.placeHolderList[166]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKElbowTarget_L.translateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKElbowTarget_R.translateY" 
 		"JakeRN.placeHolderList[167]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKElbowTarget_L.translateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKElbowTarget_R.rotateX" 
 		"JakeRN.placeHolderList[168]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKElbowTarget_L.rotateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKElbowTarget_R.rotateY" 
 		"JakeRN.placeHolderList[169]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKElbowTarget_L.rotateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKElbowTarget_R.rotateZ" 
 		"JakeRN.placeHolderList[170]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKElbowTarget_L.rotateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKElbowTarget_R.visibility" 
 		"JakeRN.placeHolderList[171]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKElbowTarget_L.visibility" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKElbowTarget_R.scaleX" 
 		"JakeRN.placeHolderList[172]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKElbowTarget_L.scaleX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKElbowTarget_R.scaleY" 
 		"JakeRN.placeHolderList[173]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKElbowTarget_L.scaleY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:RightArm|Jake:BaseChar2:IKElbowTarget_R.scaleZ" 
 		"JakeRN.placeHolderList[174]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKElbowTarget_L.scaleZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1.visibility" 
 		"JakeRN.placeHolderList[175]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L.rotateY" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKElbowTarget_L.translateX" 
 		"JakeRN.placeHolderList[176]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L.rotateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKElbowTarget_L.translateX" 
 		"JakeRN.placeHolderList[177]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L.rotateX" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKElbowTarget_L.translateZ" 
 		"JakeRN.placeHolderList[178]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L.translateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKElbowTarget_L.translateZ" 
 		"JakeRN.placeHolderList[179]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L.translateZ" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKElbowTarget_L.translateY" 
 		"JakeRN.placeHolderList[180]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L.translateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKElbowTarget_L.translateY" 
 		"JakeRN.placeHolderList[181]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L.visibility" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKElbowTarget_L.rotateY" 
 		"JakeRN.placeHolderList[182]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L.scaleX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKElbowTarget_L.rotateY" 
 		"JakeRN.placeHolderList[183]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L.scaleY" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKElbowTarget_L.rotateX" 
 		"JakeRN.placeHolderList[184]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L.scaleZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKElbowTarget_L.rotateX" 
 		"JakeRN.placeHolderList[185]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L|Jake:BaseChar2:ikHandle2.translateX" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKElbowTarget_L.rotateZ" 
 		"JakeRN.placeHolderList[186]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L|Jake:BaseChar2:ikHandle2.translateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKElbowTarget_L.rotateZ" 
 		"JakeRN.placeHolderList[187]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L|Jake:BaseChar2:ikHandle2.translateZ" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKElbowTarget_L.visibility" 
 		"JakeRN.placeHolderList[188]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L|Jake:BaseChar2:ikHandle2.visibility" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKElbowTarget_L.visibility" 
 		"JakeRN.placeHolderList[189]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L|Jake:BaseChar2:ikHandle2.rotateX" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKElbowTarget_L.scaleX" 
 		"JakeRN.placeHolderList[190]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L|Jake:BaseChar2:ikHandle2.rotateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKElbowTarget_L.scaleX" 
 		"JakeRN.placeHolderList[191]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L|Jake:BaseChar2:ikHandle2.rotateZ" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKElbowTarget_L.scaleY" 
 		"JakeRN.placeHolderList[192]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L|Jake:BaseChar2:ikHandle2.scaleX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKElbowTarget_L.scaleY" 
 		"JakeRN.placeHolderList[193]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L|Jake:BaseChar2:ikHandle2.scaleY" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKElbowTarget_L.scaleZ" 
 		"JakeRN.placeHolderList[194]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L|Jake:BaseChar2:ikHandle2.scaleZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKElbowTarget_L.scaleZ" 
 		"JakeRN.placeHolderList[195]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L|Jake:BaseChar2:ikHandle2.offset" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L.rotateY" 
 		"JakeRN.placeHolderList[196]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L|Jake:BaseChar2:ikHandle2.roll" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L.rotateY" 
 		"JakeRN.placeHolderList[197]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L|Jake:BaseChar2:ikHandle2.twist" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L.rotateZ" 
 		"JakeRN.placeHolderList[198]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L|Jake:BaseChar2:ikHandle2.ikBlend" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L.rotateZ" 
 		"JakeRN.placeHolderList[199]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L|Jake:BaseChar2:ikHandle2|Jake:BaseChar2:ikHandle2_poleVectorConstraint1.nodeState" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L.rotateX" 
 		"JakeRN.placeHolderList[200]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L|Jake:BaseChar2:ikHandle2|Jake:BaseChar2:ikHandle2_poleVectorConstraint1.IKElbowTarget_LW0" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L.rotateX" 
 		"JakeRN.placeHolderList[201]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L|Jake:BaseChar2:ikHandle2|Jake:BaseChar2:ikHandle2_poleVectorConstraint1.offsetX" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L.translateX" 
 		"JakeRN.placeHolderList[202]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L|Jake:BaseChar2:ikHandle2|Jake:BaseChar2:ikHandle2_poleVectorConstraint1.offsetY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L.translateX" 
 		"JakeRN.placeHolderList[203]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L|Jake:BaseChar2:ikHandle2|Jake:BaseChar2:ikHandle2_poleVectorConstraint1.offsetZ" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L.translateZ" 
 		"JakeRN.placeHolderList[204]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core.translateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L.translateZ" 
 		"JakeRN.placeHolderList[205]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core.translateZ" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L.translateY" 
 		"JakeRN.placeHolderList[206]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core.translateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L.translateY" 
 		"JakeRN.placeHolderList[207]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core.visibility" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L.visibility" 
 		"JakeRN.placeHolderList[208]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core.rotateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L.visibility" 
 		"JakeRN.placeHolderList[209]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core.rotateY" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L.scaleX" 
 		"JakeRN.placeHolderList[210]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core.rotateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L.scaleX" 
 		"JakeRN.placeHolderList[211]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core.scaleX" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L.scaleY" 
 		"JakeRN.placeHolderList[212]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core.scaleY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L.scaleY" 
 		"JakeRN.placeHolderList[213]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core.scaleZ" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L.scaleZ" 
 		"JakeRN.placeHolderList[214]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips.translateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L.scaleZ" 
 		"JakeRN.placeHolderList[215]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips.translateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L|Jake:BaseChar2:ikHandle2.translateX" 
 		"JakeRN.placeHolderList[216]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips.translateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L|Jake:BaseChar2:ikHandle2.translateY" 
 		"JakeRN.placeHolderList[217]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips.rotateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L|Jake:BaseChar2:ikHandle2.translateZ" 
 		"JakeRN.placeHolderList[218]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips.rotateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L|Jake:BaseChar2:ikHandle2.visibility" 
 		"JakeRN.placeHolderList[219]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips.rotateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L|Jake:BaseChar2:ikHandle2.rotateX" 
 		"JakeRN.placeHolderList[220]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips.scaleX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L|Jake:BaseChar2:ikHandle2.rotateY" 
 		"JakeRN.placeHolderList[221]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips.scaleY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L|Jake:BaseChar2:ikHandle2.rotateZ" 
 		"JakeRN.placeHolderList[222]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips.scaleZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L|Jake:BaseChar2:ikHandle2.scaleX" 
 		"JakeRN.placeHolderList[223]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips.visibility" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L|Jake:BaseChar2:ikHandle2.scaleY" 
 		"JakeRN.placeHolderList[224]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_R.visibility" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L|Jake:BaseChar2:ikHandle2.scaleZ" 
 		"JakeRN.placeHolderList[225]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_R|Jake:BaseChar2:FKThigh_R.translateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L|Jake:BaseChar2:ikHandle2.offset" 
 		"JakeRN.placeHolderList[226]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_R|Jake:BaseChar2:FKThigh_R.translateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L|Jake:BaseChar2:ikHandle2.roll" 
 		"JakeRN.placeHolderList[227]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_R|Jake:BaseChar2:FKThigh_R.translateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L|Jake:BaseChar2:ikHandle2.twist" 
 		"JakeRN.placeHolderList[228]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_R|Jake:BaseChar2:FKThigh_R.rotateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L|Jake:BaseChar2:ikHandle2.ikBlend" 
 		"JakeRN.placeHolderList[229]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_R|Jake:BaseChar2:FKThigh_R.rotateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L|Jake:BaseChar2:ikHandle2|Jake:BaseChar2:ikHandle2_poleVectorConstraint1.nodeState" 
 		"JakeRN.placeHolderList[230]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_R|Jake:BaseChar2:FKThigh_R.rotateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L|Jake:BaseChar2:ikHandle2|Jake:BaseChar2:ikHandle2_poleVectorConstraint1.IKElbowTarget_LW0" 
 		"JakeRN.placeHolderList[231]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_R|Jake:BaseChar2:FKThigh_R.visibility" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L|Jake:BaseChar2:ikHandle2|Jake:BaseChar2:ikHandle2_poleVectorConstraint1.offsetX" 
 		"JakeRN.placeHolderList[232]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_R|Jake:BaseChar2:FKThigh_R|Jake:BaseChar2:FKKnee_R.rotateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L|Jake:BaseChar2:ikHandle2|Jake:BaseChar2:ikHandle2_poleVectorConstraint1.offsetY" 
 		"JakeRN.placeHolderList[233]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_R|Jake:BaseChar2:FKThigh_R|Jake:BaseChar2:FKKnee_R.visibility" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:IK|Jake:BaseChar2:group1|Jake:BaseChar2:IKArmTarget_L|Jake:BaseChar2:ikHandle2|Jake:BaseChar2:ikHandle2_poleVectorConstraint1.offsetZ" 
 		"JakeRN.placeHolderList[234]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_R|Jake:BaseChar2:FKThigh_R|Jake:BaseChar2:FKKnee_R|Jake:BaseChar2:FKAnkle_R.translateX" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core.translateX" 
 		"JakeRN.placeHolderList[235]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_R|Jake:BaseChar2:FKThigh_R|Jake:BaseChar2:FKKnee_R|Jake:BaseChar2:FKAnkle_R.translateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core.translateX" 
 		"JakeRN.placeHolderList[236]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_R|Jake:BaseChar2:FKThigh_R|Jake:BaseChar2:FKKnee_R|Jake:BaseChar2:FKAnkle_R.translateZ" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core.translateZ" 
 		"JakeRN.placeHolderList[237]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_R|Jake:BaseChar2:FKThigh_R|Jake:BaseChar2:FKKnee_R|Jake:BaseChar2:FKAnkle_R.rotateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core.translateZ" 
 		"JakeRN.placeHolderList[238]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_R|Jake:BaseChar2:FKThigh_R|Jake:BaseChar2:FKKnee_R|Jake:BaseChar2:FKAnkle_R.rotateY" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core.translateY" 
 		"JakeRN.placeHolderList[239]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_R|Jake:BaseChar2:FKThigh_R|Jake:BaseChar2:FKKnee_R|Jake:BaseChar2:FKAnkle_R.rotateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core.translateY" 
 		"JakeRN.placeHolderList[240]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_R|Jake:BaseChar2:FKThigh_R|Jake:BaseChar2:FKKnee_R|Jake:BaseChar2:FKAnkle_R.scaleX" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core.visibility" 
 		"JakeRN.placeHolderList[241]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_R|Jake:BaseChar2:FKThigh_R|Jake:BaseChar2:FKKnee_R|Jake:BaseChar2:FKAnkle_R.scaleY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core.visibility" 
 		"JakeRN.placeHolderList[242]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_R|Jake:BaseChar2:FKThigh_R|Jake:BaseChar2:FKKnee_R|Jake:BaseChar2:FKAnkle_R.scaleZ" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core.rotateX" 
 		"JakeRN.placeHolderList[243]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_R|Jake:BaseChar2:FKThigh_R|Jake:BaseChar2:FKKnee_R|Jake:BaseChar2:FKAnkle_R.visibility" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core.rotateX" 
 		"JakeRN.placeHolderList[244]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_L.visibility" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core.rotateY" 
 		"JakeRN.placeHolderList[245]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_L|Jake:BaseChar2:FKThigh_L.rotateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core.rotateY" 
 		"JakeRN.placeHolderList[246]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_L|Jake:BaseChar2:FKThigh_L.rotateX" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core.rotateZ" 
 		"JakeRN.placeHolderList[247]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_L|Jake:BaseChar2:FKThigh_L.rotateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core.rotateZ" 
 		"JakeRN.placeHolderList[248]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_L|Jake:BaseChar2:FKThigh_L.visibility" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core.scaleX" 
 		"JakeRN.placeHolderList[249]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_L|Jake:BaseChar2:FKThigh_L|Jake:BaseChar2:FKKnee_L.rotateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core.scaleX" 
 		"JakeRN.placeHolderList[250]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_L|Jake:BaseChar2:FKThigh_L|Jake:BaseChar2:FKKnee_L.visibility" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core.scaleY" 
 		"JakeRN.placeHolderList[251]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_L|Jake:BaseChar2:FKThigh_L|Jake:BaseChar2:FKKnee_L|Jake:BaseChar2:FKAnkle_L.translateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core.scaleY" 
 		"JakeRN.placeHolderList[252]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_L|Jake:BaseChar2:FKThigh_L|Jake:BaseChar2:FKKnee_L|Jake:BaseChar2:FKAnkle_L.translateY" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core.scaleZ" 
 		"JakeRN.placeHolderList[253]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_L|Jake:BaseChar2:FKThigh_L|Jake:BaseChar2:FKKnee_L|Jake:BaseChar2:FKAnkle_L.translateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core.scaleZ" 
 		"JakeRN.placeHolderList[254]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_L|Jake:BaseChar2:FKThigh_L|Jake:BaseChar2:FKKnee_L|Jake:BaseChar2:FKAnkle_L.rotateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips.translateX" 
 		"JakeRN.placeHolderList[255]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_L|Jake:BaseChar2:FKThigh_L|Jake:BaseChar2:FKKnee_L|Jake:BaseChar2:FKAnkle_L.rotateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips.translateZ" 
 		"JakeRN.placeHolderList[256]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_L|Jake:BaseChar2:FKThigh_L|Jake:BaseChar2:FKKnee_L|Jake:BaseChar2:FKAnkle_L.rotateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips.translateY" 
 		"JakeRN.placeHolderList[257]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_L|Jake:BaseChar2:FKThigh_L|Jake:BaseChar2:FKKnee_L|Jake:BaseChar2:FKAnkle_L.visibility" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips.rotateX" 
 		"JakeRN.placeHolderList[258]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L.visibility" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips.rotateY" 
 		"JakeRN.placeHolderList[259]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints.visibility" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips.rotateZ" 
 		"JakeRN.placeHolderList[260]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L.translateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips.scaleX" 
 		"JakeRN.placeHolderList[261]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L.translateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips.scaleY" 
 		"JakeRN.placeHolderList[262]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L.translateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips.scaleZ" 
 		"JakeRN.placeHolderList[263]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L.rotateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips.visibility" 
 		"JakeRN.placeHolderList[264]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L.rotateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_R.visibility" 
 		"JakeRN.placeHolderList[265]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L.rotateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_R|Jake:BaseChar2:FKThigh_R.translateX" 
 		"JakeRN.placeHolderList[266]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L.scaleX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_R|Jake:BaseChar2:FKThigh_R.translateZ" 
 		"JakeRN.placeHolderList[267]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L.scaleY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_R|Jake:BaseChar2:FKThigh_R.translateY" 
 		"JakeRN.placeHolderList[268]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L.scaleZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_R|Jake:BaseChar2:FKThigh_R.rotateX" 
 		"JakeRN.placeHolderList[269]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L.visibility" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_R|Jake:BaseChar2:FKThigh_R.rotateY" 
 		"JakeRN.placeHolderList[270]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L.lockInfluenceWeights" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_R|Jake:BaseChar2:FKThigh_R.rotateZ" 
 		"JakeRN.placeHolderList[271]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L.translateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_R|Jake:BaseChar2:FKThigh_R.visibility" 
 		"JakeRN.placeHolderList[272]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L.translateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_R|Jake:BaseChar2:FKThigh_R|Jake:BaseChar2:FKKnee_R.rotateX" 
 		"JakeRN.placeHolderList[273]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L.translateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_R|Jake:BaseChar2:FKThigh_R|Jake:BaseChar2:FKKnee_R.visibility" 
 		"JakeRN.placeHolderList[274]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L.rotateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_R|Jake:BaseChar2:FKThigh_R|Jake:BaseChar2:FKKnee_R|Jake:BaseChar2:FKAnkle_R.translateX" 
 		"JakeRN.placeHolderList[275]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L.rotateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_R|Jake:BaseChar2:FKThigh_R|Jake:BaseChar2:FKKnee_R|Jake:BaseChar2:FKAnkle_R.translateY" 
 		"JakeRN.placeHolderList[276]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L.rotateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_R|Jake:BaseChar2:FKThigh_R|Jake:BaseChar2:FKKnee_R|Jake:BaseChar2:FKAnkle_R.translateZ" 
 		"JakeRN.placeHolderList[277]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L.scaleX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_R|Jake:BaseChar2:FKThigh_R|Jake:BaseChar2:FKKnee_R|Jake:BaseChar2:FKAnkle_R.rotateX" 
 		"JakeRN.placeHolderList[278]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L.scaleY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_R|Jake:BaseChar2:FKThigh_R|Jake:BaseChar2:FKKnee_R|Jake:BaseChar2:FKAnkle_R.rotateY" 
 		"JakeRN.placeHolderList[279]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L.scaleZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_R|Jake:BaseChar2:FKThigh_R|Jake:BaseChar2:FKKnee_R|Jake:BaseChar2:FKAnkle_R.rotateZ" 
 		"JakeRN.placeHolderList[280]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L.visibility" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_R|Jake:BaseChar2:FKThigh_R|Jake:BaseChar2:FKKnee_R|Jake:BaseChar2:FKAnkle_R.scaleX" 
 		"JakeRN.placeHolderList[281]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L.lockInfluenceWeights" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_R|Jake:BaseChar2:FKThigh_R|Jake:BaseChar2:FKKnee_R|Jake:BaseChar2:FKAnkle_R.scaleY" 
 		"JakeRN.placeHolderList[282]" ""
-		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:IKAnkleJoint_L.translateX" 
-		"JakeRN.placeHolderList[283]" "Jake:BaseChar2:effector3.tx"
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:IKAnkleJoint_L.translateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_R|Jake:BaseChar2:FKThigh_R|Jake:BaseChar2:FKKnee_R|Jake:BaseChar2:FKAnkle_R.scaleZ" 
+		"JakeRN.placeHolderList[283]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_R|Jake:BaseChar2:FKThigh_R|Jake:BaseChar2:FKKnee_R|Jake:BaseChar2:FKAnkle_R.visibility" 
 		"JakeRN.placeHolderList[284]" ""
-		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:IKAnkleJoint_L.translateY" 
-		"JakeRN.placeHolderList[285]" "Jake:BaseChar2:effector3.ty"
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:IKAnkleJoint_L.translateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_L.visibility" 
+		"JakeRN.placeHolderList[285]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_L|Jake:BaseChar2:FKThigh_L.rotateY" 
 		"JakeRN.placeHolderList[286]" ""
-		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:IKAnkleJoint_L.translateZ" 
-		"JakeRN.placeHolderList[287]" "Jake:BaseChar2:effector3.tz"
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:IKAnkleJoint_L.translateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_L|Jake:BaseChar2:FKThigh_L.rotateX" 
+		"JakeRN.placeHolderList[287]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_L|Jake:BaseChar2:FKThigh_L.rotateZ" 
 		"JakeRN.placeHolderList[288]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:IKAnkleJoint_L.rotateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_L|Jake:BaseChar2:FKThigh_L.visibility" 
 		"JakeRN.placeHolderList[289]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:IKAnkleJoint_L.rotateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_L|Jake:BaseChar2:FKThigh_L|Jake:BaseChar2:FKKnee_L.rotateX" 
 		"JakeRN.placeHolderList[290]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:IKAnkleJoint_L.rotateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_L|Jake:BaseChar2:FKThigh_L|Jake:BaseChar2:FKKnee_L.visibility" 
 		"JakeRN.placeHolderList[291]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:IKAnkleJoint_L.scaleX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_L|Jake:BaseChar2:FKThigh_L|Jake:BaseChar2:FKKnee_L|Jake:BaseChar2:FKAnkle_L.translateX" 
 		"JakeRN.placeHolderList[292]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:IKAnkleJoint_L.scaleY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_L|Jake:BaseChar2:FKThigh_L|Jake:BaseChar2:FKKnee_L|Jake:BaseChar2:FKAnkle_L.translateY" 
 		"JakeRN.placeHolderList[293]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:IKAnkleJoint_L.scaleZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_L|Jake:BaseChar2:FKThigh_L|Jake:BaseChar2:FKKnee_L|Jake:BaseChar2:FKAnkle_L.translateZ" 
 		"JakeRN.placeHolderList[294]" ""
-		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:IKAnkleJoint_L.blendOrient1" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_L|Jake:BaseChar2:FKThigh_L|Jake:BaseChar2:FKKnee_L|Jake:BaseChar2:FKAnkle_L.rotateX" 
 		"JakeRN.placeHolderList[295]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:IKAnkleJoint_L.visibility" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_L|Jake:BaseChar2:FKThigh_L|Jake:BaseChar2:FKKnee_L|Jake:BaseChar2:FKAnkle_L.rotateY" 
 		"JakeRN.placeHolderList[296]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:IKAnkleJoint_L.lockInfluenceWeights" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_L|Jake:BaseChar2:FKThigh_L|Jake:BaseChar2:FKKnee_L|Jake:BaseChar2:FKAnkle_L.rotateZ" 
 		"JakeRN.placeHolderList[297]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:IKAnkleJoint_L|Jake:BaseChar2:IKAnkleJoint_L_orientConstraint1.nodeState" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:FKLeg_L|Jake:BaseChar2:FKThigh_L|Jake:BaseChar2:FKKnee_L|Jake:BaseChar2:FKAnkle_L.visibility" 
 		"JakeRN.placeHolderList[298]" ""
-		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:IKAnkleJoint_L|Jake:BaseChar2:IKAnkleJoint_L_orientConstraint1.constraintRotateX" 
-		"JakeRN.placeHolderList[299]" "Jake:BaseChar2:IKAnkleJoint_L.rx"
-		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:IKAnkleJoint_L|Jake:BaseChar2:IKAnkleJoint_L_orientConstraint1.constraintRotateY" 
-		"JakeRN.placeHolderList[300]" "Jake:BaseChar2:IKAnkleJoint_L.ry"
-		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:IKAnkleJoint_L|Jake:BaseChar2:IKAnkleJoint_L_orientConstraint1.constraintRotateZ" 
-		"JakeRN.placeHolderList[301]" "Jake:BaseChar2:IKAnkleJoint_L.rz"
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:IKAnkleJoint_L|Jake:BaseChar2:IKAnkleJoint_L_orientConstraint1.IKControl2W0" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L.visibility" 
+		"JakeRN.placeHolderList[299]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints.visibility" 
+		"JakeRN.placeHolderList[300]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L.translateX" 
+		"JakeRN.placeHolderList[301]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L.translateY" 
 		"JakeRN.placeHolderList[302]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:IKAnkleJoint_L|Jake:BaseChar2:IKAnkleJoint_L_orientConstraint1.offsetX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L.translateZ" 
 		"JakeRN.placeHolderList[303]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:IKAnkleJoint_L|Jake:BaseChar2:IKAnkleJoint_L_orientConstraint1.offsetY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L.rotateX" 
 		"JakeRN.placeHolderList[304]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:IKAnkleJoint_L|Jake:BaseChar2:IKAnkleJoint_L_orientConstraint1.offsetZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L.rotateY" 
 		"JakeRN.placeHolderList[305]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:IKAnkleJoint_L|Jake:BaseChar2:IKAnkleJoint_L_orientConstraint1.interpType" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L.rotateZ" 
 		"JakeRN.placeHolderList[306]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:effector3.translateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L.scaleX" 
 		"JakeRN.placeHolderList[307]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:effector3.translateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L.scaleY" 
 		"JakeRN.placeHolderList[308]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:effector3.translateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L.scaleZ" 
 		"JakeRN.placeHolderList[309]" ""
-		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:effector3.blendIKAnkleJointL" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L.visibility" 
 		"JakeRN.placeHolderList[310]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:effector3.blendIKAnkleJointL" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L.lockInfluenceWeights" 
 		"JakeRN.placeHolderList[311]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:effector3.visibility" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L.translateX" 
 		"JakeRN.placeHolderList[312]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:effector3.rotateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L.translateY" 
 		"JakeRN.placeHolderList[313]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:effector3.rotateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L.translateZ" 
 		"JakeRN.placeHolderList[314]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:effector3.rotateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L.rotateX" 
 		"JakeRN.placeHolderList[315]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:effector3.scaleX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L.rotateY" 
 		"JakeRN.placeHolderList[316]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:effector3.scaleY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L.rotateZ" 
 		"JakeRN.placeHolderList[317]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:effector3.scaleZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L.scaleX" 
 		"JakeRN.placeHolderList[318]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:effector3.hideDisplay" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L.scaleY" 
 		"JakeRN.placeHolderList[319]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R.visibility" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L.scaleZ" 
 		"JakeRN.placeHolderList[320]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints.visibility" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L.visibility" 
 		"JakeRN.placeHolderList[321]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R.translateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L.lockInfluenceWeights" 
 		"JakeRN.placeHolderList[322]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R.translateY" 
-		"JakeRN.placeHolderList[323]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R.translateZ" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:IKAnkleJoint_L.translateX" 
+		"JakeRN.placeHolderList[323]" "Jake:BaseChar2:effector3.tx"
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:IKAnkleJoint_L.translateX" 
 		"JakeRN.placeHolderList[324]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R.rotateX" 
-		"JakeRN.placeHolderList[325]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R.rotateY" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:IKAnkleJoint_L.translateY" 
+		"JakeRN.placeHolderList[325]" "Jake:BaseChar2:effector3.ty"
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:IKAnkleJoint_L.translateY" 
 		"JakeRN.placeHolderList[326]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R.rotateZ" 
-		"JakeRN.placeHolderList[327]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R.scaleX" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:IKAnkleJoint_L.translateZ" 
+		"JakeRN.placeHolderList[327]" "Jake:BaseChar2:effector3.tz"
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:IKAnkleJoint_L.translateZ" 
 		"JakeRN.placeHolderList[328]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R.scaleY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:IKAnkleJoint_L.rotateX" 
 		"JakeRN.placeHolderList[329]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R.scaleZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:IKAnkleJoint_L.rotateY" 
 		"JakeRN.placeHolderList[330]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R.visibility" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:IKAnkleJoint_L.rotateZ" 
 		"JakeRN.placeHolderList[331]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R.lockInfluenceWeights" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:IKAnkleJoint_L.scaleX" 
 		"JakeRN.placeHolderList[332]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R.translateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:IKAnkleJoint_L.scaleY" 
 		"JakeRN.placeHolderList[333]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R.translateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:IKAnkleJoint_L.scaleZ" 
 		"JakeRN.placeHolderList[334]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R.translateZ" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:IKAnkleJoint_L.blendOrient1" 
 		"JakeRN.placeHolderList[335]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R.rotateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:IKAnkleJoint_L.visibility" 
 		"JakeRN.placeHolderList[336]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R.rotateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:IKAnkleJoint_L.lockInfluenceWeights" 
 		"JakeRN.placeHolderList[337]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R.rotateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:IKAnkleJoint_L|Jake:BaseChar2:IKAnkleJoint_L_orientConstraint1.nodeState" 
 		"JakeRN.placeHolderList[338]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R.scaleX" 
-		"JakeRN.placeHolderList[339]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R.scaleY" 
-		"JakeRN.placeHolderList[340]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R.scaleZ" 
-		"JakeRN.placeHolderList[341]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R.visibility" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:IKAnkleJoint_L|Jake:BaseChar2:IKAnkleJoint_L_orientConstraint1.constraintRotateX" 
+		"JakeRN.placeHolderList[339]" "Jake:BaseChar2:IKAnkleJoint_L.rx"
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:IKAnkleJoint_L|Jake:BaseChar2:IKAnkleJoint_L_orientConstraint1.constraintRotateY" 
+		"JakeRN.placeHolderList[340]" "Jake:BaseChar2:IKAnkleJoint_L.ry"
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:IKAnkleJoint_L|Jake:BaseChar2:IKAnkleJoint_L_orientConstraint1.constraintRotateZ" 
+		"JakeRN.placeHolderList[341]" "Jake:BaseChar2:IKAnkleJoint_L.rz"
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:IKAnkleJoint_L|Jake:BaseChar2:IKAnkleJoint_L_orientConstraint1.IKControl2W0" 
 		"JakeRN.placeHolderList[342]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R.lockInfluenceWeights" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:IKAnkleJoint_L|Jake:BaseChar2:IKAnkleJoint_L_orientConstraint1.offsetX" 
 		"JakeRN.placeHolderList[343]" ""
-		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:IKAnkleJoint_R.translateX" 
-		"JakeRN.placeHolderList[344]" "Jake:BaseChar2:effector4.tx"
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:IKAnkleJoint_R.translateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:IKAnkleJoint_L|Jake:BaseChar2:IKAnkleJoint_L_orientConstraint1.offsetY" 
+		"JakeRN.placeHolderList[344]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:IKAnkleJoint_L|Jake:BaseChar2:IKAnkleJoint_L_orientConstraint1.offsetZ" 
 		"JakeRN.placeHolderList[345]" ""
-		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:IKAnkleJoint_R.translateY" 
-		"JakeRN.placeHolderList[346]" "Jake:BaseChar2:effector4.ty"
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:IKAnkleJoint_R.translateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:IKAnkleJoint_L|Jake:BaseChar2:IKAnkleJoint_L_orientConstraint1.interpType" 
+		"JakeRN.placeHolderList[346]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:effector3.translateX" 
 		"JakeRN.placeHolderList[347]" ""
-		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:IKAnkleJoint_R.translateZ" 
-		"JakeRN.placeHolderList[348]" "Jake:BaseChar2:effector4.tz"
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:IKAnkleJoint_R.translateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:effector3.translateY" 
+		"JakeRN.placeHolderList[348]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:effector3.translateZ" 
 		"JakeRN.placeHolderList[349]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:IKAnkleJoint_R.rotateX" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:effector3.blendIKAnkleJointL" 
 		"JakeRN.placeHolderList[350]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:IKAnkleJoint_R.rotateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:effector3.blendIKAnkleJointL" 
 		"JakeRN.placeHolderList[351]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:IKAnkleJoint_R.rotateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:effector3.visibility" 
 		"JakeRN.placeHolderList[352]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:IKAnkleJoint_R.scaleX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:effector3.rotateX" 
 		"JakeRN.placeHolderList[353]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:IKAnkleJoint_R.scaleY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:effector3.rotateY" 
 		"JakeRN.placeHolderList[354]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:IKAnkleJoint_R.scaleZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:effector3.rotateZ" 
 		"JakeRN.placeHolderList[355]" ""
-		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:IKAnkleJoint_R.blendOrient1" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:effector3.scaleX" 
 		"JakeRN.placeHolderList[356]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:IKAnkleJoint_R.visibility" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:effector3.scaleY" 
 		"JakeRN.placeHolderList[357]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:IKAnkleJoint_R.lockInfluenceWeights" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:effector3.scaleZ" 
 		"JakeRN.placeHolderList[358]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:IKAnkleJoint_R|Jake:BaseChar2:IKAnkleJoint_R_orientConstraint1.nodeState" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_L|Jake:BaseChar2:IKKneeJoint_L|Jake:BaseChar2:effector3.hideDisplay" 
 		"JakeRN.placeHolderList[359]" ""
-		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:IKAnkleJoint_R|Jake:BaseChar2:IKAnkleJoint_R_orientConstraint1.constraintRotateX" 
-		"JakeRN.placeHolderList[360]" "Jake:BaseChar2:IKAnkleJoint_R.rx"
-		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:IKAnkleJoint_R|Jake:BaseChar2:IKAnkleJoint_R_orientConstraint1.constraintRotateY" 
-		"JakeRN.placeHolderList[361]" "Jake:BaseChar2:IKAnkleJoint_R.ry"
-		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:IKAnkleJoint_R|Jake:BaseChar2:IKAnkleJoint_R_orientConstraint1.constraintRotateZ" 
-		"JakeRN.placeHolderList[362]" "Jake:BaseChar2:IKAnkleJoint_R.rz"
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:IKAnkleJoint_R|Jake:BaseChar2:IKAnkleJoint_R_orientConstraint1.IKControl3W0" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R.visibility" 
+		"JakeRN.placeHolderList[360]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints.visibility" 
+		"JakeRN.placeHolderList[361]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R.translateX" 
+		"JakeRN.placeHolderList[362]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R.translateY" 
 		"JakeRN.placeHolderList[363]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:IKAnkleJoint_R|Jake:BaseChar2:IKAnkleJoint_R_orientConstraint1.offsetX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R.translateZ" 
 		"JakeRN.placeHolderList[364]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:IKAnkleJoint_R|Jake:BaseChar2:IKAnkleJoint_R_orientConstraint1.offsetY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R.rotateX" 
 		"JakeRN.placeHolderList[365]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:IKAnkleJoint_R|Jake:BaseChar2:IKAnkleJoint_R_orientConstraint1.offsetZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R.rotateY" 
 		"JakeRN.placeHolderList[366]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:IKAnkleJoint_R|Jake:BaseChar2:IKAnkleJoint_R_orientConstraint1.interpType" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R.rotateZ" 
 		"JakeRN.placeHolderList[367]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:effector4.translateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R.scaleX" 
 		"JakeRN.placeHolderList[368]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:effector4.translateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R.scaleY" 
 		"JakeRN.placeHolderList[369]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:effector4.translateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R.scaleZ" 
 		"JakeRN.placeHolderList[370]" ""
-		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:effector4.blendIKAnkleJointR" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R.visibility" 
 		"JakeRN.placeHolderList[371]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:effector4.blendIKAnkleJointR" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R.lockInfluenceWeights" 
 		"JakeRN.placeHolderList[372]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:effector4.visibility" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R.translateX" 
 		"JakeRN.placeHolderList[373]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:effector4.rotateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R.translateY" 
 		"JakeRN.placeHolderList[374]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:effector4.rotateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R.translateZ" 
 		"JakeRN.placeHolderList[375]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:effector4.rotateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R.rotateX" 
 		"JakeRN.placeHolderList[376]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:effector4.scaleX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R.rotateY" 
 		"JakeRN.placeHolderList[377]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:effector4.scaleY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R.rotateZ" 
 		"JakeRN.placeHolderList[378]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:effector4.scaleZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R.scaleX" 
 		"JakeRN.placeHolderList[379]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:effector4.hideDisplay" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R.scaleY" 
 		"JakeRN.placeHolderList[380]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine.visibility" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R.scaleZ" 
 		"JakeRN.placeHolderList[381]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper.translateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R.visibility" 
 		"JakeRN.placeHolderList[382]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper.translateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R.lockInfluenceWeights" 
 		"JakeRN.placeHolderList[383]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper.translateY" 
-		"JakeRN.placeHolderList[384]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper.rotateX" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:IKAnkleJoint_R.translateX" 
+		"JakeRN.placeHolderList[384]" "Jake:BaseChar2:effector4.tx"
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:IKAnkleJoint_R.translateX" 
 		"JakeRN.placeHolderList[385]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper.rotateY" 
-		"JakeRN.placeHolderList[386]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper.rotateZ" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:IKAnkleJoint_R.translateY" 
+		"JakeRN.placeHolderList[386]" "Jake:BaseChar2:effector4.ty"
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:IKAnkleJoint_R.translateY" 
 		"JakeRN.placeHolderList[387]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper.visibility" 
-		"JakeRN.placeHolderList[388]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1.translateX" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:IKAnkleJoint_R.translateZ" 
+		"JakeRN.placeHolderList[388]" "Jake:BaseChar2:effector4.tz"
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:IKAnkleJoint_R.translateZ" 
 		"JakeRN.placeHolderList[389]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1.translateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:IKAnkleJoint_R.rotateX" 
 		"JakeRN.placeHolderList[390]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1.translateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:IKAnkleJoint_R.rotateY" 
 		"JakeRN.placeHolderList[391]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1.rotateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:IKAnkleJoint_R.rotateZ" 
 		"JakeRN.placeHolderList[392]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1.rotateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:IKAnkleJoint_R.scaleX" 
 		"JakeRN.placeHolderList[393]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1.rotateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:IKAnkleJoint_R.scaleY" 
 		"JakeRN.placeHolderList[394]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1.visibility" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:IKAnkleJoint_R.scaleZ" 
 		"JakeRN.placeHolderList[395]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders.translateX" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:IKAnkleJoint_R.blendOrient1" 
 		"JakeRN.placeHolderList[396]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders.translateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:IKAnkleJoint_R.visibility" 
 		"JakeRN.placeHolderList[397]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders.translateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:IKAnkleJoint_R.lockInfluenceWeights" 
 		"JakeRN.placeHolderList[398]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders.rotateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:IKAnkleJoint_R|Jake:BaseChar2:IKAnkleJoint_R_orientConstraint1.nodeState" 
 		"JakeRN.placeHolderList[399]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders.rotateY" 
-		"JakeRN.placeHolderList[400]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders.rotateZ" 
-		"JakeRN.placeHolderList[401]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders.visibility" 
-		"JakeRN.placeHolderList[402]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:NeckLow.translateX" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:IKAnkleJoint_R|Jake:BaseChar2:IKAnkleJoint_R_orientConstraint1.constraintRotateX" 
+		"JakeRN.placeHolderList[400]" "Jake:BaseChar2:IKAnkleJoint_R.rx"
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:IKAnkleJoint_R|Jake:BaseChar2:IKAnkleJoint_R_orientConstraint1.constraintRotateY" 
+		"JakeRN.placeHolderList[401]" "Jake:BaseChar2:IKAnkleJoint_R.ry"
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:IKAnkleJoint_R|Jake:BaseChar2:IKAnkleJoint_R_orientConstraint1.constraintRotateZ" 
+		"JakeRN.placeHolderList[402]" "Jake:BaseChar2:IKAnkleJoint_R.rz"
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:IKAnkleJoint_R|Jake:BaseChar2:IKAnkleJoint_R_orientConstraint1.IKControl3W0" 
 		"JakeRN.placeHolderList[403]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:NeckLow.translateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:IKAnkleJoint_R|Jake:BaseChar2:IKAnkleJoint_R_orientConstraint1.offsetX" 
 		"JakeRN.placeHolderList[404]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:NeckLow.translateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:IKAnkleJoint_R|Jake:BaseChar2:IKAnkleJoint_R_orientConstraint1.offsetY" 
 		"JakeRN.placeHolderList[405]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:NeckLow.rotateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:IKAnkleJoint_R|Jake:BaseChar2:IKAnkleJoint_R_orientConstraint1.offsetZ" 
 		"JakeRN.placeHolderList[406]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:NeckLow.rotateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:IKAnkleJoint_R|Jake:BaseChar2:IKAnkleJoint_R_orientConstraint1.interpType" 
 		"JakeRN.placeHolderList[407]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:NeckLow.rotateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:effector4.translateX" 
 		"JakeRN.placeHolderList[408]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:NeckLow.scaleX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:effector4.translateY" 
 		"JakeRN.placeHolderList[409]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:NeckLow.scaleY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:effector4.translateZ" 
 		"JakeRN.placeHolderList[410]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:NeckLow.scaleZ" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:effector4.blendIKAnkleJointR" 
 		"JakeRN.placeHolderList[411]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:NeckLow.visibility" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:effector4.blendIKAnkleJointR" 
 		"JakeRN.placeHolderList[412]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head.translateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:effector4.visibility" 
 		"JakeRN.placeHolderList[413]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head.translateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:effector4.rotateX" 
 		"JakeRN.placeHolderList[414]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head.translateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:effector4.rotateY" 
 		"JakeRN.placeHolderList[415]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head.rotateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:effector4.rotateZ" 
 		"JakeRN.placeHolderList[416]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head.rotateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:effector4.scaleX" 
 		"JakeRN.placeHolderList[417]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head.rotateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:effector4.scaleY" 
 		"JakeRN.placeHolderList[418]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head.scaleX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:effector4.scaleZ" 
 		"JakeRN.placeHolderList[419]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head.scaleY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Hips|Jake:BaseChar2:IKLeg_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKHipJoint_R|Jake:BaseChar2:IKKneeJoint_R|Jake:BaseChar2:effector4.hideDisplay" 
 		"JakeRN.placeHolderList[420]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head.scaleZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine.visibility" 
 		"JakeRN.placeHolderList[421]" ""
-		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head.blendParent1" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper.translateX" 
 		"JakeRN.placeHolderList[422]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head.blendParent1" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper.translateX" 
 		"JakeRN.placeHolderList[423]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head.visibility" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper.translateZ" 
 		"JakeRN.placeHolderList[424]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head|Jake:BaseChar2:Head_parentConstraint1.nodeState" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper.translateZ" 
 		"JakeRN.placeHolderList[425]" ""
-		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head|Jake:BaseChar2:Head_parentConstraint1.constraintTranslateX" 
-		"JakeRN.placeHolderList[426]" "Jake:BaseChar2:Head.tx"
-		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head|Jake:BaseChar2:Head_parentConstraint1.constraintTranslateY" 
-		"JakeRN.placeHolderList[427]" "Jake:BaseChar2:Head.ty"
-		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head|Jake:BaseChar2:Head_parentConstraint1.constraintTranslateZ" 
-		"JakeRN.placeHolderList[428]" "Jake:BaseChar2:Head.tz"
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head|Jake:BaseChar2:Head_parentConstraint1.target[0].targetOffsetTranslateX" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper.translateY" 
+		"JakeRN.placeHolderList[426]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper.translateY" 
+		"JakeRN.placeHolderList[427]" ""
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper.rotateX" 
+		"JakeRN.placeHolderList[428]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper.rotateX" 
 		"JakeRN.placeHolderList[429]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head|Jake:BaseChar2:Head_parentConstraint1.target[0].targetOffsetTranslateY" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper.rotateY" 
 		"JakeRN.placeHolderList[430]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head|Jake:BaseChar2:Head_parentConstraint1.target[0].targetOffsetTranslateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper.rotateY" 
 		"JakeRN.placeHolderList[431]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head|Jake:BaseChar2:Head_parentConstraint1.target[0].targetOffsetRotateX" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper.rotateZ" 
 		"JakeRN.placeHolderList[432]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head|Jake:BaseChar2:Head_parentConstraint1.target[0].targetOffsetRotateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper.rotateZ" 
 		"JakeRN.placeHolderList[433]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head|Jake:BaseChar2:Head_parentConstraint1.target[0].targetOffsetRotateZ" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper.visibility" 
 		"JakeRN.placeHolderList[434]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head|Jake:BaseChar2:Head_parentConstraint1.NeckLowW0" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper.visibility" 
 		"JakeRN.placeHolderList[435]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head|Jake:BaseChar2:Head_parentConstraint1.interpType" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1.translateX" 
 		"JakeRN.placeHolderList[436]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head|Jake:BaseChar2:Head_parentConstraint1.rotationDecompositionTargetX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1.translateZ" 
 		"JakeRN.placeHolderList[437]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head|Jake:BaseChar2:Head_parentConstraint1.rotationDecompositionTargetY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1.translateY" 
 		"JakeRN.placeHolderList[438]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head|Jake:BaseChar2:Head_parentConstraint1.rotationDecompositionTargetZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1.rotateX" 
 		"JakeRN.placeHolderList[439]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L.visibility" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1.rotateY" 
 		"JakeRN.placeHolderList[440]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L.translateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1.rotateZ" 
 		"JakeRN.placeHolderList[441]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L.translateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1.visibility" 
 		"JakeRN.placeHolderList[442]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L.translateZ" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders.translateX" 
 		"JakeRN.placeHolderList[443]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L.rotateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders.translateX" 
 		"JakeRN.placeHolderList[444]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L.rotateY" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders.translateZ" 
 		"JakeRN.placeHolderList[445]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L.rotateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders.translateZ" 
 		"JakeRN.placeHolderList[446]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L.scaleX" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders.translateY" 
 		"JakeRN.placeHolderList[447]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L.scaleY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders.translateY" 
 		"JakeRN.placeHolderList[448]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L.scaleZ" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders.rotateX" 
 		"JakeRN.placeHolderList[449]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L.visibility" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders.rotateX" 
 		"JakeRN.placeHolderList[450]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L|Jake:BaseChar2:FKElbow_L.translateX" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders.rotateY" 
 		"JakeRN.placeHolderList[451]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L|Jake:BaseChar2:FKElbow_L.translateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders.rotateY" 
 		"JakeRN.placeHolderList[452]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L|Jake:BaseChar2:FKElbow_L.translateY" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders.rotateZ" 
 		"JakeRN.placeHolderList[453]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L|Jake:BaseChar2:FKElbow_L.rotateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders.rotateZ" 
 		"JakeRN.placeHolderList[454]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L|Jake:BaseChar2:FKElbow_L.rotateY" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders.visibility" 
 		"JakeRN.placeHolderList[455]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L|Jake:BaseChar2:FKElbow_L.rotateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders.visibility" 
 		"JakeRN.placeHolderList[456]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L|Jake:BaseChar2:FKElbow_L.scaleX" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:NeckLow.translateX" 
 		"JakeRN.placeHolderList[457]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L|Jake:BaseChar2:FKElbow_L.scaleY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:NeckLow.translateX" 
 		"JakeRN.placeHolderList[458]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L|Jake:BaseChar2:FKElbow_L.scaleZ" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:NeckLow.translateZ" 
 		"JakeRN.placeHolderList[459]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L|Jake:BaseChar2:FKElbow_L.visibility" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:NeckLow.translateZ" 
 		"JakeRN.placeHolderList[460]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L|Jake:BaseChar2:FKElbow_L|Jake:BaseChar2:FKWrist_L.translateX" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:NeckLow.translateY" 
 		"JakeRN.placeHolderList[461]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L|Jake:BaseChar2:FKElbow_L|Jake:BaseChar2:FKWrist_L.translateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:NeckLow.translateY" 
 		"JakeRN.placeHolderList[462]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L|Jake:BaseChar2:FKElbow_L|Jake:BaseChar2:FKWrist_L.translateZ" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:NeckLow.rotateX" 
 		"JakeRN.placeHolderList[463]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L|Jake:BaseChar2:FKElbow_L|Jake:BaseChar2:FKWrist_L.rotateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:NeckLow.rotateX" 
 		"JakeRN.placeHolderList[464]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L|Jake:BaseChar2:FKElbow_L|Jake:BaseChar2:FKWrist_L.rotateX" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:NeckLow.rotateY" 
 		"JakeRN.placeHolderList[465]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L|Jake:BaseChar2:FKElbow_L|Jake:BaseChar2:FKWrist_L.rotateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:NeckLow.rotateY" 
 		"JakeRN.placeHolderList[466]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L|Jake:BaseChar2:FKElbow_L|Jake:BaseChar2:FKWrist_L.scaleX" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:NeckLow.rotateZ" 
 		"JakeRN.placeHolderList[467]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L|Jake:BaseChar2:FKElbow_L|Jake:BaseChar2:FKWrist_L.scaleY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:NeckLow.rotateZ" 
 		"JakeRN.placeHolderList[468]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L|Jake:BaseChar2:FKElbow_L|Jake:BaseChar2:FKWrist_L.scaleZ" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:NeckLow.scaleX" 
 		"JakeRN.placeHolderList[469]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L|Jake:BaseChar2:FKElbow_L|Jake:BaseChar2:FKWrist_L.visibility" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:NeckLow.scaleX" 
 		"JakeRN.placeHolderList[470]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R.visibility" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:NeckLow.scaleY" 
 		"JakeRN.placeHolderList[471]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R.translateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:NeckLow.scaleY" 
 		"JakeRN.placeHolderList[472]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R.translateZ" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:NeckLow.scaleZ" 
 		"JakeRN.placeHolderList[473]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R.translateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:NeckLow.scaleZ" 
 		"JakeRN.placeHolderList[474]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R.rotateX" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:NeckLow.visibility" 
 		"JakeRN.placeHolderList[475]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R.rotateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:NeckLow.visibility" 
 		"JakeRN.placeHolderList[476]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R.rotateZ" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head.translateX" 
 		"JakeRN.placeHolderList[477]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R.scaleX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head.translateX" 
 		"JakeRN.placeHolderList[478]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R.scaleY" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head.translateY" 
 		"JakeRN.placeHolderList[479]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R.scaleZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head.translateY" 
 		"JakeRN.placeHolderList[480]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R.visibility" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head.translateZ" 
 		"JakeRN.placeHolderList[481]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R|Jake:BaseChar2:FKElbow_R.translateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head.translateZ" 
 		"JakeRN.placeHolderList[482]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R|Jake:BaseChar2:FKElbow_R.translateZ" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head.rotateZ" 
 		"JakeRN.placeHolderList[483]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R|Jake:BaseChar2:FKElbow_R.translateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head.rotateZ" 
 		"JakeRN.placeHolderList[484]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R|Jake:BaseChar2:FKElbow_R.rotateX" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head.rotateX" 
 		"JakeRN.placeHolderList[485]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R|Jake:BaseChar2:FKElbow_R.rotateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head.rotateX" 
 		"JakeRN.placeHolderList[486]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R|Jake:BaseChar2:FKElbow_R.rotateZ" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head.rotateY" 
 		"JakeRN.placeHolderList[487]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R|Jake:BaseChar2:FKElbow_R.scaleX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head.rotateY" 
 		"JakeRN.placeHolderList[488]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R|Jake:BaseChar2:FKElbow_R.scaleY" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head.scaleX" 
 		"JakeRN.placeHolderList[489]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R|Jake:BaseChar2:FKElbow_R.scaleZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head.scaleX" 
 		"JakeRN.placeHolderList[490]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R|Jake:BaseChar2:FKElbow_R.visibility" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head.scaleY" 
 		"JakeRN.placeHolderList[491]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R|Jake:BaseChar2:FKElbow_R|Jake:BaseChar2:FKWrist_R.translateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head.scaleY" 
 		"JakeRN.placeHolderList[492]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R|Jake:BaseChar2:FKElbow_R|Jake:BaseChar2:FKWrist_R.translateY" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head.scaleZ" 
 		"JakeRN.placeHolderList[493]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R|Jake:BaseChar2:FKElbow_R|Jake:BaseChar2:FKWrist_R.translateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head.scaleZ" 
 		"JakeRN.placeHolderList[494]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R|Jake:BaseChar2:FKElbow_R|Jake:BaseChar2:FKWrist_R.rotateZ" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head.blendParent1" 
 		"JakeRN.placeHolderList[495]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R|Jake:BaseChar2:FKElbow_R|Jake:BaseChar2:FKWrist_R.rotateX" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head.blendParent1" 
 		"JakeRN.placeHolderList[496]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R|Jake:BaseChar2:FKElbow_R|Jake:BaseChar2:FKWrist_R.rotateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head.blendParent1" 
 		"JakeRN.placeHolderList[497]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R|Jake:BaseChar2:FKElbow_R|Jake:BaseChar2:FKWrist_R.scaleX" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head.visibility" 
 		"JakeRN.placeHolderList[498]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R|Jake:BaseChar2:FKElbow_R|Jake:BaseChar2:FKWrist_R.scaleY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head.visibility" 
 		"JakeRN.placeHolderList[499]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R|Jake:BaseChar2:FKElbow_R|Jake:BaseChar2:FKWrist_R.scaleZ" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head|Jake:BaseChar2:Head_parentConstraint1.nodeState" 
 		"JakeRN.placeHolderList[500]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R|Jake:BaseChar2:FKElbow_R|Jake:BaseChar2:FKWrist_R.visibility" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head|Jake:BaseChar2:Head_parentConstraint1.nodeState" 
 		"JakeRN.placeHolderList[501]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R.visibility" 
-		"JakeRN.placeHolderList[502]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints.visibility" 
-		"JakeRN.placeHolderList[503]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R.translateX" 
-		"JakeRN.placeHolderList[504]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R.translateY" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head|Jake:BaseChar2:Head_parentConstraint1.constraintTranslateX" 
+		"JakeRN.placeHolderList[502]" "Jake:BaseChar2:Head.tx"
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head|Jake:BaseChar2:Head_parentConstraint1.constraintTranslateY" 
+		"JakeRN.placeHolderList[503]" "Jake:BaseChar2:Head.ty"
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head|Jake:BaseChar2:Head_parentConstraint1.constraintTranslateZ" 
+		"JakeRN.placeHolderList[504]" "Jake:BaseChar2:Head.tz"
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head|Jake:BaseChar2:Head_parentConstraint1.target[0].targetOffsetTranslateX" 
 		"JakeRN.placeHolderList[505]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R.translateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head|Jake:BaseChar2:Head_parentConstraint1.target[0].targetOffsetTranslateX" 
 		"JakeRN.placeHolderList[506]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R.rotateX" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head|Jake:BaseChar2:Head_parentConstraint1.target[0].targetOffsetTranslateY" 
 		"JakeRN.placeHolderList[507]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R.rotateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head|Jake:BaseChar2:Head_parentConstraint1.target[0].targetOffsetTranslateY" 
 		"JakeRN.placeHolderList[508]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R.rotateZ" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head|Jake:BaseChar2:Head_parentConstraint1.target[0].targetOffsetTranslateZ" 
 		"JakeRN.placeHolderList[509]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R.scaleX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head|Jake:BaseChar2:Head_parentConstraint1.target[0].targetOffsetTranslateZ" 
 		"JakeRN.placeHolderList[510]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R.scaleY" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head|Jake:BaseChar2:Head_parentConstraint1.target[0].targetOffsetRotateX" 
 		"JakeRN.placeHolderList[511]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R.scaleZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head|Jake:BaseChar2:Head_parentConstraint1.target[0].targetOffsetRotateX" 
 		"JakeRN.placeHolderList[512]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R.visibility" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head|Jake:BaseChar2:Head_parentConstraint1.target[0].targetOffsetRotateY" 
 		"JakeRN.placeHolderList[513]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R.lockInfluenceWeights" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head|Jake:BaseChar2:Head_parentConstraint1.target[0].targetOffsetRotateY" 
 		"JakeRN.placeHolderList[514]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R.translateX" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head|Jake:BaseChar2:Head_parentConstraint1.target[0].targetOffsetRotateZ" 
 		"JakeRN.placeHolderList[515]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R.translateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head|Jake:BaseChar2:Head_parentConstraint1.target[0].targetOffsetRotateZ" 
 		"JakeRN.placeHolderList[516]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R.translateZ" 
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head|Jake:BaseChar2:Head_parentConstraint1.NeckLowW0" 
 		"JakeRN.placeHolderList[517]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R.rotateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head|Jake:BaseChar2:Head_parentConstraint1.NeckLowW0" 
 		"JakeRN.placeHolderList[518]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R.rotateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head|Jake:BaseChar2:Head_parentConstraint1.interpType" 
 		"JakeRN.placeHolderList[519]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R.rotateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head|Jake:BaseChar2:Head_parentConstraint1.rotationDecompositionTargetX" 
 		"JakeRN.placeHolderList[520]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R.scaleX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head|Jake:BaseChar2:Head_parentConstraint1.rotationDecompositionTargetY" 
 		"JakeRN.placeHolderList[521]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R.scaleY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:Head|Jake:BaseChar2:Head_parentConstraint1.rotationDecompositionTargetZ" 
 		"JakeRN.placeHolderList[522]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R.scaleZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L.visibility" 
 		"JakeRN.placeHolderList[523]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R.visibility" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L.translateX" 
 		"JakeRN.placeHolderList[524]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R.lockInfluenceWeights" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L.translateY" 
 		"JakeRN.placeHolderList[525]" ""
-		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:IKWristJoint_R.translateX" 
-		"JakeRN.placeHolderList[526]" "Jake:BaseChar2:effector1.tx"
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:IKWristJoint_R.translateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L.translateZ" 
+		"JakeRN.placeHolderList[526]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L.rotateX" 
 		"JakeRN.placeHolderList[527]" ""
-		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:IKWristJoint_R.translateY" 
-		"JakeRN.placeHolderList[528]" "Jake:BaseChar2:effector1.ty"
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:IKWristJoint_R.translateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L.rotateY" 
+		"JakeRN.placeHolderList[528]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L.rotateZ" 
 		"JakeRN.placeHolderList[529]" ""
-		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:IKWristJoint_R.translateZ" 
-		"JakeRN.placeHolderList[530]" "Jake:BaseChar2:effector1.tz"
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:IKWristJoint_R.translateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L.scaleX" 
+		"JakeRN.placeHolderList[530]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L.scaleY" 
 		"JakeRN.placeHolderList[531]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:IKWristJoint_R.rotateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L.scaleZ" 
 		"JakeRN.placeHolderList[532]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:IKWristJoint_R.rotateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L.visibility" 
 		"JakeRN.placeHolderList[533]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:IKWristJoint_R.rotateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L|Jake:BaseChar2:FKElbow_L.translateX" 
 		"JakeRN.placeHolderList[534]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:IKWristJoint_R.scaleX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L|Jake:BaseChar2:FKElbow_L.translateZ" 
 		"JakeRN.placeHolderList[535]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:IKWristJoint_R.scaleY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L|Jake:BaseChar2:FKElbow_L.translateY" 
 		"JakeRN.placeHolderList[536]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:IKWristJoint_R.scaleZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L|Jake:BaseChar2:FKElbow_L.rotateX" 
 		"JakeRN.placeHolderList[537]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:IKWristJoint_R.visibility" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L|Jake:BaseChar2:FKElbow_L.rotateY" 
 		"JakeRN.placeHolderList[538]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:IKWristJoint_R.lockInfluenceWeights" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L|Jake:BaseChar2:FKElbow_L.rotateZ" 
 		"JakeRN.placeHolderList[539]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:effector1.translateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L|Jake:BaseChar2:FKElbow_L.scaleX" 
 		"JakeRN.placeHolderList[540]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:effector1.translateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L|Jake:BaseChar2:FKElbow_L.scaleY" 
 		"JakeRN.placeHolderList[541]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:effector1.translateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L|Jake:BaseChar2:FKElbow_L.scaleZ" 
 		"JakeRN.placeHolderList[542]" ""
-		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:effector1.blendIKWristJointR" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L|Jake:BaseChar2:FKElbow_L.visibility" 
 		"JakeRN.placeHolderList[543]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:effector1.blendIKWristJointR" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L|Jake:BaseChar2:FKElbow_L|Jake:BaseChar2:FKWrist_L.translateX" 
 		"JakeRN.placeHolderList[544]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:effector1.visibility" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L|Jake:BaseChar2:FKElbow_L|Jake:BaseChar2:FKWrist_L.translateY" 
 		"JakeRN.placeHolderList[545]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:effector1.rotateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L|Jake:BaseChar2:FKElbow_L|Jake:BaseChar2:FKWrist_L.translateZ" 
 		"JakeRN.placeHolderList[546]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:effector1.rotateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L|Jake:BaseChar2:FKElbow_L|Jake:BaseChar2:FKWrist_L.rotateY" 
 		"JakeRN.placeHolderList[547]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:effector1.rotateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L|Jake:BaseChar2:FKElbow_L|Jake:BaseChar2:FKWrist_L.rotateX" 
 		"JakeRN.placeHolderList[548]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:effector1.scaleX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L|Jake:BaseChar2:FKElbow_L|Jake:BaseChar2:FKWrist_L.rotateZ" 
 		"JakeRN.placeHolderList[549]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:effector1.scaleY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L|Jake:BaseChar2:FKElbow_L|Jake:BaseChar2:FKWrist_L.scaleX" 
 		"JakeRN.placeHolderList[550]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:effector1.scaleZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L|Jake:BaseChar2:FKElbow_L|Jake:BaseChar2:FKWrist_L.scaleY" 
 		"JakeRN.placeHolderList[551]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:effector1.hideDisplay" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L|Jake:BaseChar2:FKElbow_L|Jake:BaseChar2:FKWrist_L.scaleZ" 
 		"JakeRN.placeHolderList[552]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L.visibility" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_L|Jake:BaseChar2:FKSShoulder_L|Jake:BaseChar2:FKElbow_L|Jake:BaseChar2:FKWrist_L.visibility" 
 		"JakeRN.placeHolderList[553]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints.visibility" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R.visibility" 
 		"JakeRN.placeHolderList[554]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L.translateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R.translateX" 
 		"JakeRN.placeHolderList[555]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L.translateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R.translateZ" 
 		"JakeRN.placeHolderList[556]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L.translateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R.translateY" 
 		"JakeRN.placeHolderList[557]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L.rotateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R.rotateX" 
 		"JakeRN.placeHolderList[558]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L.rotateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R.rotateY" 
 		"JakeRN.placeHolderList[559]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L.rotateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R.rotateZ" 
 		"JakeRN.placeHolderList[560]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L.scaleX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R.scaleX" 
 		"JakeRN.placeHolderList[561]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L.scaleY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R.scaleY" 
 		"JakeRN.placeHolderList[562]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L.scaleZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R.scaleZ" 
 		"JakeRN.placeHolderList[563]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L.visibility" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R.visibility" 
 		"JakeRN.placeHolderList[564]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L.lockInfluenceWeights" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R|Jake:BaseChar2:FKElbow_R.translateX" 
 		"JakeRN.placeHolderList[565]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L.translateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R|Jake:BaseChar2:FKElbow_R.translateZ" 
 		"JakeRN.placeHolderList[566]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L.translateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R|Jake:BaseChar2:FKElbow_R.translateY" 
 		"JakeRN.placeHolderList[567]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L.translateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R|Jake:BaseChar2:FKElbow_R.rotateX" 
 		"JakeRN.placeHolderList[568]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L.rotateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R|Jake:BaseChar2:FKElbow_R.rotateY" 
 		"JakeRN.placeHolderList[569]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L.rotateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R|Jake:BaseChar2:FKElbow_R.rotateZ" 
 		"JakeRN.placeHolderList[570]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L.rotateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R|Jake:BaseChar2:FKElbow_R.scaleX" 
 		"JakeRN.placeHolderList[571]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L.scaleX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R|Jake:BaseChar2:FKElbow_R.scaleY" 
 		"JakeRN.placeHolderList[572]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L.scaleY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R|Jake:BaseChar2:FKElbow_R.scaleZ" 
 		"JakeRN.placeHolderList[573]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L.scaleZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R|Jake:BaseChar2:FKElbow_R.visibility" 
 		"JakeRN.placeHolderList[574]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L.visibility" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R|Jake:BaseChar2:FKElbow_R|Jake:BaseChar2:FKWrist_R.translateX" 
 		"JakeRN.placeHolderList[575]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L.lockInfluenceWeights" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R|Jake:BaseChar2:FKElbow_R|Jake:BaseChar2:FKWrist_R.translateY" 
 		"JakeRN.placeHolderList[576]" ""
-		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L|Jake:BaseChar2:IKWristJoint_L.translateX" 
-		"JakeRN.placeHolderList[577]" "Jake:BaseChar2:effector2.tx"
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L|Jake:BaseChar2:IKWristJoint_L.translateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R|Jake:BaseChar2:FKElbow_R|Jake:BaseChar2:FKWrist_R.translateZ" 
+		"JakeRN.placeHolderList[577]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R|Jake:BaseChar2:FKElbow_R|Jake:BaseChar2:FKWrist_R.rotateZ" 
 		"JakeRN.placeHolderList[578]" ""
-		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L|Jake:BaseChar2:IKWristJoint_L.translateY" 
-		"JakeRN.placeHolderList[579]" "Jake:BaseChar2:effector2.ty"
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L|Jake:BaseChar2:IKWristJoint_L.translateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R|Jake:BaseChar2:FKElbow_R|Jake:BaseChar2:FKWrist_R.rotateX" 
+		"JakeRN.placeHolderList[579]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R|Jake:BaseChar2:FKElbow_R|Jake:BaseChar2:FKWrist_R.rotateY" 
 		"JakeRN.placeHolderList[580]" ""
-		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L|Jake:BaseChar2:IKWristJoint_L.translateZ" 
-		"JakeRN.placeHolderList[581]" "Jake:BaseChar2:effector2.tz"
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L|Jake:BaseChar2:IKWristJoint_L.translateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R|Jake:BaseChar2:FKElbow_R|Jake:BaseChar2:FKWrist_R.scaleX" 
+		"JakeRN.placeHolderList[581]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R|Jake:BaseChar2:FKElbow_R|Jake:BaseChar2:FKWrist_R.scaleY" 
 		"JakeRN.placeHolderList[582]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L|Jake:BaseChar2:IKWristJoint_L.rotateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R|Jake:BaseChar2:FKElbow_R|Jake:BaseChar2:FKWrist_R.scaleZ" 
 		"JakeRN.placeHolderList[583]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L|Jake:BaseChar2:IKWristJoint_L.rotateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:FKArm_R|Jake:BaseChar2:FKSShoulder_R|Jake:BaseChar2:FKElbow_R|Jake:BaseChar2:FKWrist_R.visibility" 
 		"JakeRN.placeHolderList[584]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L|Jake:BaseChar2:IKWristJoint_L.rotateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R.visibility" 
 		"JakeRN.placeHolderList[585]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L|Jake:BaseChar2:IKWristJoint_L.scaleX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints.visibility" 
 		"JakeRN.placeHolderList[586]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L|Jake:BaseChar2:IKWristJoint_L.scaleY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R.translateX" 
 		"JakeRN.placeHolderList[587]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L|Jake:BaseChar2:IKWristJoint_L.scaleZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R.translateY" 
 		"JakeRN.placeHolderList[588]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L|Jake:BaseChar2:IKWristJoint_L.visibility" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R.translateZ" 
 		"JakeRN.placeHolderList[589]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L|Jake:BaseChar2:IKWristJoint_L.lockInfluenceWeights" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R.rotateX" 
 		"JakeRN.placeHolderList[590]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L|Jake:BaseChar2:effector2.translateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R.rotateY" 
 		"JakeRN.placeHolderList[591]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L|Jake:BaseChar2:effector2.translateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R.rotateZ" 
 		"JakeRN.placeHolderList[592]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L|Jake:BaseChar2:effector2.translateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R.scaleX" 
 		"JakeRN.placeHolderList[593]" ""
-		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L|Jake:BaseChar2:effector2.blendIKWristJointL" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R.scaleY" 
 		"JakeRN.placeHolderList[594]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L|Jake:BaseChar2:effector2.blendIKWristJointL" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R.scaleZ" 
 		"JakeRN.placeHolderList[595]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L|Jake:BaseChar2:effector2.visibility" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R.visibility" 
 		"JakeRN.placeHolderList[596]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L|Jake:BaseChar2:effector2.rotateX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R.lockInfluenceWeights" 
 		"JakeRN.placeHolderList[597]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L|Jake:BaseChar2:effector2.rotateY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R.translateX" 
 		"JakeRN.placeHolderList[598]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L|Jake:BaseChar2:effector2.rotateZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R.translateY" 
 		"JakeRN.placeHolderList[599]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L|Jake:BaseChar2:effector2.scaleX" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R.translateZ" 
 		"JakeRN.placeHolderList[600]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L|Jake:BaseChar2:effector2.scaleY" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R.rotateX" 
 		"JakeRN.placeHolderList[601]" ""
-		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L|Jake:BaseChar2:effector2.scaleZ" 
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R.rotateY" 
 		"JakeRN.placeHolderList[602]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R.rotateZ" 
+		"JakeRN.placeHolderList[603]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R.scaleX" 
+		"JakeRN.placeHolderList[604]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R.scaleY" 
+		"JakeRN.placeHolderList[605]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R.scaleZ" 
+		"JakeRN.placeHolderList[606]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R.visibility" 
+		"JakeRN.placeHolderList[607]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R.lockInfluenceWeights" 
+		"JakeRN.placeHolderList[608]" ""
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:IKWristJoint_R.translateX" 
+		"JakeRN.placeHolderList[609]" "Jake:BaseChar2:effector1.tx"
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:IKWristJoint_R.translateX" 
+		"JakeRN.placeHolderList[610]" ""
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:IKWristJoint_R.translateY" 
+		"JakeRN.placeHolderList[611]" "Jake:BaseChar2:effector1.ty"
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:IKWristJoint_R.translateY" 
+		"JakeRN.placeHolderList[612]" ""
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:IKWristJoint_R.translateZ" 
+		"JakeRN.placeHolderList[613]" "Jake:BaseChar2:effector1.tz"
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:IKWristJoint_R.translateZ" 
+		"JakeRN.placeHolderList[614]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:IKWristJoint_R.rotateX" 
+		"JakeRN.placeHolderList[615]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:IKWristJoint_R.rotateY" 
+		"JakeRN.placeHolderList[616]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:IKWristJoint_R.rotateZ" 
+		"JakeRN.placeHolderList[617]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:IKWristJoint_R.scaleX" 
+		"JakeRN.placeHolderList[618]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:IKWristJoint_R.scaleY" 
+		"JakeRN.placeHolderList[619]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:IKWristJoint_R.scaleZ" 
+		"JakeRN.placeHolderList[620]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:IKWristJoint_R.visibility" 
+		"JakeRN.placeHolderList[621]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:IKWristJoint_R.lockInfluenceWeights" 
+		"JakeRN.placeHolderList[622]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:effector1.translateX" 
+		"JakeRN.placeHolderList[623]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:effector1.translateY" 
+		"JakeRN.placeHolderList[624]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:effector1.translateZ" 
+		"JakeRN.placeHolderList[625]" ""
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:effector1.blendIKWristJointR" 
+		"JakeRN.placeHolderList[626]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:effector1.blendIKWristJointR" 
+		"JakeRN.placeHolderList[627]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:effector1.visibility" 
+		"JakeRN.placeHolderList[628]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:effector1.rotateX" 
+		"JakeRN.placeHolderList[629]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:effector1.rotateY" 
+		"JakeRN.placeHolderList[630]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:effector1.rotateZ" 
+		"JakeRN.placeHolderList[631]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:effector1.scaleX" 
+		"JakeRN.placeHolderList[632]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:effector1.scaleY" 
+		"JakeRN.placeHolderList[633]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:effector1.scaleZ" 
+		"JakeRN.placeHolderList[634]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_R|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_R|Jake:BaseChar2:IKElbowJoint_R|Jake:BaseChar2:effector1.hideDisplay" 
+		"JakeRN.placeHolderList[635]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L.visibility" 
+		"JakeRN.placeHolderList[636]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints.visibility" 
+		"JakeRN.placeHolderList[637]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L.translateX" 
+		"JakeRN.placeHolderList[638]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L.translateY" 
+		"JakeRN.placeHolderList[639]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L.translateZ" 
+		"JakeRN.placeHolderList[640]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L.rotateX" 
+		"JakeRN.placeHolderList[641]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L.rotateY" 
+		"JakeRN.placeHolderList[642]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L.rotateZ" 
+		"JakeRN.placeHolderList[643]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L.scaleX" 
+		"JakeRN.placeHolderList[644]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L.scaleY" 
+		"JakeRN.placeHolderList[645]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L.scaleZ" 
+		"JakeRN.placeHolderList[646]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L.visibility" 
+		"JakeRN.placeHolderList[647]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L.lockInfluenceWeights" 
+		"JakeRN.placeHolderList[648]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L.translateX" 
+		"JakeRN.placeHolderList[649]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L.translateY" 
+		"JakeRN.placeHolderList[650]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L.translateZ" 
+		"JakeRN.placeHolderList[651]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L.rotateX" 
+		"JakeRN.placeHolderList[652]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L.rotateY" 
+		"JakeRN.placeHolderList[653]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L.rotateZ" 
+		"JakeRN.placeHolderList[654]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L.scaleX" 
+		"JakeRN.placeHolderList[655]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L.scaleY" 
+		"JakeRN.placeHolderList[656]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L.scaleZ" 
+		"JakeRN.placeHolderList[657]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L.visibility" 
+		"JakeRN.placeHolderList[658]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L.lockInfluenceWeights" 
+		"JakeRN.placeHolderList[659]" ""
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L|Jake:BaseChar2:IKWristJoint_L.translateX" 
+		"JakeRN.placeHolderList[660]" "Jake:BaseChar2:effector2.tx"
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L|Jake:BaseChar2:IKWristJoint_L.translateX" 
+		"JakeRN.placeHolderList[661]" ""
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L|Jake:BaseChar2:IKWristJoint_L.translateY" 
+		"JakeRN.placeHolderList[662]" "Jake:BaseChar2:effector2.ty"
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L|Jake:BaseChar2:IKWristJoint_L.translateY" 
+		"JakeRN.placeHolderList[663]" ""
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L|Jake:BaseChar2:IKWristJoint_L.translateZ" 
+		"JakeRN.placeHolderList[664]" "Jake:BaseChar2:effector2.tz"
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L|Jake:BaseChar2:IKWristJoint_L.translateZ" 
+		"JakeRN.placeHolderList[665]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L|Jake:BaseChar2:IKWristJoint_L.rotateX" 
+		"JakeRN.placeHolderList[666]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L|Jake:BaseChar2:IKWristJoint_L.rotateY" 
+		"JakeRN.placeHolderList[667]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L|Jake:BaseChar2:IKWristJoint_L.rotateZ" 
+		"JakeRN.placeHolderList[668]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L|Jake:BaseChar2:IKWristJoint_L.scaleX" 
+		"JakeRN.placeHolderList[669]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L|Jake:BaseChar2:IKWristJoint_L.scaleY" 
+		"JakeRN.placeHolderList[670]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L|Jake:BaseChar2:IKWristJoint_L.scaleZ" 
+		"JakeRN.placeHolderList[671]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L|Jake:BaseChar2:IKWristJoint_L.visibility" 
+		"JakeRN.placeHolderList[672]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L|Jake:BaseChar2:IKWristJoint_L.lockInfluenceWeights" 
+		"JakeRN.placeHolderList[673]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L|Jake:BaseChar2:effector2.translateX" 
+		"JakeRN.placeHolderList[674]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L|Jake:BaseChar2:effector2.translateY" 
+		"JakeRN.placeHolderList[675]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L|Jake:BaseChar2:effector2.translateZ" 
+		"JakeRN.placeHolderList[676]" ""
+		5 3 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L|Jake:BaseChar2:effector2.blendIKWristJointL" 
+		"JakeRN.placeHolderList[677]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L|Jake:BaseChar2:effector2.blendIKWristJointL" 
+		"JakeRN.placeHolderList[678]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L|Jake:BaseChar2:effector2.visibility" 
+		"JakeRN.placeHolderList[679]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L|Jake:BaseChar2:effector2.rotateX" 
+		"JakeRN.placeHolderList[680]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L|Jake:BaseChar2:effector2.rotateY" 
+		"JakeRN.placeHolderList[681]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L|Jake:BaseChar2:effector2.rotateZ" 
+		"JakeRN.placeHolderList[682]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L|Jake:BaseChar2:effector2.scaleX" 
+		"JakeRN.placeHolderList[683]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L|Jake:BaseChar2:effector2.scaleY" 
+		"JakeRN.placeHolderList[684]" ""
+		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L|Jake:BaseChar2:effector2.scaleZ" 
+		"JakeRN.placeHolderList[685]" ""
 		5 4 "JakeRN" "|Jake:Jake|Jake:BaseChar2:CharacterBase|Jake:BaseChar2:Rig|Jake:BaseChar2:Root|Jake:BaseChar2:Core|Jake:BaseChar2:Spine|Jake:BaseChar2:WaistUpper|Jake:BaseChar2:Spine1|Jake:BaseChar2:SpineShoulders|Jake:BaseChar2:IKArm_L|Jake:BaseChar2:Joints|Jake:BaseChar2:IKShoulderJoint_L|Jake:BaseChar2:IKElbowJoint_L|Jake:BaseChar2:effector2.hideDisplay" 
-		"JakeRN.placeHolderList[603]" "";
+		"JakeRN.placeHolderList[686]" "";
 	setAttr ".ptag" -type "string" "";
 lockNode -l 1 ;
 createNode displayLayer -n "lockEverythingExceptRig";
@@ -5887,31 +6142,34 @@ createNode animCurveTL -n "ikHandle3_translateZ";
 	setAttr ".ots[0]"  18;
 createNode animCurveTL -n "IKArmTarget_R_translateX";
 	rename -uid "8968C7B0-4617-8F55-9493-B39FAEABBF99";
-	setAttr ".tan" 18;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr ".ktv[0]"  0 39.574399566621992;
-	setAttr ".kot[0]"  5;
-	setAttr ".kox[0]"  0;
-	setAttr ".koy[0]"  0;
-	setAttr ".ots[0]"  18;
+	setAttr -s 3 ".ktv[0:2]"  0 39.574399566621992 935 39.77399220918177
+		 945 42.608486009020631;
+	setAttr -s 3 ".kit[0:2]"  18 16 16;
+	setAttr -s 3 ".kox[0:2]"  0 0 0;
+	setAttr -s 3 ".koy[0:2]"  0 0 0;
+	setAttr -s 3 ".ots[0:2]"  18 0 0;
 createNode animCurveTL -n "IKArmTarget_R_translateY";
 	rename -uid "D9831A81-470D-8311-B25A-35BF7B56ABD1";
-	setAttr ".tan" 18;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr ".ktv[0]"  0 21.27855226780116;
-	setAttr ".kot[0]"  5;
-	setAttr ".kox[0]"  0;
-	setAttr ".koy[0]"  0;
-	setAttr ".ots[0]"  18;
+	setAttr -s 3 ".ktv[0:2]"  0 21.27855226780116 935 10.085838793078096
+		 945 -1.7403343295660108;
+	setAttr -s 3 ".kit[0:2]"  18 16 16;
+	setAttr -s 3 ".kox[0:2]"  0 0 0;
+	setAttr -s 3 ".koy[0:2]"  0 0 0;
+	setAttr -s 3 ".ots[0:2]"  18 0 0;
 createNode animCurveTL -n "IKArmTarget_R_translateZ";
 	rename -uid "4820F8F7-4FCE-B995-59D2-8CA4C0508A8B";
-	setAttr ".tan" 18;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr ".ktv[0]"  0 36.080256963124526;
-	setAttr ".kot[0]"  5;
-	setAttr ".kox[0]"  0;
-	setAttr ".koy[0]"  0;
-	setAttr ".ots[0]"  18;
+	setAttr -s 4 ".ktv[0:3]"  0 36.080256963124526 935 51.039470083297957
+		 945 60.482620561034864 957 52.210164271113698;
+	setAttr -s 4 ".kit[0:3]"  18 16 16 16;
+	setAttr -s 4 ".kox[0:3]"  0 0 0 0;
+	setAttr -s 4 ".koy[0:3]"  0 0 0 0;
+	setAttr -s 4 ".ots[0:3]"  18 0 0 0;
 createNode animCurveTL -n "ikHandle1_translateX";
 	rename -uid "735014AF-4C3E-02E7-05BE-BFB05D1AA8A9";
 	setAttr ".tan" 18;
@@ -5941,31 +6199,33 @@ createNode animCurveTL -n "ikHandle1_translateZ";
 	setAttr ".ots[0]"  18;
 createNode animCurveTL -n "IKElbowTarget_R_translateX";
 	rename -uid "BE396F4A-454E-181D-C1FD-4D9574EB467B";
-	setAttr ".tan" 18;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr ".ktv[0]"  0 9.7349932908623114;
-	setAttr ".kot[0]"  5;
-	setAttr ".kox[0]"  0;
-	setAttr ".koy[0]"  0;
-	setAttr ".ots[0]"  18;
+	setAttr -s 2 ".ktv[0:1]"  0 9.7349932908623114 935 -9.5489327660566996;
+	setAttr -s 2 ".kit[0:1]"  18 16;
+	setAttr -s 2 ".kox[0:1]"  0 0;
+	setAttr -s 2 ".koy[0:1]"  0 0;
+	setAttr -s 2 ".ots[0:1]"  18 0;
 createNode animCurveTL -n "IKElbowTarget_R_translateY";
 	rename -uid "CD735C8B-4A65-7091-D2E8-64975B460F57";
-	setAttr ".tan" 18;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr ".ktv[0]"  0 -22.762613589439582;
-	setAttr ".kot[0]"  5;
-	setAttr ".kox[0]"  0;
-	setAttr ".koy[0]"  0;
-	setAttr ".ots[0]"  18;
+	setAttr -s 3 ".ktv[0:2]"  0 -22.762613589439582 935 -17.728734722966934
+		 945 -10.832567500776705;
+	setAttr -s 3 ".kit[0:2]"  18 16 16;
+	setAttr -s 3 ".kox[0:2]"  0 0 0;
+	setAttr -s 3 ".koy[0:2]"  0 0 0;
+	setAttr -s 3 ".ots[0:2]"  18 0 0;
 createNode animCurveTL -n "IKElbowTarget_R_translateZ";
 	rename -uid "6FCF4CB3-4543-669C-ECA2-D38E14BC1017";
-	setAttr ".tan" 18;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr ".ktv[0]"  0 63.89971883573898;
-	setAttr ".kot[0]"  5;
-	setAttr ".kox[0]"  0;
-	setAttr ".koy[0]"  0;
-	setAttr ".ots[0]"  18;
+	setAttr -s 3 ".ktv[0:2]"  0 63.89971883573898 935 62.399644156503832
+		 945 44.074743076380273;
+	setAttr -s 3 ".kit[0:2]"  18 16 16;
+	setAttr -s 3 ".kox[0:2]"  0 0 0;
+	setAttr -s 3 ".koy[0:2]"  0 0 0;
+	setAttr -s 3 ".ots[0:2]"  18 0 0;
 createNode animCurveTL -n "IKKneeTarget_R_translateX";
 	rename -uid "4079235C-4CBD-27F8-5097-64B7E1280341";
 	setAttr ".tan" 18;
@@ -6049,31 +6309,34 @@ createNode animCurveTL -n "ikHandle4_translateZ";
 	setAttr ".ots[0]"  18;
 createNode animCurveTL -n "IKArmTarget_L_translateX";
 	rename -uid "9E498825-4C39-7FDB-44E5-ECA9F302DAEA";
-	setAttr ".tan" 18;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr ".ktv[0]"  0 -51.714676945090503;
-	setAttr ".kot[0]"  5;
-	setAttr ".kox[0]"  0;
-	setAttr ".koy[0]"  0;
-	setAttr ".ots[0]"  18;
+	setAttr -s 5 ".ktv[0:4]"  0 -51.714676945090503 935 -42.483853293753818
+		 957 -37.556616564551618 975 -34.076256859524186 1004 -21.857303847784376;
+	setAttr -s 5 ".kit[0:4]"  18 16 16 16 16;
+	setAttr -s 5 ".kox[0:4]"  0 0 0 0 0;
+	setAttr -s 5 ".koy[0:4]"  0 0 0 0 0;
+	setAttr -s 5 ".ots[0:4]"  18 0 0 0 0;
 createNode animCurveTL -n "IKArmTarget_L_translateY";
 	rename -uid "6D6FB588-4702-F21B-6D28-B2A31E134F7B";
-	setAttr ".tan" 18;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr ".ktv[0]"  0 -9.9203634660847513;
-	setAttr ".kot[0]"  5;
-	setAttr ".kox[0]"  0;
-	setAttr ".koy[0]"  0;
-	setAttr ".ots[0]"  18;
+	setAttr -s 5 ".ktv[0:4]"  0 -9.9203634660847513 935 -12.434614392900158
+		 975 -1.5188004245574263 1004 10.583628589357005 1036 -10.583654911044974;
+	setAttr -s 5 ".kit[0:4]"  18 16 16 16 16;
+	setAttr -s 5 ".kox[0:4]"  0 0 0 0 0;
+	setAttr -s 5 ".koy[0:4]"  0 0 0 0 0;
+	setAttr -s 5 ".ots[0:4]"  18 0 0 0 0;
 createNode animCurveTL -n "IKArmTarget_L_translateZ";
 	rename -uid "20216CE6-4890-A814-6B0F-609B08D74E14";
-	setAttr ".tan" 18;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr ".ktv[0]"  0 42.871596957775189;
-	setAttr ".kot[0]"  5;
-	setAttr ".kox[0]"  0;
-	setAttr ".koy[0]"  0;
-	setAttr ".ots[0]"  18;
+	setAttr -s 6 ".ktv[0:5]"  0 42.871596957775189 935 41.018189777681116
+		 945 31.995148847124156 957 28.605459051601237 975 9.596710138822143 1004 -18.650687082756612;
+	setAttr -s 6 ".kit[0:5]"  18 16 16 16 16 16;
+	setAttr -s 6 ".kox[0:5]"  0 0 0 0 0 0;
+	setAttr -s 6 ".koy[0:5]"  0 0 0 0 0 0;
+	setAttr -s 6 ".ots[0:5]"  18 0 0 0 0 0;
 createNode animCurveTL -n "ikHandle2_translateX";
 	rename -uid "F6F630FD-46B7-11D3-4D47-61BCECA62C51";
 	setAttr ".tan" 18;
@@ -6103,31 +6366,33 @@ createNode animCurveTL -n "ikHandle2_translateZ";
 	setAttr ".ots[0]"  18;
 createNode animCurveTL -n "IKElbowTarget_L_translateX";
 	rename -uid "F4CC717D-4E06-E30F-2BF6-7F883C02734D";
-	setAttr ".tan" 18;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr ".ktv[0]"  0 23.733485185148631;
-	setAttr ".kot[0]"  5;
-	setAttr ".kox[0]"  0;
-	setAttr ".koy[0]"  0;
-	setAttr ".ots[0]"  18;
+	setAttr -s 3 ".ktv[0:2]"  0 23.733485185148631 975 -10.918847549989962
+		 1036 -23.132784199306165;
+	setAttr -s 3 ".kit[0:2]"  18 16 16;
+	setAttr -s 3 ".kox[0:2]"  0 0 0;
+	setAttr -s 3 ".koy[0:2]"  0 0 0;
+	setAttr -s 3 ".ots[0:2]"  18 0 0;
 createNode animCurveTL -n "IKElbowTarget_L_translateY";
 	rename -uid "79BD2489-4A20-C3B6-7D5D-DEA37114EC48";
-	setAttr ".tan" 18;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr ".ktv[0]"  0 -8.5537551293847542;
-	setAttr ".kot[0]"  5;
-	setAttr ".kox[0]"  0;
-	setAttr ".koy[0]"  0;
-	setAttr ".ots[0]"  18;
+	setAttr -s 2 ".ktv[0:1]"  0 -8.5537551293847542 975 -31.28268399083322;
+	setAttr -s 2 ".kit[0:1]"  18 16;
+	setAttr -s 2 ".kox[0:1]"  0 0;
+	setAttr -s 2 ".koy[0:1]"  0 0;
+	setAttr -s 2 ".ots[0:1]"  18 0;
 createNode animCurveTL -n "IKElbowTarget_L_translateZ";
 	rename -uid "754AF109-4611-9762-2EA6-A28FBB2462DB";
-	setAttr ".tan" 18;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr ".ktv[0]"  0 50.863611311186212;
-	setAttr ".kot[0]"  5;
-	setAttr ".kox[0]"  0;
-	setAttr ".koy[0]"  0;
-	setAttr ".ots[0]"  18;
+	setAttr -s 3 ".ktv[0:2]"  0 50.863611311186212 975 12.431268893371154
+		 1004 -3.4621810994057398;
+	setAttr -s 3 ".kit[0:2]"  18 16 16;
+	setAttr -s 3 ".kox[0:2]"  0 0 0;
+	setAttr -s 3 ".koy[0:2]"  0 0 0;
+	setAttr -s 3 ".ots[0:2]"  18 0 0;
 createNode animCurveTL -n "Settings_translateX";
 	rename -uid "44E34C22-4101-59E6-128C-0D914E447B61";
 	setAttr ".tan" 18;
@@ -7579,31 +7844,31 @@ createNode animCurveTU -n "Core_visibility";
 	setAttr ".ots[0]"  9;
 createNode animCurveTA -n "Core_rotateX";
 	rename -uid "5C388667-498F-43FC-0C52-6C9C0C95F6D2";
-	setAttr ".tan" 18;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr ".ktv[0]"  0 0;
-	setAttr ".kot[0]"  5;
-	setAttr ".kox[0]"  0;
-	setAttr ".koy[0]"  0;
-	setAttr ".ots[0]"  18;
+	setAttr -s 3 ".ktv[0:2]"  0 0 945 -8.1640207856566072 975 -11.23505839155195;
+	setAttr -s 3 ".kit[0:2]"  18 16 16;
+	setAttr -s 3 ".kox[0:2]"  0 0 0;
+	setAttr -s 3 ".koy[0:2]"  0 0 0;
+	setAttr -s 3 ".ots[0:2]"  18 0 0;
 createNode animCurveTA -n "Core_rotateY";
 	rename -uid "BFF1A6E5-4128-E42D-FD09-0A9ABE47DDB5";
-	setAttr ".tan" 18;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr ".ktv[0]"  0 0;
-	setAttr ".kot[0]"  5;
-	setAttr ".kox[0]"  0;
-	setAttr ".koy[0]"  0;
-	setAttr ".ots[0]"  18;
+	setAttr -s 2 ".ktv[0:1]"  0 0 945 1.6199746229108933;
+	setAttr -s 2 ".kit[0:1]"  18 16;
+	setAttr -s 2 ".kox[0:1]"  0 0;
+	setAttr -s 2 ".koy[0:1]"  0 0;
+	setAttr -s 2 ".ots[0:1]"  18 0;
 createNode animCurveTA -n "Core_rotateZ";
 	rename -uid "558A44C4-4C4E-FD05-8710-F9AB505653B7";
-	setAttr ".tan" 18;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr ".ktv[0]"  0 0;
-	setAttr ".kot[0]"  5;
-	setAttr ".kox[0]"  0;
-	setAttr ".koy[0]"  0;
-	setAttr ".ots[0]"  18;
+	setAttr -s 2 ".ktv[0:1]"  0 0 945 1.5811119084256697;
+	setAttr -s 2 ".kit[0:1]"  18 16;
+	setAttr -s 2 ".kox[0:1]"  0 0;
+	setAttr -s 2 ".koy[0:1]"  0 0;
+	setAttr -s 2 ".ots[0:1]"  18 0;
 createNode animCurveTU -n "Core_scaleX";
 	rename -uid "C7A2384A-49AC-81A0-ABC0-119AF1591266";
 	setAttr ".tan" 18;
@@ -8687,13 +8952,13 @@ createNode animCurveTU -n "WaistUpper_visibility";
 	setAttr ".ots[0]"  9;
 createNode animCurveTA -n "WaistUpper_rotateX";
 	rename -uid "A17FE902-4D49-D1AE-FF05-EEBD97B68419";
-	setAttr ".tan" 18;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr ".ktv[0]"  0 0;
-	setAttr ".kot[0]"  5;
-	setAttr ".kox[0]"  0;
-	setAttr ".koy[0]"  0;
-	setAttr ".ots[0]"  18;
+	setAttr -s 2 ".ktv[0:1]"  0 0 957 -7.0436547231747557;
+	setAttr -s 2 ".kit[0:1]"  18 16;
+	setAttr -s 2 ".kox[0:1]"  0 0;
+	setAttr -s 2 ".koy[0:1]"  0 0;
+	setAttr -s 2 ".ots[0:1]"  18 0;
 createNode animCurveTA -n "WaistUpper_rotateY";
 	rename -uid "07777346-4D5A-829B-5471-B992B6B0AC4E";
 	setAttr ".tan" 18;
@@ -8759,31 +9024,31 @@ createNode animCurveTU -n "SpineShoulders_visibility";
 	setAttr ".ots[0]"  9;
 createNode animCurveTA -n "SpineShoulders_rotateX";
 	rename -uid "5F3A9BD7-406C-BA28-3234-C0ABFE10D392";
-	setAttr ".tan" 18;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr ".ktv[0]"  0 0;
-	setAttr ".kot[0]"  5;
-	setAttr ".kox[0]"  0;
-	setAttr ".koy[0]"  0;
-	setAttr ".ots[0]"  18;
+	setAttr -s 3 ".ktv[0:2]"  0 0 911 -3.4320384556511536 930 -3.6573723731693213;
+	setAttr -s 3 ".kit[0:2]"  18 16 16;
+	setAttr -s 3 ".kox[0:2]"  0 0 0;
+	setAttr -s 3 ".koy[0:2]"  0 0 0;
+	setAttr -s 3 ".ots[0:2]"  18 0 0;
 createNode animCurveTA -n "SpineShoulders_rotateY";
 	rename -uid "B3C2F9CB-4F39-90E9-1161-59B652B89F60";
-	setAttr ".tan" 18;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr ".ktv[0]"  0 0;
-	setAttr ".kot[0]"  5;
-	setAttr ".kox[0]"  0;
-	setAttr ".koy[0]"  0;
-	setAttr ".ots[0]"  18;
+	setAttr -s 3 ".ktv[0:2]"  0 0 911 18.1316041900307 930 26.89145088650784;
+	setAttr -s 3 ".kit[0:2]"  18 16 16;
+	setAttr -s 3 ".kox[0:2]"  0 0 0;
+	setAttr -s 3 ".koy[0:2]"  0 0 0;
+	setAttr -s 3 ".ots[0:2]"  18 0 0;
 createNode animCurveTA -n "SpineShoulders_rotateZ";
 	rename -uid "5888B664-45F4-43B7-432E-B98D7F2FE84D";
-	setAttr ".tan" 18;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr ".ktv[0]"  0 0;
-	setAttr ".kot[0]"  5;
-	setAttr ".kox[0]"  0;
-	setAttr ".koy[0]"  0;
-	setAttr ".ots[0]"  18;
+	setAttr -s 3 ".ktv[0:2]"  0 0 911 7.0822853186241943 930 6.4954684331805002;
+	setAttr -s 3 ".kit[0:2]"  18 16 16;
+	setAttr -s 3 ".kox[0:2]"  0 0 0;
+	setAttr -s 3 ".koy[0:2]"  0 0 0;
+	setAttr -s 3 ".ots[0:2]"  18 0 0;
 createNode animCurveTU -n "NeckLow_visibility";
 	rename -uid "C1B11CAE-4B97-CA8B-1A0C-0797A1BF636F";
 	setAttr ".tan" 9;
@@ -8795,31 +9060,32 @@ createNode animCurveTU -n "NeckLow_visibility";
 	setAttr ".ots[0]"  9;
 createNode animCurveTA -n "NeckLow_rotateX";
 	rename -uid "3A5B8AC2-458F-18AC-A73F-A88AB898B7A2";
-	setAttr ".tan" 18;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr ".ktv[0]"  0 25.386506700892987;
-	setAttr ".kot[0]"  5;
-	setAttr ".kox[0]"  0;
-	setAttr ".koy[0]"  0;
-	setAttr ".ots[0]"  18;
+	setAttr -s 3 ".ktv[0:2]"  0 25.386506700892987 877 25.560434016158442
+		 901 12.01624634541443;
+	setAttr -s 3 ".kit[0:2]"  18 16 16;
+	setAttr -s 3 ".kox[0:2]"  0 0 0;
+	setAttr -s 3 ".koy[0:2]"  0 0 0;
+	setAttr -s 3 ".ots[0:2]"  18 0 0;
 createNode animCurveTA -n "NeckLow_rotateY";
 	rename -uid "57E06F0E-4037-0C94-52FD-03A800F67C62";
-	setAttr ".tan" 18;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr ".ktv[0]"  0 0;
-	setAttr ".kot[0]"  5;
-	setAttr ".kox[0]"  0;
-	setAttr ".koy[0]"  0;
-	setAttr ".ots[0]"  18;
+	setAttr -s 2 ".ktv[0:1]"  0 0 877 -0.35360925666737975;
+	setAttr -s 2 ".kit[0:1]"  18 16;
+	setAttr -s 2 ".kox[0:1]"  0 0;
+	setAttr -s 2 ".koy[0:1]"  0 0;
+	setAttr -s 2 ".ots[0:1]"  18 0;
 createNode animCurveTA -n "NeckLow_rotateZ";
 	rename -uid "479C019A-4202-9A3E-FF86-608CA7B8B419";
-	setAttr ".tan" 18;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr ".ktv[0]"  0 0;
-	setAttr ".kot[0]"  5;
-	setAttr ".kox[0]"  0;
-	setAttr ".koy[0]"  0;
-	setAttr ".ots[0]"  18;
+	setAttr -s 2 ".ktv[0:1]"  0 0 877 0.11630839477745175;
+	setAttr -s 2 ".kit[0:1]"  18 16;
+	setAttr -s 2 ".kox[0:1]"  0 0;
+	setAttr -s 2 ".koy[0:1]"  0 0;
+	setAttr -s 2 ".ots[0:1]"  18 0;
 createNode animCurveTU -n "NeckLow_scaleX";
 	rename -uid "D5527010-43F3-9839-4D31-5998627BB163";
 	setAttr ".tan" 18;
@@ -8858,31 +9124,32 @@ createNode animCurveTU -n "Head_visibility";
 	setAttr ".ots[0]"  9;
 createNode animCurveTA -n "Head_rotateX";
 	rename -uid "DEA14DE7-4B75-F7E1-61E2-4EAB896C5670";
-	setAttr ".tan" 18;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr ".ktv[0]"  0 0;
-	setAttr ".kot[0]"  5;
-	setAttr ".kox[0]"  0;
-	setAttr ".koy[0]"  0;
-	setAttr ".ots[0]"  18;
+	setAttr -s 4 ".ktv[0:3]"  0 0 877 -5.4939578685891304 945 4.5818176545460645
+		 957 5.4074746994237115;
+	setAttr -s 4 ".kit[0:3]"  18 16 16 16;
+	setAttr -s 4 ".kox[0:3]"  0 0 0 0;
+	setAttr -s 4 ".koy[0:3]"  0 0 0 0;
+	setAttr -s 4 ".ots[0:3]"  18 0 0 0;
 createNode animCurveTA -n "Head_rotateY";
 	rename -uid "B8CFE850-4D3E-731E-9E9F-619E5CC51BEF";
-	setAttr ".tan" 18;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr ".ktv[0]"  0 0;
-	setAttr ".kot[0]"  5;
-	setAttr ".kox[0]"  0;
-	setAttr ".koy[0]"  0;
-	setAttr ".ots[0]"  18;
+	setAttr -s 2 ".ktv[0:1]"  0 0 957 32.04118625482181;
+	setAttr -s 2 ".kit[0:1]"  18 16;
+	setAttr -s 2 ".kox[0:1]"  0 0;
+	setAttr -s 2 ".koy[0:1]"  0 0;
+	setAttr -s 2 ".ots[0:1]"  18 0;
 createNode animCurveTA -n "Head_rotateZ";
 	rename -uid "42F78218-41B6-BD93-106B-4E98F032C55A";
-	setAttr ".tan" 18;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr ".ktv[0]"  0 5.4401675791353972;
-	setAttr ".kot[0]"  5;
-	setAttr ".kox[0]"  0;
-	setAttr ".koy[0]"  0;
-	setAttr ".ots[0]"  18;
+	setAttr -s 2 ".ktv[0:1]"  0 5.4401675791353972 957 8.3151212571731907;
+	setAttr -s 2 ".kit[0:1]"  18 16;
+	setAttr -s 2 ".kox[0:1]"  0 0;
+	setAttr -s 2 ".koy[0:1]"  0 0;
+	setAttr -s 2 ".ots[0:1]"  18 0;
 createNode animCurveTU -n "Head_scaleX";
 	rename -uid "48A13EAD-4C06-1A67-BAB6-759D016581D5";
 	setAttr ".tan" 18;
@@ -11176,45 +11443,46 @@ createNode animCurveTL -n "IKArmTarget_R_translateX1";
 	rename -uid "A1B33C87-49B3-3C0D-AEBF-2BB4C9925339";
 	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 15 ".ktv[0:14]"  0 42.502995525415486 357 8.2741845995037853
+	setAttr -s 16 ".ktv[0:15]"  0 42.502995525415486 357 8.2741845995037853
 		 416 36.078428452724182 478 49.711003752892282 525 39.398726083830844 547 24.36021248384661
 		 638 -10.519020998354375 660 -11.116459322144671 722 4.9633681003283581 749 14.352943106537426
 		 805 26.037906861957666 836 15.010449014561431 852 23.257598354356098 868 12.663445478126652
-		 883 18.61715971912626;
+		 883 18.61715971912626 983 27.083007978515035;
+	setAttr -s 16 ".kit[0:15]"  18 16 16 16 16 16 16 16 
+		16 16 16 16 16 16 16 16;
+	setAttr -s 16 ".kox[0:15]"  0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0;
+	setAttr -s 16 ".koy[0:15]"  0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0;
+	setAttr -s 16 ".ots[0:15]"  18 0 0 0 0 0 0 0 
+		0 0 0 0 0 0 0 0;
+createNode animCurveTL -n "IKArmTarget_R_translateY1";
+	rename -uid "F1B2CCB9-4108-0948-C236-AFB8990F8ED7";
+	setAttr ".tan" 5;
+	setAttr ".wgt" no;
+	setAttr -s 15 ".ktv[0:14]"  0 -47.253540119862961 357 -15.93376409911987
+		 525 -27.213888888441645 547 -46.151962565032676 638 -17.00868434764817 660 -13.320450518550103
+		 694 -22.322650353098282 722 -33.471972181823375 770 -44.094830263425749 805 2.5192960404264113
+		 820 15.53242797939825 883 16.55279652467766 905 -2.6027045146480106 925 -18.695158531531703
+		 983 -41.22581866348834;
 	setAttr -s 15 ".kit[0:14]"  18 16 16 16 16 16 16 16 
 		16 16 16 16 16 16 16;
 	setAttr -s 15 ".kox[0:14]"  0 0 0 0 0 0 0 0 0 0 0 0 0 0 0;
 	setAttr -s 15 ".koy[0:14]"  0 0 0 0 0 0 0 0 0 0 0 0 0 0 0;
 	setAttr -s 15 ".ots[0:14]"  18 0 0 0 0 0 0 0 
 		0 0 0 0 0 0 0;
-createNode animCurveTL -n "IKArmTarget_R_translateY1";
-	rename -uid "F1B2CCB9-4108-0948-C236-AFB8990F8ED7";
-	setAttr ".tan" 5;
-	setAttr ".wgt" no;
-	setAttr -s 14 ".ktv[0:13]"  0 -47.253540119862961 357 -15.93376409911987
-		 525 -27.213888888441645 547 -46.151962565032676 638 -17.00868434764817 660 -13.320450518550103
-		 694 -22.322650353098282 722 -33.471972181823375 770 -44.094830263425749 805 2.5192960404264113
-		 820 15.53242797939825 883 16.55279652467766 905 -2.6027045146480106 925 -18.695158531531703;
-	setAttr -s 14 ".kit[0:13]"  18 16 16 16 16 16 16 16 
-		16 16 16 16 16 16;
-	setAttr -s 14 ".kox[0:13]"  0 0 0 0 0 0 0 0 0 0 0 0 0 0;
-	setAttr -s 14 ".koy[0:13]"  0 0 0 0 0 0 0 0 0 0 0 0 0 0;
-	setAttr -s 14 ".ots[0:13]"  18 0 0 0 0 0 0 0 
-		0 0 0 0 0 0;
 createNode animCurveTL -n "IKArmTarget_R_translateZ1";
 	rename -uid "853FF413-4CA6-93FC-9B5C-7D974F5B99E6";
 	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 11 ".ktv[0:10]"  0 -7.1371867907068616 357 20.473688190696933
+	setAttr -s 12 ".ktv[0:11]"  0 -7.1371867907068616 357 20.473688190696933
 		 416 33.848754645446668 478 44.173143207014725 525 35.596982552520345 547 3.6482308352666593
 		 770 -4.7676240526632041 805 31.470006337515706 820 24.188013685664316 836 17.988365838208971
-		 883 23.398119595721518;
-	setAttr -s 11 ".kit[0:10]"  18 16 16 16 16 16 16 16 
-		16 16 16;
-	setAttr -s 11 ".kox[0:10]"  0 0 0 0 0 0 0 0 0 0 0;
-	setAttr -s 11 ".koy[0:10]"  0 0 0 0 0 0 0 0 0 0 0;
-	setAttr -s 11 ".ots[0:10]"  18 0 0 0 0 0 0 0 
-		0 0 0;
+		 883 23.398119595721518 983 4.7839000724557685;
+	setAttr -s 12 ".kit[0:11]"  18 16 16 16 16 16 16 16 
+		16 16 16 16;
+	setAttr -s 12 ".kox[0:11]"  0 0 0 0 0 0 0 0 0 0 0 0;
+	setAttr -s 12 ".koy[0:11]"  0 0 0 0 0 0 0 0 0 0 0 0;
+	setAttr -s 12 ".ots[0:11]"  18 0 0 0 0 0 0 0 
+		0 0 0 0;
 createNode animCurveTL -n "ikHandle1_translateX1";
 	rename -uid "E42B356B-4939-8102-BD2A-FBBF4CD319BD";
 	setAttr ".tan" 5;
@@ -11246,34 +11514,39 @@ createNode animCurveTL -n "IKElbowTarget_R_translateX1";
 	rename -uid "1E0A8E16-479A-0AE4-F54D-8481CC272172";
 	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 8 ".ktv[0:7]"  0 10.508819928518339 478 -42.010532742611751
+	setAttr -s 9 ".ktv[0:8]"  0 10.508819928518339 478 -42.010532742611751
 		 564 5.9315255191299059 803 6.5108899419005084 836 18.289945592685577 852 -7.1208148395475286
-		 868 9.0914692237018411 883 2.0994555200146929;
-	setAttr -s 8 ".kit[0:7]"  18 16 16 16 16 16 16 16;
-	setAttr -s 8 ".kox[0:7]"  0 0 0 0 0 0 0 0;
-	setAttr -s 8 ".koy[0:7]"  0 0 0 0 0 0 0 0;
-	setAttr -s 8 ".ots[0:7]"  18 0 0 0 0 0 0 0;
+		 868 9.0914692237018411 883 2.0994555200146929 983 9.9756518602916149;
+	setAttr -s 9 ".kit[0:8]"  18 16 16 16 16 16 16 16 
+		16;
+	setAttr -s 9 ".kox[0:8]"  0 0 0 0 0 0 0 0 0;
+	setAttr -s 9 ".koy[0:8]"  0 0 0 0 0 0 0 0 0;
+	setAttr -s 9 ".ots[0:8]"  18 0 0 0 0 0 0 0 
+		0;
 createNode animCurveTL -n "IKElbowTarget_R_translateY1";
 	rename -uid "B90E3A61-4D28-E5BB-FD3A-81B1DF8693F6";
 	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 8 ".ktv[0:7]"  0 -17.132577794319786 416 0.0027418888078329928
+	setAttr -s 9 ".ktv[0:8]"  0 -17.132577794319786 416 0.0027418888078329928
 		 478 -16.044747791721619 694 0.52359856721355413 803 -50.521025381276914 836 -32.542792272406061
-		 852 -31.14237640114213 883 -30.31620710376815;
-	setAttr -s 8 ".kit[0:7]"  18 16 16 16 16 16 16 16;
-	setAttr -s 8 ".kox[0:7]"  0 0 0 0 0 0 0 0;
-	setAttr -s 8 ".koy[0:7]"  0 0 0 0 0 0 0 0;
-	setAttr -s 8 ".ots[0:7]"  18 0 0 0 0 0 0 0;
+		 852 -31.14237640114213 883 -30.31620710376815 983 -30.98853692668051;
+	setAttr -s 9 ".kit[0:8]"  18 16 16 16 16 16 16 16 
+		16;
+	setAttr -s 9 ".kox[0:8]"  0 0 0 0 0 0 0 0 0;
+	setAttr -s 9 ".koy[0:8]"  0 0 0 0 0 0 0 0 0;
+	setAttr -s 9 ".ots[0:8]"  18 0 0 0 0 0 0 0 
+		0;
 createNode animCurveTL -n "IKElbowTarget_R_translateZ1";
 	rename -uid "2EC61104-4FF6-F2E6-0ACF-C3B9AC9483D1";
 	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 6 ".ktv[0:5]"  0 -10.997721476799558 416 -15.954187722312195
-		 803 34.081623778864198 852 29.796055978618082 868 27.3317619207617 883 24.941566370841315;
-	setAttr -s 6 ".kit[0:5]"  18 16 16 16 16 16;
-	setAttr -s 6 ".kox[0:5]"  0 0 0 0 0 0;
-	setAttr -s 6 ".koy[0:5]"  0 0 0 0 0 0;
-	setAttr -s 6 ".ots[0:5]"  18 0 0 0 0 0;
+	setAttr -s 7 ".ktv[0:6]"  0 -10.997721476799558 416 -15.954187722312195
+		 803 34.081623778864198 852 29.796055978618082 868 27.3317619207617 883 24.941566370841315
+		 983 14.070210670083473;
+	setAttr -s 7 ".kit[0:6]"  18 16 16 16 16 16 16;
+	setAttr -s 7 ".kox[0:6]"  0 0 0 0 0 0 0;
+	setAttr -s 7 ".koy[0:6]"  0 0 0 0 0 0 0;
+	setAttr -s 7 ".ots[0:6]"  18 0 0 0 0 0 0;
 createNode animCurveTL -n "IKKneeTarget_R_translateX1";
 	rename -uid "11EBCA68-4D97-D34C-F34F-09B9458D029C";
 	setAttr ".tan" 5;
@@ -11576,11 +11849,12 @@ createNode animCurveTA -n "Root_rotateY1";
 	rename -uid "7550CFFE-47B6-4294-B270-C38D4BC3704C";
 	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 3 ".ktv[0:2]"  0 0 660 8.1330704225429251 749 0.29914615595094829;
-	setAttr -s 3 ".kit[0:2]"  18 16 16;
-	setAttr -s 3 ".kox[0:2]"  0 0 0;
-	setAttr -s 3 ".koy[0:2]"  0 0 0;
-	setAttr -s 3 ".ots[0:2]"  18 0 0;
+	setAttr -s 4 ".ktv[0:3]"  0 0 660 8.1330704225429251 749 0.29914615595094829
+		 1041 -33.65619136385078;
+	setAttr -s 4 ".kit[0:3]"  18 16 16 16;
+	setAttr -s 4 ".kox[0:3]"  0 0 0 0;
+	setAttr -s 4 ".koy[0:3]"  0 0 0 0;
+	setAttr -s 4 ".ots[0:3]"  18 0 0 0;
 createNode animCurveTA -n "Root_rotateZ1";
 	rename -uid "689C7ECB-40FB-1855-441E-EF993FD5E2CC";
 	setAttr ".tan" 18;
@@ -12899,32 +13173,32 @@ createNode animCurveTA -n "Core_rotateX1";
 	rename -uid "EED806EF-4DB8-8064-B842-EA8EE29F924F";
 	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 6 ".ktv[0:5]"  0 0 722 10.32770831934041 749 3.1878909236080806
-		 868 3.1867554207861413 883 3.187494865998318 925 3.4771795965478636;
-	setAttr -s 6 ".kit[0:5]"  18 16 16 16 16 16;
-	setAttr -s 6 ".kox[0:5]"  0 0 0 0 0 0;
-	setAttr -s 6 ".koy[0:5]"  0 0 0 0 0 0;
-	setAttr -s 6 ".ots[0:5]"  18 0 0 0 0 0;
+	setAttr -s 7 ".ktv[0:6]"  0 0 722 10.32770831934041 749 3.1878909236080806
+		 868 3.1867554207861413 883 3.187494865998318 925 3.4771795965478636 983 3.5157469547535278;
+	setAttr -s 7 ".kit[0:6]"  18 16 16 16 16 16 16;
+	setAttr -s 7 ".kox[0:6]"  0 0 0 0 0 0 0;
+	setAttr -s 7 ".koy[0:6]"  0 0 0 0 0 0 0;
+	setAttr -s 7 ".ots[0:6]"  18 0 0 0 0 0 0;
 createNode animCurveTA -n "Core_rotateY1";
 	rename -uid "E36F5CC8-422D-99FC-0858-03B54DEB1737";
 	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 4 ".ktv[0:3]"  0 0 868 0.085122865459771074 883 -0.050275523106838617
-		 925 5.2551612234372476;
-	setAttr -s 4 ".kit[0:3]"  18 16 16 16;
-	setAttr -s 4 ".kox[0:3]"  0 0 0 0;
-	setAttr -s 4 ".koy[0:3]"  0 0 0 0;
-	setAttr -s 4 ".ots[0:3]"  18 0 0 0;
+	setAttr -s 5 ".ktv[0:4]"  0 0 868 0.085122865459771074 883 -0.050275523106838617
+		 925 5.2551612234372476 983 -9.9740202155766671;
+	setAttr -s 5 ".kit[0:4]"  18 16 16 16 16;
+	setAttr -s 5 ".kox[0:4]"  0 0 0 0 0;
+	setAttr -s 5 ".koy[0:4]"  0 0 0 0 0;
+	setAttr -s 5 ".ots[0:4]"  18 0 0 0 0;
 createNode animCurveTA -n "Core_rotateZ1";
 	rename -uid "D7BE0B02-46D6-6F51-80EF-27BB1D06AE88";
 	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 4 ".ktv[0:3]"  0 0 868 -1.5285117208253016 883 0.90270402856872656
-		 925 1.1989870528406981;
-	setAttr -s 4 ".kit[0:3]"  18 16 16 16;
-	setAttr -s 4 ".kox[0:3]"  0 0 0 0;
-	setAttr -s 4 ".koy[0:3]"  0 0 0 0;
-	setAttr -s 4 ".ots[0:3]"  18 0 0 0;
+	setAttr -s 5 ".ktv[0:4]"  0 0 868 -1.5285117208253016 883 0.90270402856872656
+		 925 1.1989870528406981 983 0.27044385416967509;
+	setAttr -s 5 ".kit[0:4]"  18 16 16 16 16;
+	setAttr -s 5 ".kox[0:4]"  0 0 0 0 0;
+	setAttr -s 5 ".koy[0:4]"  0 0 0 0 0;
+	setAttr -s 5 ".ots[0:4]"  18 0 0 0 0;
 createNode animCurveTU -n "Core_scaleX1";
 	rename -uid "CD64726E-419B-E98A-C365-7FA190AE8EAF";
 	setAttr ".tan" 18;
@@ -15956,10 +16230,11 @@ createNode animCurveTU -n "FBXASC055_ReceiveFBXASC032Shadows";
 createNode objectSet -n "Jake1";
 	rename -uid "5C184471-4076-0F60-1CE9-1899C10D07B7";
 	setAttr ".ihi" 0;
+	setAttr -s 83 ".dnsm";
 	setAttr ".an" -type "string" "customChannelSet";
 select -ne :time1;
-	setAttr ".o" 557;
-	setAttr ".unw" 557;
+	setAttr ".o" 1041;
+	setAttr ".unw" 1041;
 select -ne :hardwareRenderingGlobals;
 	setAttr ".otfna" -type "stringArray" 22 "NURBS Curves" "NURBS Surfaces" "Polygons" "Subdiv Surface" "Particles" "Particle Instance" "Fluids" "Strokes" "Image Planes" "UI" "Lights" "Cameras" "Locators" "Joints" "IK Handles" "Deformers" "Motion Trails" "Components" "Hair Systems" "Follicles" "Misc. UI" "Ornaments"  ;
 	setAttr ".otfva" -type "Int32Array" 22 0 1 1 1 1 1
@@ -16906,495 +17181,578 @@ connectAttr "IKKneeTarget_R_scaleX.o" "JakeRN.phl[122]";
 connectAttr "IKKneeTarget_R_scaleY.o" "JakeRN.phl[123]";
 connectAttr "IKKneeTarget_R_scaleZ.o" "JakeRN.phl[124]";
 connectAttr "RightArm_visibility.o" "JakeRN.phl[125]";
-connectAttr "IKArmTarget_R_translateX.o" "JakeRN.phl[126]";
-connectAttr "IKArmTarget_R_translateZ.o" "JakeRN.phl[127]";
-connectAttr "IKArmTarget_R_translateY.o" "JakeRN.phl[128]";
-connectAttr "IKArmTarget_R_rotateX.o" "JakeRN.phl[129]";
-connectAttr "IKArmTarget_R_rotateY.o" "JakeRN.phl[130]";
-connectAttr "IKArmTarget_R_rotateZ.o" "JakeRN.phl[131]";
-connectAttr "IKArmTarget_R_visibility.o" "JakeRN.phl[132]";
-connectAttr "IKArmTarget_R_scaleX.o" "JakeRN.phl[133]";
-connectAttr "IKArmTarget_R_scaleY.o" "JakeRN.phl[134]";
-connectAttr "IKArmTarget_R_scaleZ.o" "JakeRN.phl[135]";
-connectAttr "ikHandle1_translateX.o" "JakeRN.phl[136]";
-connectAttr "ikHandle1_translateZ.o" "JakeRN.phl[137]";
-connectAttr "ikHandle1_translateY.o" "JakeRN.phl[138]";
-connectAttr "ikHandle1_visibility.o" "JakeRN.phl[139]";
-connectAttr "ikHandle1_rotateX.o" "JakeRN.phl[140]";
-connectAttr "ikHandle1_rotateY.o" "JakeRN.phl[141]";
-connectAttr "ikHandle1_rotateZ.o" "JakeRN.phl[142]";
-connectAttr "ikHandle1_scaleX.o" "JakeRN.phl[143]";
-connectAttr "ikHandle1_scaleY.o" "JakeRN.phl[144]";
-connectAttr "ikHandle1_scaleZ.o" "JakeRN.phl[145]";
-connectAttr "ikHandle1_offset.o" "JakeRN.phl[146]";
-connectAttr "ikHandle1_roll.o" "JakeRN.phl[147]";
-connectAttr "ikHandle1_twist.o" "JakeRN.phl[148]";
-connectAttr "ikHandle1_ikBlend.o" "JakeRN.phl[149]";
-connectAttr "ikHandle1_poleVectorConstraint1_nodeState.o" "JakeRN.phl[150]";
-connectAttr "ikHandle1_poleVectorConstraint1_IKElbowTarget_RW0.o" "JakeRN.phl[151]"
+connectAttr "JakeRN.phl[126]" "Jake1.dnsm" -na;
+connectAttr "IKArmTarget_R_translateX.o" "JakeRN.phl[127]";
+connectAttr "JakeRN.phl[128]" "Jake1.dnsm" -na;
+connectAttr "IKArmTarget_R_translateZ.o" "JakeRN.phl[129]";
+connectAttr "JakeRN.phl[130]" "Jake1.dnsm" -na;
+connectAttr "IKArmTarget_R_translateY.o" "JakeRN.phl[131]";
+connectAttr "JakeRN.phl[132]" "Jake1.dnsm" -na;
+connectAttr "IKArmTarget_R_rotateX.o" "JakeRN.phl[133]";
+connectAttr "JakeRN.phl[134]" "Jake1.dnsm" -na;
+connectAttr "IKArmTarget_R_rotateY.o" "JakeRN.phl[135]";
+connectAttr "JakeRN.phl[136]" "Jake1.dnsm" -na;
+connectAttr "IKArmTarget_R_rotateZ.o" "JakeRN.phl[137]";
+connectAttr "JakeRN.phl[138]" "Jake1.dnsm" -na;
+connectAttr "IKArmTarget_R_visibility.o" "JakeRN.phl[139]";
+connectAttr "JakeRN.phl[140]" "Jake1.dnsm" -na;
+connectAttr "IKArmTarget_R_scaleX.o" "JakeRN.phl[141]";
+connectAttr "JakeRN.phl[142]" "Jake1.dnsm" -na;
+connectAttr "IKArmTarget_R_scaleY.o" "JakeRN.phl[143]";
+connectAttr "JakeRN.phl[144]" "Jake1.dnsm" -na;
+connectAttr "IKArmTarget_R_scaleZ.o" "JakeRN.phl[145]";
+connectAttr "ikHandle1_translateX.o" "JakeRN.phl[146]";
+connectAttr "ikHandle1_translateZ.o" "JakeRN.phl[147]";
+connectAttr "ikHandle1_translateY.o" "JakeRN.phl[148]";
+connectAttr "ikHandle1_visibility.o" "JakeRN.phl[149]";
+connectAttr "ikHandle1_rotateX.o" "JakeRN.phl[150]";
+connectAttr "ikHandle1_rotateY.o" "JakeRN.phl[151]";
+connectAttr "ikHandle1_rotateZ.o" "JakeRN.phl[152]";
+connectAttr "ikHandle1_scaleX.o" "JakeRN.phl[153]";
+connectAttr "ikHandle1_scaleY.o" "JakeRN.phl[154]";
+connectAttr "ikHandle1_scaleZ.o" "JakeRN.phl[155]";
+connectAttr "ikHandle1_offset.o" "JakeRN.phl[156]";
+connectAttr "ikHandle1_roll.o" "JakeRN.phl[157]";
+connectAttr "ikHandle1_twist.o" "JakeRN.phl[158]";
+connectAttr "ikHandle1_ikBlend.o" "JakeRN.phl[159]";
+connectAttr "ikHandle1_poleVectorConstraint1_nodeState.o" "JakeRN.phl[160]";
+connectAttr "ikHandle1_poleVectorConstraint1_IKElbowTarget_RW0.o" "JakeRN.phl[161]"
 		;
-connectAttr "ikHandle1_poleVectorConstraint1_offsetX.o" "JakeRN.phl[152]";
-connectAttr "ikHandle1_poleVectorConstraint1_offsetY.o" "JakeRN.phl[153]";
-connectAttr "ikHandle1_poleVectorConstraint1_offsetZ.o" "JakeRN.phl[154]";
-connectAttr "IKElbowTarget_R_translateX.o" "JakeRN.phl[155]";
-connectAttr "IKElbowTarget_R_translateZ.o" "JakeRN.phl[156]";
-connectAttr "IKElbowTarget_R_translateY.o" "JakeRN.phl[157]";
-connectAttr "IKElbowTarget_R_rotateX.o" "JakeRN.phl[158]";
-connectAttr "IKElbowTarget_R_rotateY.o" "JakeRN.phl[159]";
-connectAttr "IKElbowTarget_R_rotateZ.o" "JakeRN.phl[160]";
-connectAttr "IKElbowTarget_R_visibility.o" "JakeRN.phl[161]";
-connectAttr "IKElbowTarget_R_scaleX.o" "JakeRN.phl[162]";
-connectAttr "IKElbowTarget_R_scaleY.o" "JakeRN.phl[163]";
-connectAttr "IKElbowTarget_R_scaleZ.o" "JakeRN.phl[164]";
-connectAttr "group1_visibility.o" "JakeRN.phl[165]";
-connectAttr "IKElbowTarget_L_translateX.o" "JakeRN.phl[166]";
-connectAttr "IKElbowTarget_L_translateZ.o" "JakeRN.phl[167]";
-connectAttr "IKElbowTarget_L_translateY.o" "JakeRN.phl[168]";
-connectAttr "IKElbowTarget_L_rotateY.o" "JakeRN.phl[169]";
-connectAttr "IKElbowTarget_L_rotateX.o" "JakeRN.phl[170]";
-connectAttr "IKElbowTarget_L_rotateZ.o" "JakeRN.phl[171]";
-connectAttr "IKElbowTarget_L_visibility.o" "JakeRN.phl[172]";
-connectAttr "IKElbowTarget_L_scaleX.o" "JakeRN.phl[173]";
-connectAttr "IKElbowTarget_L_scaleY.o" "JakeRN.phl[174]";
-connectAttr "IKElbowTarget_L_scaleZ.o" "JakeRN.phl[175]";
-connectAttr "IKArmTarget_L_rotateY.o" "JakeRN.phl[176]";
-connectAttr "IKArmTarget_L_rotateZ.o" "JakeRN.phl[177]";
-connectAttr "IKArmTarget_L_rotateX.o" "JakeRN.phl[178]";
-connectAttr "IKArmTarget_L_translateX.o" "JakeRN.phl[179]";
-connectAttr "IKArmTarget_L_translateZ.o" "JakeRN.phl[180]";
-connectAttr "IKArmTarget_L_translateY.o" "JakeRN.phl[181]";
-connectAttr "IKArmTarget_L_visibility.o" "JakeRN.phl[182]";
-connectAttr "IKArmTarget_L_scaleX.o" "JakeRN.phl[183]";
-connectAttr "IKArmTarget_L_scaleY.o" "JakeRN.phl[184]";
-connectAttr "IKArmTarget_L_scaleZ.o" "JakeRN.phl[185]";
-connectAttr "ikHandle2_translateX.o" "JakeRN.phl[186]";
-connectAttr "ikHandle2_translateY.o" "JakeRN.phl[187]";
-connectAttr "ikHandle2_translateZ.o" "JakeRN.phl[188]";
-connectAttr "ikHandle2_visibility.o" "JakeRN.phl[189]";
-connectAttr "ikHandle2_rotateX.o" "JakeRN.phl[190]";
-connectAttr "ikHandle2_rotateY.o" "JakeRN.phl[191]";
-connectAttr "ikHandle2_rotateZ.o" "JakeRN.phl[192]";
-connectAttr "ikHandle2_scaleX.o" "JakeRN.phl[193]";
-connectAttr "ikHandle2_scaleY.o" "JakeRN.phl[194]";
-connectAttr "ikHandle2_scaleZ.o" "JakeRN.phl[195]";
-connectAttr "ikHandle2_offset.o" "JakeRN.phl[196]";
-connectAttr "ikHandle2_roll.o" "JakeRN.phl[197]";
-connectAttr "ikHandle2_twist.o" "JakeRN.phl[198]";
-connectAttr "ikHandle2_ikBlend.o" "JakeRN.phl[199]";
-connectAttr "ikHandle2_poleVectorConstraint1_nodeState.o" "JakeRN.phl[200]";
-connectAttr "ikHandle2_poleVectorConstraint1_IKElbowTarget_LW0.o" "JakeRN.phl[201]"
+connectAttr "ikHandle1_poleVectorConstraint1_offsetX.o" "JakeRN.phl[162]";
+connectAttr "ikHandle1_poleVectorConstraint1_offsetY.o" "JakeRN.phl[163]";
+connectAttr "ikHandle1_poleVectorConstraint1_offsetZ.o" "JakeRN.phl[164]";
+connectAttr "IKElbowTarget_R_translateX.o" "JakeRN.phl[165]";
+connectAttr "IKElbowTarget_R_translateZ.o" "JakeRN.phl[166]";
+connectAttr "IKElbowTarget_R_translateY.o" "JakeRN.phl[167]";
+connectAttr "IKElbowTarget_R_rotateX.o" "JakeRN.phl[168]";
+connectAttr "IKElbowTarget_R_rotateY.o" "JakeRN.phl[169]";
+connectAttr "IKElbowTarget_R_rotateZ.o" "JakeRN.phl[170]";
+connectAttr "IKElbowTarget_R_visibility.o" "JakeRN.phl[171]";
+connectAttr "IKElbowTarget_R_scaleX.o" "JakeRN.phl[172]";
+connectAttr "IKElbowTarget_R_scaleY.o" "JakeRN.phl[173]";
+connectAttr "IKElbowTarget_R_scaleZ.o" "JakeRN.phl[174]";
+connectAttr "group1_visibility.o" "JakeRN.phl[175]";
+connectAttr "JakeRN.phl[176]" "Jake1.dnsm" -na;
+connectAttr "IKElbowTarget_L_translateX.o" "JakeRN.phl[177]";
+connectAttr "JakeRN.phl[178]" "Jake1.dnsm" -na;
+connectAttr "IKElbowTarget_L_translateZ.o" "JakeRN.phl[179]";
+connectAttr "JakeRN.phl[180]" "Jake1.dnsm" -na;
+connectAttr "IKElbowTarget_L_translateY.o" "JakeRN.phl[181]";
+connectAttr "JakeRN.phl[182]" "Jake1.dnsm" -na;
+connectAttr "IKElbowTarget_L_rotateY.o" "JakeRN.phl[183]";
+connectAttr "JakeRN.phl[184]" "Jake1.dnsm" -na;
+connectAttr "IKElbowTarget_L_rotateX.o" "JakeRN.phl[185]";
+connectAttr "JakeRN.phl[186]" "Jake1.dnsm" -na;
+connectAttr "IKElbowTarget_L_rotateZ.o" "JakeRN.phl[187]";
+connectAttr "JakeRN.phl[188]" "Jake1.dnsm" -na;
+connectAttr "IKElbowTarget_L_visibility.o" "JakeRN.phl[189]";
+connectAttr "JakeRN.phl[190]" "Jake1.dnsm" -na;
+connectAttr "IKElbowTarget_L_scaleX.o" "JakeRN.phl[191]";
+connectAttr "JakeRN.phl[192]" "Jake1.dnsm" -na;
+connectAttr "IKElbowTarget_L_scaleY.o" "JakeRN.phl[193]";
+connectAttr "JakeRN.phl[194]" "Jake1.dnsm" -na;
+connectAttr "IKElbowTarget_L_scaleZ.o" "JakeRN.phl[195]";
+connectAttr "JakeRN.phl[196]" "Jake1.dnsm" -na;
+connectAttr "IKArmTarget_L_rotateY.o" "JakeRN.phl[197]";
+connectAttr "JakeRN.phl[198]" "Jake1.dnsm" -na;
+connectAttr "IKArmTarget_L_rotateZ.o" "JakeRN.phl[199]";
+connectAttr "JakeRN.phl[200]" "Jake1.dnsm" -na;
+connectAttr "IKArmTarget_L_rotateX.o" "JakeRN.phl[201]";
+connectAttr "JakeRN.phl[202]" "Jake1.dnsm" -na;
+connectAttr "IKArmTarget_L_translateX.o" "JakeRN.phl[203]";
+connectAttr "JakeRN.phl[204]" "Jake1.dnsm" -na;
+connectAttr "IKArmTarget_L_translateZ.o" "JakeRN.phl[205]";
+connectAttr "JakeRN.phl[206]" "Jake1.dnsm" -na;
+connectAttr "IKArmTarget_L_translateY.o" "JakeRN.phl[207]";
+connectAttr "JakeRN.phl[208]" "Jake1.dnsm" -na;
+connectAttr "IKArmTarget_L_visibility.o" "JakeRN.phl[209]";
+connectAttr "JakeRN.phl[210]" "Jake1.dnsm" -na;
+connectAttr "IKArmTarget_L_scaleX.o" "JakeRN.phl[211]";
+connectAttr "JakeRN.phl[212]" "Jake1.dnsm" -na;
+connectAttr "IKArmTarget_L_scaleY.o" "JakeRN.phl[213]";
+connectAttr "JakeRN.phl[214]" "Jake1.dnsm" -na;
+connectAttr "IKArmTarget_L_scaleZ.o" "JakeRN.phl[215]";
+connectAttr "ikHandle2_translateX.o" "JakeRN.phl[216]";
+connectAttr "ikHandle2_translateY.o" "JakeRN.phl[217]";
+connectAttr "ikHandle2_translateZ.o" "JakeRN.phl[218]";
+connectAttr "ikHandle2_visibility.o" "JakeRN.phl[219]";
+connectAttr "ikHandle2_rotateX.o" "JakeRN.phl[220]";
+connectAttr "ikHandle2_rotateY.o" "JakeRN.phl[221]";
+connectAttr "ikHandle2_rotateZ.o" "JakeRN.phl[222]";
+connectAttr "ikHandle2_scaleX.o" "JakeRN.phl[223]";
+connectAttr "ikHandle2_scaleY.o" "JakeRN.phl[224]";
+connectAttr "ikHandle2_scaleZ.o" "JakeRN.phl[225]";
+connectAttr "ikHandle2_offset.o" "JakeRN.phl[226]";
+connectAttr "ikHandle2_roll.o" "JakeRN.phl[227]";
+connectAttr "ikHandle2_twist.o" "JakeRN.phl[228]";
+connectAttr "ikHandle2_ikBlend.o" "JakeRN.phl[229]";
+connectAttr "ikHandle2_poleVectorConstraint1_nodeState.o" "JakeRN.phl[230]";
+connectAttr "ikHandle2_poleVectorConstraint1_IKElbowTarget_LW0.o" "JakeRN.phl[231]"
 		;
-connectAttr "ikHandle2_poleVectorConstraint1_offsetX.o" "JakeRN.phl[202]";
-connectAttr "ikHandle2_poleVectorConstraint1_offsetY.o" "JakeRN.phl[203]";
-connectAttr "ikHandle2_poleVectorConstraint1_offsetZ.o" "JakeRN.phl[204]";
-connectAttr "Core_translateX.o" "JakeRN.phl[205]";
-connectAttr "Core_translateZ.o" "JakeRN.phl[206]";
-connectAttr "Core_translateY.o" "JakeRN.phl[207]";
-connectAttr "Core_visibility.o" "JakeRN.phl[208]";
-connectAttr "Core_rotateX.o" "JakeRN.phl[209]";
-connectAttr "Core_rotateY.o" "JakeRN.phl[210]";
-connectAttr "Core_rotateZ.o" "JakeRN.phl[211]";
-connectAttr "Core_scaleX.o" "JakeRN.phl[212]";
-connectAttr "Core_scaleY.o" "JakeRN.phl[213]";
-connectAttr "Core_scaleZ.o" "JakeRN.phl[214]";
-connectAttr "Hips_translateX.o" "JakeRN.phl[215]";
-connectAttr "Hips_translateZ.o" "JakeRN.phl[216]";
-connectAttr "Hips_translateY.o" "JakeRN.phl[217]";
-connectAttr "Hips_rotateX.o" "JakeRN.phl[218]";
-connectAttr "Hips_rotateY.o" "JakeRN.phl[219]";
-connectAttr "Hips_rotateZ.o" "JakeRN.phl[220]";
-connectAttr "Hips_scaleX.o" "JakeRN.phl[221]";
-connectAttr "Hips_scaleY.o" "JakeRN.phl[222]";
-connectAttr "Hips_scaleZ.o" "JakeRN.phl[223]";
-connectAttr "Hips_visibility.o" "JakeRN.phl[224]";
-connectAttr "FKLeg_R_visibility.o" "JakeRN.phl[225]";
-connectAttr "FKThigh_R_translateX.o" "JakeRN.phl[226]";
-connectAttr "FKThigh_R_translateZ.o" "JakeRN.phl[227]";
-connectAttr "FKThigh_R_translateY.o" "JakeRN.phl[228]";
-connectAttr "FKThigh_R_rotateX.o" "JakeRN.phl[229]";
-connectAttr "FKThigh_R_rotateY.o" "JakeRN.phl[230]";
-connectAttr "FKThigh_R_rotateZ.o" "JakeRN.phl[231]";
-connectAttr "FKThigh_R_visibility.o" "JakeRN.phl[232]";
-connectAttr "FKKnee_R_rotateX.o" "JakeRN.phl[233]";
-connectAttr "FKKnee_R_visibility.o" "JakeRN.phl[234]";
-connectAttr "FKAnkle_R_translateX.o" "JakeRN.phl[235]";
-connectAttr "FKAnkle_R_translateY.o" "JakeRN.phl[236]";
-connectAttr "FKAnkle_R_translateZ.o" "JakeRN.phl[237]";
-connectAttr "FKAnkle_R_rotateX.o" "JakeRN.phl[238]";
-connectAttr "FKAnkle_R_rotateY.o" "JakeRN.phl[239]";
-connectAttr "FKAnkle_R_rotateZ.o" "JakeRN.phl[240]";
-connectAttr "FKAnkle_R_scaleX.o" "JakeRN.phl[241]";
-connectAttr "FKAnkle_R_scaleY.o" "JakeRN.phl[242]";
-connectAttr "FKAnkle_R_scaleZ.o" "JakeRN.phl[243]";
-connectAttr "FKAnkle_R_visibility.o" "JakeRN.phl[244]";
-connectAttr "FKLeg_L_visibility.o" "JakeRN.phl[245]";
-connectAttr "FKThigh_L_rotateY.o" "JakeRN.phl[246]";
-connectAttr "FKThigh_L_rotateX.o" "JakeRN.phl[247]";
-connectAttr "FKThigh_L_rotateZ.o" "JakeRN.phl[248]";
-connectAttr "FKThigh_L_visibility.o" "JakeRN.phl[249]";
-connectAttr "FKKnee_L_rotateX.o" "JakeRN.phl[250]";
-connectAttr "FKKnee_L_visibility.o" "JakeRN.phl[251]";
-connectAttr "FKAnkle_L_translateX.o" "JakeRN.phl[252]";
-connectAttr "FKAnkle_L_translateY.o" "JakeRN.phl[253]";
-connectAttr "FKAnkle_L_translateZ.o" "JakeRN.phl[254]";
-connectAttr "FKAnkle_L_rotateX.o" "JakeRN.phl[255]";
-connectAttr "FKAnkle_L_rotateY.o" "JakeRN.phl[256]";
-connectAttr "FKAnkle_L_rotateZ.o" "JakeRN.phl[257]";
-connectAttr "FKAnkle_L_visibility.o" "JakeRN.phl[258]";
-connectAttr "IKLeg_L_visibility.o" "JakeRN.phl[259]";
-connectAttr "Joints_visibility.o" "JakeRN.phl[260]";
-connectAttr "IKHipJoint_L_translateX.o" "JakeRN.phl[261]";
-connectAttr "IKHipJoint_L_translateY.o" "JakeRN.phl[262]";
-connectAttr "IKHipJoint_L_translateZ.o" "JakeRN.phl[263]";
-connectAttr "IKHipJoint_L_rotateX.o" "JakeRN.phl[264]";
-connectAttr "IKHipJoint_L_rotateY.o" "JakeRN.phl[265]";
-connectAttr "IKHipJoint_L_rotateZ.o" "JakeRN.phl[266]";
-connectAttr "IKHipJoint_L_scaleX.o" "JakeRN.phl[267]";
-connectAttr "IKHipJoint_L_scaleY.o" "JakeRN.phl[268]";
-connectAttr "IKHipJoint_L_scaleZ.o" "JakeRN.phl[269]";
-connectAttr "IKHipJoint_L_visibility.o" "JakeRN.phl[270]";
-connectAttr "IKHipJoint_L_lockInfluenceWeights.o" "JakeRN.phl[271]";
-connectAttr "IKKneeJoint_L_translateX.o" "JakeRN.phl[272]";
-connectAttr "IKKneeJoint_L_translateY.o" "JakeRN.phl[273]";
-connectAttr "IKKneeJoint_L_translateZ.o" "JakeRN.phl[274]";
-connectAttr "IKKneeJoint_L_rotateX.o" "JakeRN.phl[275]";
-connectAttr "IKKneeJoint_L_rotateY.o" "JakeRN.phl[276]";
-connectAttr "IKKneeJoint_L_rotateZ.o" "JakeRN.phl[277]";
-connectAttr "IKKneeJoint_L_scaleX.o" "JakeRN.phl[278]";
-connectAttr "IKKneeJoint_L_scaleY.o" "JakeRN.phl[279]";
-connectAttr "IKKneeJoint_L_scaleZ.o" "JakeRN.phl[280]";
-connectAttr "IKKneeJoint_L_visibility.o" "JakeRN.phl[281]";
-connectAttr "IKKneeJoint_L_lockInfluenceWeights.o" "JakeRN.phl[282]";
-connectAttr "JakeRN.phl[283]" "pairBlend1.itx2";
-connectAttr "IKAnkleJoint_L_translateX.o" "JakeRN.phl[284]";
-connectAttr "JakeRN.phl[285]" "pairBlend1.ity2";
-connectAttr "IKAnkleJoint_L_translateY.o" "JakeRN.phl[286]";
-connectAttr "JakeRN.phl[287]" "pairBlend1.itz2";
-connectAttr "IKAnkleJoint_L_translateZ.o" "JakeRN.phl[288]";
-connectAttr "pairBlend6.orx" "JakeRN.phl[289]";
-connectAttr "pairBlend6.ory" "JakeRN.phl[290]";
-connectAttr "pairBlend6.orz" "JakeRN.phl[291]";
-connectAttr "IKAnkleJoint_L_scaleX.o" "JakeRN.phl[292]";
-connectAttr "IKAnkleJoint_L_scaleY.o" "JakeRN.phl[293]";
-connectAttr "IKAnkleJoint_L_scaleZ.o" "JakeRN.phl[294]";
-connectAttr "JakeRN.phl[295]" "pairBlend6.w";
-connectAttr "IKAnkleJoint_L_visibility.o" "JakeRN.phl[296]";
-connectAttr "IKAnkleJoint_L_lockInfluenceWeights.o" "JakeRN.phl[297]";
-connectAttr "IKAnkleJoint_L_orientConstraint1_nodeState.o" "JakeRN.phl[298]";
-connectAttr "JakeRN.phl[299]" "pairBlend6.irx2";
-connectAttr "JakeRN.phl[300]" "pairBlend6.iry2";
-connectAttr "JakeRN.phl[301]" "pairBlend6.irz2";
-connectAttr "IKAnkleJoint_L_orientConstraint1_IKControl2W0.o" "JakeRN.phl[302]";
-connectAttr "IKAnkleJoint_L_orientConstraint1_offsetX.o" "JakeRN.phl[303]";
-connectAttr "IKAnkleJoint_L_orientConstraint1_offsetY.o" "JakeRN.phl[304]";
-connectAttr "IKAnkleJoint_L_orientConstraint1_offsetZ.o" "JakeRN.phl[305]";
-connectAttr "IKAnkleJoint_L_orientConstraint1_interpType.o" "JakeRN.phl[306]";
-connectAttr "pairBlend1.otx" "JakeRN.phl[307]";
-connectAttr "pairBlend1.oty" "JakeRN.phl[308]";
-connectAttr "pairBlend1.otz" "JakeRN.phl[309]";
-connectAttr "JakeRN.phl[310]" "pairBlend1.w";
-connectAttr "effector3_blendIKAnkleJointL.o" "JakeRN.phl[311]";
-connectAttr "effector3_visibility.o" "JakeRN.phl[312]";
-connectAttr "effector3_rotateX.o" "JakeRN.phl[313]";
-connectAttr "effector3_rotateY.o" "JakeRN.phl[314]";
-connectAttr "effector3_rotateZ.o" "JakeRN.phl[315]";
-connectAttr "effector3_scaleX.o" "JakeRN.phl[316]";
-connectAttr "effector3_scaleY.o" "JakeRN.phl[317]";
-connectAttr "effector3_scaleZ.o" "JakeRN.phl[318]";
-connectAttr "effector3_hideDisplay.o" "JakeRN.phl[319]";
-connectAttr "IKLeg_R_visibility.o" "JakeRN.phl[320]";
-connectAttr "Joints_visibility1.o" "JakeRN.phl[321]";
-connectAttr "IKHipJoint_R_translateX.o" "JakeRN.phl[322]";
-connectAttr "IKHipJoint_R_translateY.o" "JakeRN.phl[323]";
-connectAttr "IKHipJoint_R_translateZ.o" "JakeRN.phl[324]";
-connectAttr "IKHipJoint_R_rotateX.o" "JakeRN.phl[325]";
-connectAttr "IKHipJoint_R_rotateY.o" "JakeRN.phl[326]";
-connectAttr "IKHipJoint_R_rotateZ.o" "JakeRN.phl[327]";
-connectAttr "IKHipJoint_R_scaleX.o" "JakeRN.phl[328]";
-connectAttr "IKHipJoint_R_scaleY.o" "JakeRN.phl[329]";
-connectAttr "IKHipJoint_R_scaleZ.o" "JakeRN.phl[330]";
-connectAttr "IKHipJoint_R_visibility.o" "JakeRN.phl[331]";
-connectAttr "IKHipJoint_R_lockInfluenceWeights.o" "JakeRN.phl[332]";
-connectAttr "IKKneeJoint_R_translateX.o" "JakeRN.phl[333]";
-connectAttr "IKKneeJoint_R_translateY.o" "JakeRN.phl[334]";
-connectAttr "IKKneeJoint_R_translateZ.o" "JakeRN.phl[335]";
-connectAttr "IKKneeJoint_R_rotateX.o" "JakeRN.phl[336]";
-connectAttr "IKKneeJoint_R_rotateY.o" "JakeRN.phl[337]";
-connectAttr "IKKneeJoint_R_rotateZ.o" "JakeRN.phl[338]";
-connectAttr "IKKneeJoint_R_scaleX.o" "JakeRN.phl[339]";
-connectAttr "IKKneeJoint_R_scaleY.o" "JakeRN.phl[340]";
-connectAttr "IKKneeJoint_R_scaleZ.o" "JakeRN.phl[341]";
-connectAttr "IKKneeJoint_R_visibility.o" "JakeRN.phl[342]";
-connectAttr "IKKneeJoint_R_lockInfluenceWeights.o" "JakeRN.phl[343]";
-connectAttr "JakeRN.phl[344]" "pairBlend2.itx2";
-connectAttr "IKAnkleJoint_R_translateX.o" "JakeRN.phl[345]";
-connectAttr "JakeRN.phl[346]" "pairBlend2.ity2";
-connectAttr "IKAnkleJoint_R_translateY.o" "JakeRN.phl[347]";
-connectAttr "JakeRN.phl[348]" "pairBlend2.itz2";
-connectAttr "IKAnkleJoint_R_translateZ.o" "JakeRN.phl[349]";
-connectAttr "pairBlend7.orx" "JakeRN.phl[350]";
-connectAttr "pairBlend7.ory" "JakeRN.phl[351]";
-connectAttr "pairBlend7.orz" "JakeRN.phl[352]";
-connectAttr "IKAnkleJoint_R_scaleX.o" "JakeRN.phl[353]";
-connectAttr "IKAnkleJoint_R_scaleY.o" "JakeRN.phl[354]";
-connectAttr "IKAnkleJoint_R_scaleZ.o" "JakeRN.phl[355]";
-connectAttr "JakeRN.phl[356]" "pairBlend7.w";
-connectAttr "IKAnkleJoint_R_visibility.o" "JakeRN.phl[357]";
-connectAttr "IKAnkleJoint_R_lockInfluenceWeights.o" "JakeRN.phl[358]";
-connectAttr "IKAnkleJoint_R_orientConstraint1_nodeState.o" "JakeRN.phl[359]";
-connectAttr "JakeRN.phl[360]" "pairBlend7.irx2";
-connectAttr "JakeRN.phl[361]" "pairBlend7.iry2";
-connectAttr "JakeRN.phl[362]" "pairBlend7.irz2";
-connectAttr "IKAnkleJoint_R_orientConstraint1_IKControl3W0.o" "JakeRN.phl[363]";
-connectAttr "IKAnkleJoint_R_orientConstraint1_offsetX.o" "JakeRN.phl[364]";
-connectAttr "IKAnkleJoint_R_orientConstraint1_offsetY.o" "JakeRN.phl[365]";
-connectAttr "IKAnkleJoint_R_orientConstraint1_offsetZ.o" "JakeRN.phl[366]";
-connectAttr "IKAnkleJoint_R_orientConstraint1_interpType.o" "JakeRN.phl[367]";
-connectAttr "pairBlend2.otx" "JakeRN.phl[368]";
-connectAttr "pairBlend2.oty" "JakeRN.phl[369]";
-connectAttr "pairBlend2.otz" "JakeRN.phl[370]";
-connectAttr "JakeRN.phl[371]" "pairBlend2.w";
-connectAttr "effector4_blendIKAnkleJointR.o" "JakeRN.phl[372]";
-connectAttr "effector4_visibility.o" "JakeRN.phl[373]";
-connectAttr "effector4_rotateX.o" "JakeRN.phl[374]";
-connectAttr "effector4_rotateY.o" "JakeRN.phl[375]";
-connectAttr "effector4_rotateZ.o" "JakeRN.phl[376]";
-connectAttr "effector4_scaleX.o" "JakeRN.phl[377]";
-connectAttr "effector4_scaleY.o" "JakeRN.phl[378]";
-connectAttr "effector4_scaleZ.o" "JakeRN.phl[379]";
-connectAttr "effector4_hideDisplay.o" "JakeRN.phl[380]";
-connectAttr "Spine_visibility.o" "JakeRN.phl[381]";
-connectAttr "WaistUpper_translateX.o" "JakeRN.phl[382]";
-connectAttr "WaistUpper_translateZ.o" "JakeRN.phl[383]";
-connectAttr "WaistUpper_translateY.o" "JakeRN.phl[384]";
-connectAttr "WaistUpper_rotateX.o" "JakeRN.phl[385]";
-connectAttr "WaistUpper_rotateY.o" "JakeRN.phl[386]";
-connectAttr "WaistUpper_rotateZ.o" "JakeRN.phl[387]";
-connectAttr "WaistUpper_visibility.o" "JakeRN.phl[388]";
-connectAttr "Spine1_translateX.o" "JakeRN.phl[389]";
-connectAttr "Spine1_translateZ.o" "JakeRN.phl[390]";
-connectAttr "Spine1_translateY.o" "JakeRN.phl[391]";
-connectAttr "Spine1_rotateX.o" "JakeRN.phl[392]";
-connectAttr "Spine1_rotateY.o" "JakeRN.phl[393]";
-connectAttr "Spine1_rotateZ.o" "JakeRN.phl[394]";
-connectAttr "Spine1_visibility.o" "JakeRN.phl[395]";
-connectAttr "SpineShoulders_translateX.o" "JakeRN.phl[396]";
-connectAttr "SpineShoulders_translateZ.o" "JakeRN.phl[397]";
-connectAttr "SpineShoulders_translateY.o" "JakeRN.phl[398]";
-connectAttr "SpineShoulders_rotateX.o" "JakeRN.phl[399]";
-connectAttr "SpineShoulders_rotateY.o" "JakeRN.phl[400]";
-connectAttr "SpineShoulders_rotateZ.o" "JakeRN.phl[401]";
-connectAttr "SpineShoulders_visibility.o" "JakeRN.phl[402]";
-connectAttr "NeckLow_translateX.o" "JakeRN.phl[403]";
-connectAttr "NeckLow_translateZ.o" "JakeRN.phl[404]";
-connectAttr "NeckLow_translateY.o" "JakeRN.phl[405]";
-connectAttr "NeckLow_rotateX.o" "JakeRN.phl[406]";
-connectAttr "NeckLow_rotateY.o" "JakeRN.phl[407]";
-connectAttr "NeckLow_rotateZ.o" "JakeRN.phl[408]";
-connectAttr "NeckLow_scaleX.o" "JakeRN.phl[409]";
-connectAttr "NeckLow_scaleY.o" "JakeRN.phl[410]";
-connectAttr "NeckLow_scaleZ.o" "JakeRN.phl[411]";
-connectAttr "NeckLow_visibility.o" "JakeRN.phl[412]";
-connectAttr "pairBlend3.otx" "JakeRN.phl[413]";
-connectAttr "pairBlend3.oty" "JakeRN.phl[414]";
-connectAttr "pairBlend3.otz" "JakeRN.phl[415]";
-connectAttr "Head_rotateZ.o" "JakeRN.phl[416]";
-connectAttr "Head_rotateX.o" "JakeRN.phl[417]";
-connectAttr "Head_rotateY.o" "JakeRN.phl[418]";
-connectAttr "Head_scaleX.o" "JakeRN.phl[419]";
-connectAttr "Head_scaleY.o" "JakeRN.phl[420]";
-connectAttr "Head_scaleZ.o" "JakeRN.phl[421]";
-connectAttr "JakeRN.phl[422]" "pairBlend3.w";
-connectAttr "Head_blendParent1.o" "JakeRN.phl[423]";
-connectAttr "Head_visibility.o" "JakeRN.phl[424]";
-connectAttr "Head_parentConstraint1_nodeState.o" "JakeRN.phl[425]";
-connectAttr "JakeRN.phl[426]" "pairBlend3.itx2";
-connectAttr "JakeRN.phl[427]" "pairBlend3.ity2";
-connectAttr "JakeRN.phl[428]" "pairBlend3.itz2";
-connectAttr "Head_parentConstraint1_target_0__targetOffsetTranslateX.o" "JakeRN.phl[429]"
+connectAttr "ikHandle2_poleVectorConstraint1_offsetX.o" "JakeRN.phl[232]";
+connectAttr "ikHandle2_poleVectorConstraint1_offsetY.o" "JakeRN.phl[233]";
+connectAttr "ikHandle2_poleVectorConstraint1_offsetZ.o" "JakeRN.phl[234]";
+connectAttr "JakeRN.phl[235]" "Jake1.dnsm" -na;
+connectAttr "Core_translateX.o" "JakeRN.phl[236]";
+connectAttr "JakeRN.phl[237]" "Jake1.dnsm" -na;
+connectAttr "Core_translateZ.o" "JakeRN.phl[238]";
+connectAttr "JakeRN.phl[239]" "Jake1.dnsm" -na;
+connectAttr "Core_translateY.o" "JakeRN.phl[240]";
+connectAttr "JakeRN.phl[241]" "Jake1.dnsm" -na;
+connectAttr "Core_visibility.o" "JakeRN.phl[242]";
+connectAttr "JakeRN.phl[243]" "Jake1.dnsm" -na;
+connectAttr "Core_rotateX.o" "JakeRN.phl[244]";
+connectAttr "JakeRN.phl[245]" "Jake1.dnsm" -na;
+connectAttr "Core_rotateY.o" "JakeRN.phl[246]";
+connectAttr "JakeRN.phl[247]" "Jake1.dnsm" -na;
+connectAttr "Core_rotateZ.o" "JakeRN.phl[248]";
+connectAttr "JakeRN.phl[249]" "Jake1.dnsm" -na;
+connectAttr "Core_scaleX.o" "JakeRN.phl[250]";
+connectAttr "JakeRN.phl[251]" "Jake1.dnsm" -na;
+connectAttr "Core_scaleY.o" "JakeRN.phl[252]";
+connectAttr "JakeRN.phl[253]" "Jake1.dnsm" -na;
+connectAttr "Core_scaleZ.o" "JakeRN.phl[254]";
+connectAttr "Hips_translateX.o" "JakeRN.phl[255]";
+connectAttr "Hips_translateZ.o" "JakeRN.phl[256]";
+connectAttr "Hips_translateY.o" "JakeRN.phl[257]";
+connectAttr "Hips_rotateX.o" "JakeRN.phl[258]";
+connectAttr "Hips_rotateY.o" "JakeRN.phl[259]";
+connectAttr "Hips_rotateZ.o" "JakeRN.phl[260]";
+connectAttr "Hips_scaleX.o" "JakeRN.phl[261]";
+connectAttr "Hips_scaleY.o" "JakeRN.phl[262]";
+connectAttr "Hips_scaleZ.o" "JakeRN.phl[263]";
+connectAttr "Hips_visibility.o" "JakeRN.phl[264]";
+connectAttr "FKLeg_R_visibility.o" "JakeRN.phl[265]";
+connectAttr "FKThigh_R_translateX.o" "JakeRN.phl[266]";
+connectAttr "FKThigh_R_translateZ.o" "JakeRN.phl[267]";
+connectAttr "FKThigh_R_translateY.o" "JakeRN.phl[268]";
+connectAttr "FKThigh_R_rotateX.o" "JakeRN.phl[269]";
+connectAttr "FKThigh_R_rotateY.o" "JakeRN.phl[270]";
+connectAttr "FKThigh_R_rotateZ.o" "JakeRN.phl[271]";
+connectAttr "FKThigh_R_visibility.o" "JakeRN.phl[272]";
+connectAttr "FKKnee_R_rotateX.o" "JakeRN.phl[273]";
+connectAttr "FKKnee_R_visibility.o" "JakeRN.phl[274]";
+connectAttr "FKAnkle_R_translateX.o" "JakeRN.phl[275]";
+connectAttr "FKAnkle_R_translateY.o" "JakeRN.phl[276]";
+connectAttr "FKAnkle_R_translateZ.o" "JakeRN.phl[277]";
+connectAttr "FKAnkle_R_rotateX.o" "JakeRN.phl[278]";
+connectAttr "FKAnkle_R_rotateY.o" "JakeRN.phl[279]";
+connectAttr "FKAnkle_R_rotateZ.o" "JakeRN.phl[280]";
+connectAttr "FKAnkle_R_scaleX.o" "JakeRN.phl[281]";
+connectAttr "FKAnkle_R_scaleY.o" "JakeRN.phl[282]";
+connectAttr "FKAnkle_R_scaleZ.o" "JakeRN.phl[283]";
+connectAttr "FKAnkle_R_visibility.o" "JakeRN.phl[284]";
+connectAttr "FKLeg_L_visibility.o" "JakeRN.phl[285]";
+connectAttr "FKThigh_L_rotateY.o" "JakeRN.phl[286]";
+connectAttr "FKThigh_L_rotateX.o" "JakeRN.phl[287]";
+connectAttr "FKThigh_L_rotateZ.o" "JakeRN.phl[288]";
+connectAttr "FKThigh_L_visibility.o" "JakeRN.phl[289]";
+connectAttr "FKKnee_L_rotateX.o" "JakeRN.phl[290]";
+connectAttr "FKKnee_L_visibility.o" "JakeRN.phl[291]";
+connectAttr "FKAnkle_L_translateX.o" "JakeRN.phl[292]";
+connectAttr "FKAnkle_L_translateY.o" "JakeRN.phl[293]";
+connectAttr "FKAnkle_L_translateZ.o" "JakeRN.phl[294]";
+connectAttr "FKAnkle_L_rotateX.o" "JakeRN.phl[295]";
+connectAttr "FKAnkle_L_rotateY.o" "JakeRN.phl[296]";
+connectAttr "FKAnkle_L_rotateZ.o" "JakeRN.phl[297]";
+connectAttr "FKAnkle_L_visibility.o" "JakeRN.phl[298]";
+connectAttr "IKLeg_L_visibility.o" "JakeRN.phl[299]";
+connectAttr "Joints_visibility.o" "JakeRN.phl[300]";
+connectAttr "IKHipJoint_L_translateX.o" "JakeRN.phl[301]";
+connectAttr "IKHipJoint_L_translateY.o" "JakeRN.phl[302]";
+connectAttr "IKHipJoint_L_translateZ.o" "JakeRN.phl[303]";
+connectAttr "IKHipJoint_L_rotateX.o" "JakeRN.phl[304]";
+connectAttr "IKHipJoint_L_rotateY.o" "JakeRN.phl[305]";
+connectAttr "IKHipJoint_L_rotateZ.o" "JakeRN.phl[306]";
+connectAttr "IKHipJoint_L_scaleX.o" "JakeRN.phl[307]";
+connectAttr "IKHipJoint_L_scaleY.o" "JakeRN.phl[308]";
+connectAttr "IKHipJoint_L_scaleZ.o" "JakeRN.phl[309]";
+connectAttr "IKHipJoint_L_visibility.o" "JakeRN.phl[310]";
+connectAttr "IKHipJoint_L_lockInfluenceWeights.o" "JakeRN.phl[311]";
+connectAttr "IKKneeJoint_L_translateX.o" "JakeRN.phl[312]";
+connectAttr "IKKneeJoint_L_translateY.o" "JakeRN.phl[313]";
+connectAttr "IKKneeJoint_L_translateZ.o" "JakeRN.phl[314]";
+connectAttr "IKKneeJoint_L_rotateX.o" "JakeRN.phl[315]";
+connectAttr "IKKneeJoint_L_rotateY.o" "JakeRN.phl[316]";
+connectAttr "IKKneeJoint_L_rotateZ.o" "JakeRN.phl[317]";
+connectAttr "IKKneeJoint_L_scaleX.o" "JakeRN.phl[318]";
+connectAttr "IKKneeJoint_L_scaleY.o" "JakeRN.phl[319]";
+connectAttr "IKKneeJoint_L_scaleZ.o" "JakeRN.phl[320]";
+connectAttr "IKKneeJoint_L_visibility.o" "JakeRN.phl[321]";
+connectAttr "IKKneeJoint_L_lockInfluenceWeights.o" "JakeRN.phl[322]";
+connectAttr "JakeRN.phl[323]" "pairBlend1.itx2";
+connectAttr "IKAnkleJoint_L_translateX.o" "JakeRN.phl[324]";
+connectAttr "JakeRN.phl[325]" "pairBlend1.ity2";
+connectAttr "IKAnkleJoint_L_translateY.o" "JakeRN.phl[326]";
+connectAttr "JakeRN.phl[327]" "pairBlend1.itz2";
+connectAttr "IKAnkleJoint_L_translateZ.o" "JakeRN.phl[328]";
+connectAttr "pairBlend6.orx" "JakeRN.phl[329]";
+connectAttr "pairBlend6.ory" "JakeRN.phl[330]";
+connectAttr "pairBlend6.orz" "JakeRN.phl[331]";
+connectAttr "IKAnkleJoint_L_scaleX.o" "JakeRN.phl[332]";
+connectAttr "IKAnkleJoint_L_scaleY.o" "JakeRN.phl[333]";
+connectAttr "IKAnkleJoint_L_scaleZ.o" "JakeRN.phl[334]";
+connectAttr "JakeRN.phl[335]" "pairBlend6.w";
+connectAttr "IKAnkleJoint_L_visibility.o" "JakeRN.phl[336]";
+connectAttr "IKAnkleJoint_L_lockInfluenceWeights.o" "JakeRN.phl[337]";
+connectAttr "IKAnkleJoint_L_orientConstraint1_nodeState.o" "JakeRN.phl[338]";
+connectAttr "JakeRN.phl[339]" "pairBlend6.irx2";
+connectAttr "JakeRN.phl[340]" "pairBlend6.iry2";
+connectAttr "JakeRN.phl[341]" "pairBlend6.irz2";
+connectAttr "IKAnkleJoint_L_orientConstraint1_IKControl2W0.o" "JakeRN.phl[342]";
+connectAttr "IKAnkleJoint_L_orientConstraint1_offsetX.o" "JakeRN.phl[343]";
+connectAttr "IKAnkleJoint_L_orientConstraint1_offsetY.o" "JakeRN.phl[344]";
+connectAttr "IKAnkleJoint_L_orientConstraint1_offsetZ.o" "JakeRN.phl[345]";
+connectAttr "IKAnkleJoint_L_orientConstraint1_interpType.o" "JakeRN.phl[346]";
+connectAttr "pairBlend1.otx" "JakeRN.phl[347]";
+connectAttr "pairBlend1.oty" "JakeRN.phl[348]";
+connectAttr "pairBlend1.otz" "JakeRN.phl[349]";
+connectAttr "JakeRN.phl[350]" "pairBlend1.w";
+connectAttr "effector3_blendIKAnkleJointL.o" "JakeRN.phl[351]";
+connectAttr "effector3_visibility.o" "JakeRN.phl[352]";
+connectAttr "effector3_rotateX.o" "JakeRN.phl[353]";
+connectAttr "effector3_rotateY.o" "JakeRN.phl[354]";
+connectAttr "effector3_rotateZ.o" "JakeRN.phl[355]";
+connectAttr "effector3_scaleX.o" "JakeRN.phl[356]";
+connectAttr "effector3_scaleY.o" "JakeRN.phl[357]";
+connectAttr "effector3_scaleZ.o" "JakeRN.phl[358]";
+connectAttr "effector3_hideDisplay.o" "JakeRN.phl[359]";
+connectAttr "IKLeg_R_visibility.o" "JakeRN.phl[360]";
+connectAttr "Joints_visibility1.o" "JakeRN.phl[361]";
+connectAttr "IKHipJoint_R_translateX.o" "JakeRN.phl[362]";
+connectAttr "IKHipJoint_R_translateY.o" "JakeRN.phl[363]";
+connectAttr "IKHipJoint_R_translateZ.o" "JakeRN.phl[364]";
+connectAttr "IKHipJoint_R_rotateX.o" "JakeRN.phl[365]";
+connectAttr "IKHipJoint_R_rotateY.o" "JakeRN.phl[366]";
+connectAttr "IKHipJoint_R_rotateZ.o" "JakeRN.phl[367]";
+connectAttr "IKHipJoint_R_scaleX.o" "JakeRN.phl[368]";
+connectAttr "IKHipJoint_R_scaleY.o" "JakeRN.phl[369]";
+connectAttr "IKHipJoint_R_scaleZ.o" "JakeRN.phl[370]";
+connectAttr "IKHipJoint_R_visibility.o" "JakeRN.phl[371]";
+connectAttr "IKHipJoint_R_lockInfluenceWeights.o" "JakeRN.phl[372]";
+connectAttr "IKKneeJoint_R_translateX.o" "JakeRN.phl[373]";
+connectAttr "IKKneeJoint_R_translateY.o" "JakeRN.phl[374]";
+connectAttr "IKKneeJoint_R_translateZ.o" "JakeRN.phl[375]";
+connectAttr "IKKneeJoint_R_rotateX.o" "JakeRN.phl[376]";
+connectAttr "IKKneeJoint_R_rotateY.o" "JakeRN.phl[377]";
+connectAttr "IKKneeJoint_R_rotateZ.o" "JakeRN.phl[378]";
+connectAttr "IKKneeJoint_R_scaleX.o" "JakeRN.phl[379]";
+connectAttr "IKKneeJoint_R_scaleY.o" "JakeRN.phl[380]";
+connectAttr "IKKneeJoint_R_scaleZ.o" "JakeRN.phl[381]";
+connectAttr "IKKneeJoint_R_visibility.o" "JakeRN.phl[382]";
+connectAttr "IKKneeJoint_R_lockInfluenceWeights.o" "JakeRN.phl[383]";
+connectAttr "JakeRN.phl[384]" "pairBlend2.itx2";
+connectAttr "IKAnkleJoint_R_translateX.o" "JakeRN.phl[385]";
+connectAttr "JakeRN.phl[386]" "pairBlend2.ity2";
+connectAttr "IKAnkleJoint_R_translateY.o" "JakeRN.phl[387]";
+connectAttr "JakeRN.phl[388]" "pairBlend2.itz2";
+connectAttr "IKAnkleJoint_R_translateZ.o" "JakeRN.phl[389]";
+connectAttr "pairBlend7.orx" "JakeRN.phl[390]";
+connectAttr "pairBlend7.ory" "JakeRN.phl[391]";
+connectAttr "pairBlend7.orz" "JakeRN.phl[392]";
+connectAttr "IKAnkleJoint_R_scaleX.o" "JakeRN.phl[393]";
+connectAttr "IKAnkleJoint_R_scaleY.o" "JakeRN.phl[394]";
+connectAttr "IKAnkleJoint_R_scaleZ.o" "JakeRN.phl[395]";
+connectAttr "JakeRN.phl[396]" "pairBlend7.w";
+connectAttr "IKAnkleJoint_R_visibility.o" "JakeRN.phl[397]";
+connectAttr "IKAnkleJoint_R_lockInfluenceWeights.o" "JakeRN.phl[398]";
+connectAttr "IKAnkleJoint_R_orientConstraint1_nodeState.o" "JakeRN.phl[399]";
+connectAttr "JakeRN.phl[400]" "pairBlend7.irx2";
+connectAttr "JakeRN.phl[401]" "pairBlend7.iry2";
+connectAttr "JakeRN.phl[402]" "pairBlend7.irz2";
+connectAttr "IKAnkleJoint_R_orientConstraint1_IKControl3W0.o" "JakeRN.phl[403]";
+connectAttr "IKAnkleJoint_R_orientConstraint1_offsetX.o" "JakeRN.phl[404]";
+connectAttr "IKAnkleJoint_R_orientConstraint1_offsetY.o" "JakeRN.phl[405]";
+connectAttr "IKAnkleJoint_R_orientConstraint1_offsetZ.o" "JakeRN.phl[406]";
+connectAttr "IKAnkleJoint_R_orientConstraint1_interpType.o" "JakeRN.phl[407]";
+connectAttr "pairBlend2.otx" "JakeRN.phl[408]";
+connectAttr "pairBlend2.oty" "JakeRN.phl[409]";
+connectAttr "pairBlend2.otz" "JakeRN.phl[410]";
+connectAttr "JakeRN.phl[411]" "pairBlend2.w";
+connectAttr "effector4_blendIKAnkleJointR.o" "JakeRN.phl[412]";
+connectAttr "effector4_visibility.o" "JakeRN.phl[413]";
+connectAttr "effector4_rotateX.o" "JakeRN.phl[414]";
+connectAttr "effector4_rotateY.o" "JakeRN.phl[415]";
+connectAttr "effector4_rotateZ.o" "JakeRN.phl[416]";
+connectAttr "effector4_scaleX.o" "JakeRN.phl[417]";
+connectAttr "effector4_scaleY.o" "JakeRN.phl[418]";
+connectAttr "effector4_scaleZ.o" "JakeRN.phl[419]";
+connectAttr "effector4_hideDisplay.o" "JakeRN.phl[420]";
+connectAttr "Spine_visibility.o" "JakeRN.phl[421]";
+connectAttr "JakeRN.phl[422]" "Jake1.dnsm" -na;
+connectAttr "WaistUpper_translateX.o" "JakeRN.phl[423]";
+connectAttr "JakeRN.phl[424]" "Jake1.dnsm" -na;
+connectAttr "WaistUpper_translateZ.o" "JakeRN.phl[425]";
+connectAttr "JakeRN.phl[426]" "Jake1.dnsm" -na;
+connectAttr "WaistUpper_translateY.o" "JakeRN.phl[427]";
+connectAttr "JakeRN.phl[428]" "Jake1.dnsm" -na;
+connectAttr "WaistUpper_rotateX.o" "JakeRN.phl[429]";
+connectAttr "JakeRN.phl[430]" "Jake1.dnsm" -na;
+connectAttr "WaistUpper_rotateY.o" "JakeRN.phl[431]";
+connectAttr "JakeRN.phl[432]" "Jake1.dnsm" -na;
+connectAttr "WaistUpper_rotateZ.o" "JakeRN.phl[433]";
+connectAttr "JakeRN.phl[434]" "Jake1.dnsm" -na;
+connectAttr "WaistUpper_visibility.o" "JakeRN.phl[435]";
+connectAttr "Spine1_translateX.o" "JakeRN.phl[436]";
+connectAttr "Spine1_translateZ.o" "JakeRN.phl[437]";
+connectAttr "Spine1_translateY.o" "JakeRN.phl[438]";
+connectAttr "Spine1_rotateX.o" "JakeRN.phl[439]";
+connectAttr "Spine1_rotateY.o" "JakeRN.phl[440]";
+connectAttr "Spine1_rotateZ.o" "JakeRN.phl[441]";
+connectAttr "Spine1_visibility.o" "JakeRN.phl[442]";
+connectAttr "JakeRN.phl[443]" "Jake1.dnsm" -na;
+connectAttr "SpineShoulders_translateX.o" "JakeRN.phl[444]";
+connectAttr "JakeRN.phl[445]" "Jake1.dnsm" -na;
+connectAttr "SpineShoulders_translateZ.o" "JakeRN.phl[446]";
+connectAttr "JakeRN.phl[447]" "Jake1.dnsm" -na;
+connectAttr "SpineShoulders_translateY.o" "JakeRN.phl[448]";
+connectAttr "JakeRN.phl[449]" "Jake1.dnsm" -na;
+connectAttr "SpineShoulders_rotateX.o" "JakeRN.phl[450]";
+connectAttr "JakeRN.phl[451]" "Jake1.dnsm" -na;
+connectAttr "SpineShoulders_rotateY.o" "JakeRN.phl[452]";
+connectAttr "JakeRN.phl[453]" "Jake1.dnsm" -na;
+connectAttr "SpineShoulders_rotateZ.o" "JakeRN.phl[454]";
+connectAttr "JakeRN.phl[455]" "Jake1.dnsm" -na;
+connectAttr "SpineShoulders_visibility.o" "JakeRN.phl[456]";
+connectAttr "JakeRN.phl[457]" "Jake1.dnsm" -na;
+connectAttr "NeckLow_translateX.o" "JakeRN.phl[458]";
+connectAttr "JakeRN.phl[459]" "Jake1.dnsm" -na;
+connectAttr "NeckLow_translateZ.o" "JakeRN.phl[460]";
+connectAttr "JakeRN.phl[461]" "Jake1.dnsm" -na;
+connectAttr "NeckLow_translateY.o" "JakeRN.phl[462]";
+connectAttr "JakeRN.phl[463]" "Jake1.dnsm" -na;
+connectAttr "NeckLow_rotateX.o" "JakeRN.phl[464]";
+connectAttr "JakeRN.phl[465]" "Jake1.dnsm" -na;
+connectAttr "NeckLow_rotateY.o" "JakeRN.phl[466]";
+connectAttr "JakeRN.phl[467]" "Jake1.dnsm" -na;
+connectAttr "NeckLow_rotateZ.o" "JakeRN.phl[468]";
+connectAttr "JakeRN.phl[469]" "Jake1.dnsm" -na;
+connectAttr "NeckLow_scaleX.o" "JakeRN.phl[470]";
+connectAttr "JakeRN.phl[471]" "Jake1.dnsm" -na;
+connectAttr "NeckLow_scaleY.o" "JakeRN.phl[472]";
+connectAttr "JakeRN.phl[473]" "Jake1.dnsm" -na;
+connectAttr "NeckLow_scaleZ.o" "JakeRN.phl[474]";
+connectAttr "JakeRN.phl[475]" "Jake1.dnsm" -na;
+connectAttr "NeckLow_visibility.o" "JakeRN.phl[476]";
+connectAttr "JakeRN.phl[477]" "Jake1.dnsm" -na;
+connectAttr "pairBlend3.otx" "JakeRN.phl[478]";
+connectAttr "JakeRN.phl[479]" "Jake1.dnsm" -na;
+connectAttr "pairBlend3.oty" "JakeRN.phl[480]";
+connectAttr "JakeRN.phl[481]" "Jake1.dnsm" -na;
+connectAttr "pairBlend3.otz" "JakeRN.phl[482]";
+connectAttr "JakeRN.phl[483]" "Jake1.dnsm" -na;
+connectAttr "Head_rotateZ.o" "JakeRN.phl[484]";
+connectAttr "JakeRN.phl[485]" "Jake1.dnsm" -na;
+connectAttr "Head_rotateX.o" "JakeRN.phl[486]";
+connectAttr "JakeRN.phl[487]" "Jake1.dnsm" -na;
+connectAttr "Head_rotateY.o" "JakeRN.phl[488]";
+connectAttr "JakeRN.phl[489]" "Jake1.dnsm" -na;
+connectAttr "Head_scaleX.o" "JakeRN.phl[490]";
+connectAttr "JakeRN.phl[491]" "Jake1.dnsm" -na;
+connectAttr "Head_scaleY.o" "JakeRN.phl[492]";
+connectAttr "JakeRN.phl[493]" "Jake1.dnsm" -na;
+connectAttr "Head_scaleZ.o" "JakeRN.phl[494]";
+connectAttr "JakeRN.phl[495]" "pairBlend3.w";
+connectAttr "JakeRN.phl[496]" "Jake1.dnsm" -na;
+connectAttr "Head_blendParent1.o" "JakeRN.phl[497]";
+connectAttr "JakeRN.phl[498]" "Jake1.dnsm" -na;
+connectAttr "Head_visibility.o" "JakeRN.phl[499]";
+connectAttr "JakeRN.phl[500]" "Jake1.dnsm" -na;
+connectAttr "Head_parentConstraint1_nodeState.o" "JakeRN.phl[501]";
+connectAttr "JakeRN.phl[502]" "pairBlend3.itx2";
+connectAttr "JakeRN.phl[503]" "pairBlend3.ity2";
+connectAttr "JakeRN.phl[504]" "pairBlend3.itz2";
+connectAttr "JakeRN.phl[505]" "Jake1.dnsm" -na;
+connectAttr "Head_parentConstraint1_target_0__targetOffsetTranslateX.o" "JakeRN.phl[506]"
 		;
-connectAttr "Head_parentConstraint1_target_0__targetOffsetTranslateY.o" "JakeRN.phl[430]"
+connectAttr "JakeRN.phl[507]" "Jake1.dnsm" -na;
+connectAttr "Head_parentConstraint1_target_0__targetOffsetTranslateY.o" "JakeRN.phl[508]"
 		;
-connectAttr "Head_parentConstraint1_target_0__targetOffsetTranslateZ.o" "JakeRN.phl[431]"
+connectAttr "JakeRN.phl[509]" "Jake1.dnsm" -na;
+connectAttr "Head_parentConstraint1_target_0__targetOffsetTranslateZ.o" "JakeRN.phl[510]"
 		;
-connectAttr "Head_parentConstraint1_target_0__targetOffsetRotateX.o" "JakeRN.phl[432]"
+connectAttr "JakeRN.phl[511]" "Jake1.dnsm" -na;
+connectAttr "Head_parentConstraint1_target_0__targetOffsetRotateX.o" "JakeRN.phl[512]"
 		;
-connectAttr "Head_parentConstraint1_target_0__targetOffsetRotateY.o" "JakeRN.phl[433]"
+connectAttr "JakeRN.phl[513]" "Jake1.dnsm" -na;
+connectAttr "Head_parentConstraint1_target_0__targetOffsetRotateY.o" "JakeRN.phl[514]"
 		;
-connectAttr "Head_parentConstraint1_target_0__targetOffsetRotateZ.o" "JakeRN.phl[434]"
+connectAttr "JakeRN.phl[515]" "Jake1.dnsm" -na;
+connectAttr "Head_parentConstraint1_target_0__targetOffsetRotateZ.o" "JakeRN.phl[516]"
 		;
-connectAttr "Head_parentConstraint1_NeckLowW0.o" "JakeRN.phl[435]";
-connectAttr "Head_parentConstraint1_interpType.o" "JakeRN.phl[436]";
-connectAttr "Head_parentConstraint1_rotationDecompositionTargetX.o" "JakeRN.phl[437]"
+connectAttr "JakeRN.phl[517]" "Jake1.dnsm" -na;
+connectAttr "Head_parentConstraint1_NeckLowW0.o" "JakeRN.phl[518]";
+connectAttr "Head_parentConstraint1_interpType.o" "JakeRN.phl[519]";
+connectAttr "Head_parentConstraint1_rotationDecompositionTargetX.o" "JakeRN.phl[520]"
 		;
-connectAttr "Head_parentConstraint1_rotationDecompositionTargetY.o" "JakeRN.phl[438]"
+connectAttr "Head_parentConstraint1_rotationDecompositionTargetY.o" "JakeRN.phl[521]"
 		;
-connectAttr "Head_parentConstraint1_rotationDecompositionTargetZ.o" "JakeRN.phl[439]"
+connectAttr "Head_parentConstraint1_rotationDecompositionTargetZ.o" "JakeRN.phl[522]"
 		;
-connectAttr "FKArm_L_visibility.o" "JakeRN.phl[440]";
-connectAttr "FKSShoulder_L_translateX.o" "JakeRN.phl[441]";
-connectAttr "FKSShoulder_L_translateY.o" "JakeRN.phl[442]";
-connectAttr "FKSShoulder_L_translateZ.o" "JakeRN.phl[443]";
-connectAttr "FKSShoulder_L_rotateX.o" "JakeRN.phl[444]";
-connectAttr "FKSShoulder_L_rotateY.o" "JakeRN.phl[445]";
-connectAttr "FKSShoulder_L_rotateZ.o" "JakeRN.phl[446]";
-connectAttr "FKSShoulder_L_scaleX.o" "JakeRN.phl[447]";
-connectAttr "FKSShoulder_L_scaleY.o" "JakeRN.phl[448]";
-connectAttr "FKSShoulder_L_scaleZ.o" "JakeRN.phl[449]";
-connectAttr "FKSShoulder_L_visibility.o" "JakeRN.phl[450]";
-connectAttr "FKElbow_L_translateX.o" "JakeRN.phl[451]";
-connectAttr "FKElbow_L_translateZ.o" "JakeRN.phl[452]";
-connectAttr "FKElbow_L_translateY.o" "JakeRN.phl[453]";
-connectAttr "FKElbow_L_rotateX.o" "JakeRN.phl[454]";
-connectAttr "FKElbow_L_rotateY.o" "JakeRN.phl[455]";
-connectAttr "FKElbow_L_rotateZ.o" "JakeRN.phl[456]";
-connectAttr "FKElbow_L_scaleX.o" "JakeRN.phl[457]";
-connectAttr "FKElbow_L_scaleY.o" "JakeRN.phl[458]";
-connectAttr "FKElbow_L_scaleZ.o" "JakeRN.phl[459]";
-connectAttr "FKElbow_L_visibility.o" "JakeRN.phl[460]";
-connectAttr "FKWrist_L_translateX.o" "JakeRN.phl[461]";
-connectAttr "FKWrist_L_translateY.o" "JakeRN.phl[462]";
-connectAttr "FKWrist_L_translateZ.o" "JakeRN.phl[463]";
-connectAttr "FKWrist_L_rotateY.o" "JakeRN.phl[464]";
-connectAttr "FKWrist_L_rotateX.o" "JakeRN.phl[465]";
-connectAttr "FKWrist_L_rotateZ.o" "JakeRN.phl[466]";
-connectAttr "FKWrist_L_scaleX.o" "JakeRN.phl[467]";
-connectAttr "FKWrist_L_scaleY.o" "JakeRN.phl[468]";
-connectAttr "FKWrist_L_scaleZ.o" "JakeRN.phl[469]";
-connectAttr "FKWrist_L_visibility.o" "JakeRN.phl[470]";
-connectAttr "FKArm_R_visibility.o" "JakeRN.phl[471]";
-connectAttr "FKSShoulder_R_translateX.o" "JakeRN.phl[472]";
-connectAttr "FKSShoulder_R_translateZ.o" "JakeRN.phl[473]";
-connectAttr "FKSShoulder_R_translateY.o" "JakeRN.phl[474]";
-connectAttr "FKSShoulder_R_rotateX.o" "JakeRN.phl[475]";
-connectAttr "FKSShoulder_R_rotateY.o" "JakeRN.phl[476]";
-connectAttr "FKSShoulder_R_rotateZ.o" "JakeRN.phl[477]";
-connectAttr "FKSShoulder_R_scaleX.o" "JakeRN.phl[478]";
-connectAttr "FKSShoulder_R_scaleY.o" "JakeRN.phl[479]";
-connectAttr "FKSShoulder_R_scaleZ.o" "JakeRN.phl[480]";
-connectAttr "FKSShoulder_R_visibility.o" "JakeRN.phl[481]";
-connectAttr "FKElbow_R_translateX.o" "JakeRN.phl[482]";
-connectAttr "FKElbow_R_translateZ.o" "JakeRN.phl[483]";
-connectAttr "FKElbow_R_translateY.o" "JakeRN.phl[484]";
-connectAttr "FKElbow_R_rotateX.o" "JakeRN.phl[485]";
-connectAttr "FKElbow_R_rotateY.o" "JakeRN.phl[486]";
-connectAttr "FKElbow_R_rotateZ.o" "JakeRN.phl[487]";
-connectAttr "FKElbow_R_scaleX.o" "JakeRN.phl[488]";
-connectAttr "FKElbow_R_scaleY.o" "JakeRN.phl[489]";
-connectAttr "FKElbow_R_scaleZ.o" "JakeRN.phl[490]";
-connectAttr "FKElbow_R_visibility.o" "JakeRN.phl[491]";
-connectAttr "FKWrist_R_translateX.o" "JakeRN.phl[492]";
-connectAttr "FKWrist_R_translateY.o" "JakeRN.phl[493]";
-connectAttr "FKWrist_R_translateZ.o" "JakeRN.phl[494]";
-connectAttr "FKWrist_R_rotateZ.o" "JakeRN.phl[495]";
-connectAttr "FKWrist_R_rotateX.o" "JakeRN.phl[496]";
-connectAttr "FKWrist_R_rotateY.o" "JakeRN.phl[497]";
-connectAttr "FKWrist_R_scaleX.o" "JakeRN.phl[498]";
-connectAttr "FKWrist_R_scaleY.o" "JakeRN.phl[499]";
-connectAttr "FKWrist_R_scaleZ.o" "JakeRN.phl[500]";
-connectAttr "FKWrist_R_visibility.o" "JakeRN.phl[501]";
-connectAttr "IKArm_R_visibility.o" "JakeRN.phl[502]";
-connectAttr "Joints_visibility2.o" "JakeRN.phl[503]";
-connectAttr "IKShoulderJoint_R_translateX.o" "JakeRN.phl[504]";
-connectAttr "IKShoulderJoint_R_translateY.o" "JakeRN.phl[505]";
-connectAttr "IKShoulderJoint_R_translateZ.o" "JakeRN.phl[506]";
-connectAttr "IKShoulderJoint_R_rotateX.o" "JakeRN.phl[507]";
-connectAttr "IKShoulderJoint_R_rotateY.o" "JakeRN.phl[508]";
-connectAttr "IKShoulderJoint_R_rotateZ.o" "JakeRN.phl[509]";
-connectAttr "IKShoulderJoint_R_scaleX.o" "JakeRN.phl[510]";
-connectAttr "IKShoulderJoint_R_scaleY.o" "JakeRN.phl[511]";
-connectAttr "IKShoulderJoint_R_scaleZ.o" "JakeRN.phl[512]";
-connectAttr "IKShoulderJoint_R_visibility.o" "JakeRN.phl[513]";
-connectAttr "IKShoulderJoint_R_lockInfluenceWeights.o" "JakeRN.phl[514]";
-connectAttr "IKElbowJoint_R_translateX.o" "JakeRN.phl[515]";
-connectAttr "IKElbowJoint_R_translateY.o" "JakeRN.phl[516]";
-connectAttr "IKElbowJoint_R_translateZ.o" "JakeRN.phl[517]";
-connectAttr "IKElbowJoint_R_rotateX.o" "JakeRN.phl[518]";
-connectAttr "IKElbowJoint_R_rotateY.o" "JakeRN.phl[519]";
-connectAttr "IKElbowJoint_R_rotateZ.o" "JakeRN.phl[520]";
-connectAttr "IKElbowJoint_R_scaleX.o" "JakeRN.phl[521]";
-connectAttr "IKElbowJoint_R_scaleY.o" "JakeRN.phl[522]";
-connectAttr "IKElbowJoint_R_scaleZ.o" "JakeRN.phl[523]";
-connectAttr "IKElbowJoint_R_visibility.o" "JakeRN.phl[524]";
-connectAttr "IKElbowJoint_R_lockInfluenceWeights.o" "JakeRN.phl[525]";
-connectAttr "JakeRN.phl[526]" "pairBlend5.itx2";
-connectAttr "IKWristJoint_R_translateX.o" "JakeRN.phl[527]";
-connectAttr "JakeRN.phl[528]" "pairBlend5.ity2";
-connectAttr "IKWristJoint_R_translateY.o" "JakeRN.phl[529]";
-connectAttr "JakeRN.phl[530]" "pairBlend5.itz2";
-connectAttr "IKWristJoint_R_translateZ.o" "JakeRN.phl[531]";
-connectAttr "IKWristJoint_R_rotateX.o" "JakeRN.phl[532]";
-connectAttr "IKWristJoint_R_rotateY.o" "JakeRN.phl[533]";
-connectAttr "IKWristJoint_R_rotateZ.o" "JakeRN.phl[534]";
-connectAttr "IKWristJoint_R_scaleX.o" "JakeRN.phl[535]";
-connectAttr "IKWristJoint_R_scaleY.o" "JakeRN.phl[536]";
-connectAttr "IKWristJoint_R_scaleZ.o" "JakeRN.phl[537]";
-connectAttr "IKWristJoint_R_visibility.o" "JakeRN.phl[538]";
-connectAttr "IKWristJoint_R_lockInfluenceWeights.o" "JakeRN.phl[539]";
-connectAttr "pairBlend5.otx" "JakeRN.phl[540]";
-connectAttr "pairBlend5.oty" "JakeRN.phl[541]";
-connectAttr "pairBlend5.otz" "JakeRN.phl[542]";
-connectAttr "JakeRN.phl[543]" "pairBlend5.w";
-connectAttr "effector1_blendIKWristJointR.o" "JakeRN.phl[544]";
-connectAttr "effector1_visibility.o" "JakeRN.phl[545]";
-connectAttr "effector1_rotateX.o" "JakeRN.phl[546]";
-connectAttr "effector1_rotateY.o" "JakeRN.phl[547]";
-connectAttr "effector1_rotateZ.o" "JakeRN.phl[548]";
-connectAttr "effector1_scaleX.o" "JakeRN.phl[549]";
-connectAttr "effector1_scaleY.o" "JakeRN.phl[550]";
-connectAttr "effector1_scaleZ.o" "JakeRN.phl[551]";
-connectAttr "effector1_hideDisplay.o" "JakeRN.phl[552]";
-connectAttr "IKArm_L_visibility.o" "JakeRN.phl[553]";
-connectAttr "Joints_visibility3.o" "JakeRN.phl[554]";
-connectAttr "IKShoulderJoint_L_translateX.o" "JakeRN.phl[555]";
-connectAttr "IKShoulderJoint_L_translateY.o" "JakeRN.phl[556]";
-connectAttr "IKShoulderJoint_L_translateZ.o" "JakeRN.phl[557]";
-connectAttr "IKShoulderJoint_L_rotateX.o" "JakeRN.phl[558]";
-connectAttr "IKShoulderJoint_L_rotateY.o" "JakeRN.phl[559]";
-connectAttr "IKShoulderJoint_L_rotateZ.o" "JakeRN.phl[560]";
-connectAttr "IKShoulderJoint_L_scaleX.o" "JakeRN.phl[561]";
-connectAttr "IKShoulderJoint_L_scaleY.o" "JakeRN.phl[562]";
-connectAttr "IKShoulderJoint_L_scaleZ.o" "JakeRN.phl[563]";
-connectAttr "IKShoulderJoint_L_visibility.o" "JakeRN.phl[564]";
-connectAttr "IKShoulderJoint_L_lockInfluenceWeights.o" "JakeRN.phl[565]";
-connectAttr "IKElbowJoint_L_translateX.o" "JakeRN.phl[566]";
-connectAttr "IKElbowJoint_L_translateY.o" "JakeRN.phl[567]";
-connectAttr "IKElbowJoint_L_translateZ.o" "JakeRN.phl[568]";
-connectAttr "IKElbowJoint_L_rotateX.o" "JakeRN.phl[569]";
-connectAttr "IKElbowJoint_L_rotateY.o" "JakeRN.phl[570]";
-connectAttr "IKElbowJoint_L_rotateZ.o" "JakeRN.phl[571]";
-connectAttr "IKElbowJoint_L_scaleX.o" "JakeRN.phl[572]";
-connectAttr "IKElbowJoint_L_scaleY.o" "JakeRN.phl[573]";
-connectAttr "IKElbowJoint_L_scaleZ.o" "JakeRN.phl[574]";
-connectAttr "IKElbowJoint_L_visibility.o" "JakeRN.phl[575]";
-connectAttr "IKElbowJoint_L_lockInfluenceWeights.o" "JakeRN.phl[576]";
-connectAttr "JakeRN.phl[577]" "pairBlend4.itx2";
-connectAttr "IKWristJoint_L_translateX.o" "JakeRN.phl[578]";
-connectAttr "JakeRN.phl[579]" "pairBlend4.ity2";
-connectAttr "IKWristJoint_L_translateY.o" "JakeRN.phl[580]";
-connectAttr "JakeRN.phl[581]" "pairBlend4.itz2";
-connectAttr "IKWristJoint_L_translateZ.o" "JakeRN.phl[582]";
-connectAttr "IKWristJoint_L_rotateX.o" "JakeRN.phl[583]";
-connectAttr "IKWristJoint_L_rotateY.o" "JakeRN.phl[584]";
-connectAttr "IKWristJoint_L_rotateZ.o" "JakeRN.phl[585]";
-connectAttr "IKWristJoint_L_scaleX.o" "JakeRN.phl[586]";
-connectAttr "IKWristJoint_L_scaleY.o" "JakeRN.phl[587]";
-connectAttr "IKWristJoint_L_scaleZ.o" "JakeRN.phl[588]";
-connectAttr "IKWristJoint_L_visibility.o" "JakeRN.phl[589]";
-connectAttr "IKWristJoint_L_lockInfluenceWeights.o" "JakeRN.phl[590]";
-connectAttr "pairBlend4.otx" "JakeRN.phl[591]";
-connectAttr "pairBlend4.oty" "JakeRN.phl[592]";
-connectAttr "pairBlend4.otz" "JakeRN.phl[593]";
-connectAttr "JakeRN.phl[594]" "pairBlend4.w";
-connectAttr "effector2_blendIKWristJointL.o" "JakeRN.phl[595]";
-connectAttr "effector2_visibility.o" "JakeRN.phl[596]";
-connectAttr "effector2_rotateX.o" "JakeRN.phl[597]";
-connectAttr "effector2_rotateY.o" "JakeRN.phl[598]";
-connectAttr "effector2_rotateZ.o" "JakeRN.phl[599]";
-connectAttr "effector2_scaleX.o" "JakeRN.phl[600]";
-connectAttr "effector2_scaleY.o" "JakeRN.phl[601]";
-connectAttr "effector2_scaleZ.o" "JakeRN.phl[602]";
-connectAttr "effector2_hideDisplay.o" "JakeRN.phl[603]";
+connectAttr "FKArm_L_visibility.o" "JakeRN.phl[523]";
+connectAttr "FKSShoulder_L_translateX.o" "JakeRN.phl[524]";
+connectAttr "FKSShoulder_L_translateY.o" "JakeRN.phl[525]";
+connectAttr "FKSShoulder_L_translateZ.o" "JakeRN.phl[526]";
+connectAttr "FKSShoulder_L_rotateX.o" "JakeRN.phl[527]";
+connectAttr "FKSShoulder_L_rotateY.o" "JakeRN.phl[528]";
+connectAttr "FKSShoulder_L_rotateZ.o" "JakeRN.phl[529]";
+connectAttr "FKSShoulder_L_scaleX.o" "JakeRN.phl[530]";
+connectAttr "FKSShoulder_L_scaleY.o" "JakeRN.phl[531]";
+connectAttr "FKSShoulder_L_scaleZ.o" "JakeRN.phl[532]";
+connectAttr "FKSShoulder_L_visibility.o" "JakeRN.phl[533]";
+connectAttr "FKElbow_L_translateX.o" "JakeRN.phl[534]";
+connectAttr "FKElbow_L_translateZ.o" "JakeRN.phl[535]";
+connectAttr "FKElbow_L_translateY.o" "JakeRN.phl[536]";
+connectAttr "FKElbow_L_rotateX.o" "JakeRN.phl[537]";
+connectAttr "FKElbow_L_rotateY.o" "JakeRN.phl[538]";
+connectAttr "FKElbow_L_rotateZ.o" "JakeRN.phl[539]";
+connectAttr "FKElbow_L_scaleX.o" "JakeRN.phl[540]";
+connectAttr "FKElbow_L_scaleY.o" "JakeRN.phl[541]";
+connectAttr "FKElbow_L_scaleZ.o" "JakeRN.phl[542]";
+connectAttr "FKElbow_L_visibility.o" "JakeRN.phl[543]";
+connectAttr "FKWrist_L_translateX.o" "JakeRN.phl[544]";
+connectAttr "FKWrist_L_translateY.o" "JakeRN.phl[545]";
+connectAttr "FKWrist_L_translateZ.o" "JakeRN.phl[546]";
+connectAttr "FKWrist_L_rotateY.o" "JakeRN.phl[547]";
+connectAttr "FKWrist_L_rotateX.o" "JakeRN.phl[548]";
+connectAttr "FKWrist_L_rotateZ.o" "JakeRN.phl[549]";
+connectAttr "FKWrist_L_scaleX.o" "JakeRN.phl[550]";
+connectAttr "FKWrist_L_scaleY.o" "JakeRN.phl[551]";
+connectAttr "FKWrist_L_scaleZ.o" "JakeRN.phl[552]";
+connectAttr "FKWrist_L_visibility.o" "JakeRN.phl[553]";
+connectAttr "FKArm_R_visibility.o" "JakeRN.phl[554]";
+connectAttr "FKSShoulder_R_translateX.o" "JakeRN.phl[555]";
+connectAttr "FKSShoulder_R_translateZ.o" "JakeRN.phl[556]";
+connectAttr "FKSShoulder_R_translateY.o" "JakeRN.phl[557]";
+connectAttr "FKSShoulder_R_rotateX.o" "JakeRN.phl[558]";
+connectAttr "FKSShoulder_R_rotateY.o" "JakeRN.phl[559]";
+connectAttr "FKSShoulder_R_rotateZ.o" "JakeRN.phl[560]";
+connectAttr "FKSShoulder_R_scaleX.o" "JakeRN.phl[561]";
+connectAttr "FKSShoulder_R_scaleY.o" "JakeRN.phl[562]";
+connectAttr "FKSShoulder_R_scaleZ.o" "JakeRN.phl[563]";
+connectAttr "FKSShoulder_R_visibility.o" "JakeRN.phl[564]";
+connectAttr "FKElbow_R_translateX.o" "JakeRN.phl[565]";
+connectAttr "FKElbow_R_translateZ.o" "JakeRN.phl[566]";
+connectAttr "FKElbow_R_translateY.o" "JakeRN.phl[567]";
+connectAttr "FKElbow_R_rotateX.o" "JakeRN.phl[568]";
+connectAttr "FKElbow_R_rotateY.o" "JakeRN.phl[569]";
+connectAttr "FKElbow_R_rotateZ.o" "JakeRN.phl[570]";
+connectAttr "FKElbow_R_scaleX.o" "JakeRN.phl[571]";
+connectAttr "FKElbow_R_scaleY.o" "JakeRN.phl[572]";
+connectAttr "FKElbow_R_scaleZ.o" "JakeRN.phl[573]";
+connectAttr "FKElbow_R_visibility.o" "JakeRN.phl[574]";
+connectAttr "FKWrist_R_translateX.o" "JakeRN.phl[575]";
+connectAttr "FKWrist_R_translateY.o" "JakeRN.phl[576]";
+connectAttr "FKWrist_R_translateZ.o" "JakeRN.phl[577]";
+connectAttr "FKWrist_R_rotateZ.o" "JakeRN.phl[578]";
+connectAttr "FKWrist_R_rotateX.o" "JakeRN.phl[579]";
+connectAttr "FKWrist_R_rotateY.o" "JakeRN.phl[580]";
+connectAttr "FKWrist_R_scaleX.o" "JakeRN.phl[581]";
+connectAttr "FKWrist_R_scaleY.o" "JakeRN.phl[582]";
+connectAttr "FKWrist_R_scaleZ.o" "JakeRN.phl[583]";
+connectAttr "FKWrist_R_visibility.o" "JakeRN.phl[584]";
+connectAttr "IKArm_R_visibility.o" "JakeRN.phl[585]";
+connectAttr "Joints_visibility2.o" "JakeRN.phl[586]";
+connectAttr "IKShoulderJoint_R_translateX.o" "JakeRN.phl[587]";
+connectAttr "IKShoulderJoint_R_translateY.o" "JakeRN.phl[588]";
+connectAttr "IKShoulderJoint_R_translateZ.o" "JakeRN.phl[589]";
+connectAttr "IKShoulderJoint_R_rotateX.o" "JakeRN.phl[590]";
+connectAttr "IKShoulderJoint_R_rotateY.o" "JakeRN.phl[591]";
+connectAttr "IKShoulderJoint_R_rotateZ.o" "JakeRN.phl[592]";
+connectAttr "IKShoulderJoint_R_scaleX.o" "JakeRN.phl[593]";
+connectAttr "IKShoulderJoint_R_scaleY.o" "JakeRN.phl[594]";
+connectAttr "IKShoulderJoint_R_scaleZ.o" "JakeRN.phl[595]";
+connectAttr "IKShoulderJoint_R_visibility.o" "JakeRN.phl[596]";
+connectAttr "IKShoulderJoint_R_lockInfluenceWeights.o" "JakeRN.phl[597]";
+connectAttr "IKElbowJoint_R_translateX.o" "JakeRN.phl[598]";
+connectAttr "IKElbowJoint_R_translateY.o" "JakeRN.phl[599]";
+connectAttr "IKElbowJoint_R_translateZ.o" "JakeRN.phl[600]";
+connectAttr "IKElbowJoint_R_rotateX.o" "JakeRN.phl[601]";
+connectAttr "IKElbowJoint_R_rotateY.o" "JakeRN.phl[602]";
+connectAttr "IKElbowJoint_R_rotateZ.o" "JakeRN.phl[603]";
+connectAttr "IKElbowJoint_R_scaleX.o" "JakeRN.phl[604]";
+connectAttr "IKElbowJoint_R_scaleY.o" "JakeRN.phl[605]";
+connectAttr "IKElbowJoint_R_scaleZ.o" "JakeRN.phl[606]";
+connectAttr "IKElbowJoint_R_visibility.o" "JakeRN.phl[607]";
+connectAttr "IKElbowJoint_R_lockInfluenceWeights.o" "JakeRN.phl[608]";
+connectAttr "JakeRN.phl[609]" "pairBlend5.itx2";
+connectAttr "IKWristJoint_R_translateX.o" "JakeRN.phl[610]";
+connectAttr "JakeRN.phl[611]" "pairBlend5.ity2";
+connectAttr "IKWristJoint_R_translateY.o" "JakeRN.phl[612]";
+connectAttr "JakeRN.phl[613]" "pairBlend5.itz2";
+connectAttr "IKWristJoint_R_translateZ.o" "JakeRN.phl[614]";
+connectAttr "IKWristJoint_R_rotateX.o" "JakeRN.phl[615]";
+connectAttr "IKWristJoint_R_rotateY.o" "JakeRN.phl[616]";
+connectAttr "IKWristJoint_R_rotateZ.o" "JakeRN.phl[617]";
+connectAttr "IKWristJoint_R_scaleX.o" "JakeRN.phl[618]";
+connectAttr "IKWristJoint_R_scaleY.o" "JakeRN.phl[619]";
+connectAttr "IKWristJoint_R_scaleZ.o" "JakeRN.phl[620]";
+connectAttr "IKWristJoint_R_visibility.o" "JakeRN.phl[621]";
+connectAttr "IKWristJoint_R_lockInfluenceWeights.o" "JakeRN.phl[622]";
+connectAttr "pairBlend5.otx" "JakeRN.phl[623]";
+connectAttr "pairBlend5.oty" "JakeRN.phl[624]";
+connectAttr "pairBlend5.otz" "JakeRN.phl[625]";
+connectAttr "JakeRN.phl[626]" "pairBlend5.w";
+connectAttr "effector1_blendIKWristJointR.o" "JakeRN.phl[627]";
+connectAttr "effector1_visibility.o" "JakeRN.phl[628]";
+connectAttr "effector1_rotateX.o" "JakeRN.phl[629]";
+connectAttr "effector1_rotateY.o" "JakeRN.phl[630]";
+connectAttr "effector1_rotateZ.o" "JakeRN.phl[631]";
+connectAttr "effector1_scaleX.o" "JakeRN.phl[632]";
+connectAttr "effector1_scaleY.o" "JakeRN.phl[633]";
+connectAttr "effector1_scaleZ.o" "JakeRN.phl[634]";
+connectAttr "effector1_hideDisplay.o" "JakeRN.phl[635]";
+connectAttr "IKArm_L_visibility.o" "JakeRN.phl[636]";
+connectAttr "Joints_visibility3.o" "JakeRN.phl[637]";
+connectAttr "IKShoulderJoint_L_translateX.o" "JakeRN.phl[638]";
+connectAttr "IKShoulderJoint_L_translateY.o" "JakeRN.phl[639]";
+connectAttr "IKShoulderJoint_L_translateZ.o" "JakeRN.phl[640]";
+connectAttr "IKShoulderJoint_L_rotateX.o" "JakeRN.phl[641]";
+connectAttr "IKShoulderJoint_L_rotateY.o" "JakeRN.phl[642]";
+connectAttr "IKShoulderJoint_L_rotateZ.o" "JakeRN.phl[643]";
+connectAttr "IKShoulderJoint_L_scaleX.o" "JakeRN.phl[644]";
+connectAttr "IKShoulderJoint_L_scaleY.o" "JakeRN.phl[645]";
+connectAttr "IKShoulderJoint_L_scaleZ.o" "JakeRN.phl[646]";
+connectAttr "IKShoulderJoint_L_visibility.o" "JakeRN.phl[647]";
+connectAttr "IKShoulderJoint_L_lockInfluenceWeights.o" "JakeRN.phl[648]";
+connectAttr "IKElbowJoint_L_translateX.o" "JakeRN.phl[649]";
+connectAttr "IKElbowJoint_L_translateY.o" "JakeRN.phl[650]";
+connectAttr "IKElbowJoint_L_translateZ.o" "JakeRN.phl[651]";
+connectAttr "IKElbowJoint_L_rotateX.o" "JakeRN.phl[652]";
+connectAttr "IKElbowJoint_L_rotateY.o" "JakeRN.phl[653]";
+connectAttr "IKElbowJoint_L_rotateZ.o" "JakeRN.phl[654]";
+connectAttr "IKElbowJoint_L_scaleX.o" "JakeRN.phl[655]";
+connectAttr "IKElbowJoint_L_scaleY.o" "JakeRN.phl[656]";
+connectAttr "IKElbowJoint_L_scaleZ.o" "JakeRN.phl[657]";
+connectAttr "IKElbowJoint_L_visibility.o" "JakeRN.phl[658]";
+connectAttr "IKElbowJoint_L_lockInfluenceWeights.o" "JakeRN.phl[659]";
+connectAttr "JakeRN.phl[660]" "pairBlend4.itx2";
+connectAttr "IKWristJoint_L_translateX.o" "JakeRN.phl[661]";
+connectAttr "JakeRN.phl[662]" "pairBlend4.ity2";
+connectAttr "IKWristJoint_L_translateY.o" "JakeRN.phl[663]";
+connectAttr "JakeRN.phl[664]" "pairBlend4.itz2";
+connectAttr "IKWristJoint_L_translateZ.o" "JakeRN.phl[665]";
+connectAttr "IKWristJoint_L_rotateX.o" "JakeRN.phl[666]";
+connectAttr "IKWristJoint_L_rotateY.o" "JakeRN.phl[667]";
+connectAttr "IKWristJoint_L_rotateZ.o" "JakeRN.phl[668]";
+connectAttr "IKWristJoint_L_scaleX.o" "JakeRN.phl[669]";
+connectAttr "IKWristJoint_L_scaleY.o" "JakeRN.phl[670]";
+connectAttr "IKWristJoint_L_scaleZ.o" "JakeRN.phl[671]";
+connectAttr "IKWristJoint_L_visibility.o" "JakeRN.phl[672]";
+connectAttr "IKWristJoint_L_lockInfluenceWeights.o" "JakeRN.phl[673]";
+connectAttr "pairBlend4.otx" "JakeRN.phl[674]";
+connectAttr "pairBlend4.oty" "JakeRN.phl[675]";
+connectAttr "pairBlend4.otz" "JakeRN.phl[676]";
+connectAttr "JakeRN.phl[677]" "pairBlend4.w";
+connectAttr "effector2_blendIKWristJointL.o" "JakeRN.phl[678]";
+connectAttr "effector2_visibility.o" "JakeRN.phl[679]";
+connectAttr "effector2_rotateX.o" "JakeRN.phl[680]";
+connectAttr "effector2_rotateY.o" "JakeRN.phl[681]";
+connectAttr "effector2_rotateZ.o" "JakeRN.phl[682]";
+connectAttr "effector2_scaleX.o" "JakeRN.phl[683]";
+connectAttr "effector2_scaleY.o" "JakeRN.phl[684]";
+connectAttr "effector2_scaleZ.o" "JakeRN.phl[685]";
+connectAttr "effector2_hideDisplay.o" "JakeRN.phl[686]";
 connectAttr "Camera_rotateY.o" "Camera.ry";
 connectAttr "Camera_rotateX.o" "Camera.rx";
 connectAttr "Camera_rotateZ.o" "Camera.rz";
