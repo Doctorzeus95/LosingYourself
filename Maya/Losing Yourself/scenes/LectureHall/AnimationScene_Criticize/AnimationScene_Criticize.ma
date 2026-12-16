@@ -1,6 +1,6 @@
 //Maya ASCII 2027ff03 scene
 //Name: AnimationScene_Criticize.ma
-//Last modified: Wed, Dec 16, 2026 12:10:16 PM
+//Last modified: Wed, Dec 16, 2026 12:20:55 PM
 //Codeset: 1252
 file -rdi 1 -ns "LecHall" -rfn "LecHallRN" -op "v=0;" -typ "mayaAscii" "C:/Users/andyj/OneDrive/Documents/GitHub/LosingYourself/Maya/Losing Yourself//scenes/LectureHall/LecHall.ma";
 file -rdi 1 -ns "Faceless" -rfn "FacelessRN" -op "v=0;" -typ "mayaAscii" "C:/Users/andyj/OneDrive/Documents/GitHub/LosingYourself/Maya/Losing Yourself//assets/Models/Characters/Faceless/Faceless.ma";
@@ -24,7 +24,7 @@ fileInfo "product" "Maya 2027";
 fileInfo "version" "2027";
 fileInfo "cutIdentifier" "202611131425-e0ccee1081";
 fileInfo "osv" "Windows 11 Pro v2009 (Build: 26300)";
-fileInfo "UUID" "CF4DB1B7-4631-D4FC-1E03-0EBB5B9735CF";
+fileInfo "UUID" "6201EF58-4EDE-2A0F-D528-778181313465";
 fileInfo "exportedFrom" "C:/Users/andyj/OneDrive/Documents/GitHub/LosingYourself/Maya/Losing Yourself/scenes/LectureHall/AnimationScene/AnimationScene.ma";
 createNode transform -s -n "persp";
 	rename -uid "D01DCBFD-401F-EC67-3D36-E8BF56C6A671";
@@ -65,8 +65,8 @@ createNode camera -s -n "topShape" -p "top";
 createNode transform -s -n "front";
 	rename -uid "4D20405E-405D-73EB-B13A-3ABD8D74A2D5";
 	setAttr ".v" no;
-	setAttr ".t" -type "double3" -166.5607210457963 241.28293212524909 -154.43429284778472 ;
-	setAttr ".r" -type "double3" -27.707072525230981 -2107.0247615936705 2.6409542959118448e-15 ;
+	setAttr ".t" -type "double3" -207.38961536030286 232.94551046144488 -371.26172555078807 ;
+	setAttr ".r" -type "double3" -34.907072525240096 -2059.0247615935746 0 ;
 	setAttr ".rp" -type "double3" 2.1316282072803006e-14 0 1.0658141036401503e-14 ;
 	setAttr ".rpt" -type "double3" 1.974615726064221e-14 1.3317897795892227e-13 -1.7367039142715555e-14 ;
 createNode camera -s -n "frontShape" -p "front";
@@ -74,7 +74,7 @@ createNode camera -s -n "frontShape" -p "front";
 	setAttr -k off ".v" no;
 	setAttr ".rnd" no;
 	setAttr ".fl" 34.999999999999979;
-	setAttr ".coi" 294.36150461774514;
+	setAttr ".coi" 176.58598233825902;
 	setAttr ".ow" 112.2022175896216;
 	setAttr ".imn" -type "string" "front";
 	setAttr ".den" -type "string" "front_depth";
@@ -107,7 +107,7 @@ createNode camera -n "CameraShape" -p "Camera";
 	setAttr ".cap" -type "double2" 1.5748003149600001 0.94488 ;
 	setAttr ".ff" 0;
 	setAttr ".ovr" 1.3;
-	setAttr ".coi" 225.88702154802439;
+	setAttr ".coi" 118.45318951549885;
 	setAttr ".ow" 30;
 	setAttr ".imn" -type "string" "camera1";
 	setAttr ".den" -type "string" "camera1_depth";
@@ -118,7 +118,7 @@ createNode camera -n "CameraShape" -p "Camera";
 	setAttr ".dgc" -type "float3" 0 0 0 ;
 	setAttr ".ai_translator" -type "string" "perspective";
 createNode lightLinker -s -n "lightLinker1";
-	rename -uid "16854AA5-4934-C1DE-2663-9197A0A4A0AD";
+	rename -uid "08C1A0DA-44B3-8610-6B1A-B3A468BD1F7A";
 	setAttr -s 21 ".lnk";
 	setAttr -s 21 ".slnk";
 createNode UsdDefaultSettings -n "UsdDefaultRenderDescription";
@@ -128,11 +128,11 @@ createNode UsdDefaultSettings -n "UsdDefaultRenderDescription";
 	setAttr ".ard" -type "string" "UsdDefaultRenderDescription,/Render/SceneRenderSettings";
 lockNode -l 1 ;
 createNode shapeEditorManager -n "shapeEditorManager";
-	rename -uid "AD376D68-44B1-9ACA-8743-BE99D9EBCE38";
+	rename -uid "ECB10D3D-4CDA-C069-4C3F-60B1938B2CDD";
 createNode poseInterpolatorManager -n "poseInterpolatorManager";
-	rename -uid "49B4ECC9-409B-BD70-07A0-48AB831A1814";
+	rename -uid "482DADF4-4BCD-4567-A738-73B798BB04F3";
 createNode displayLayerManager -n "layerManager";
-	rename -uid "1B921E4F-4E76-FFC5-A7E1-589218A8A7A8";
+	rename -uid "D65711DC-4A3E-4ED2-9EC3-599A5B03C178";
 	setAttr ".cdl" 1;
 	setAttr -s 5 ".dli[1:4]"  1 2 0 0;
 	setAttr -s 3 ".dli";
@@ -140,7 +140,7 @@ createNode displayLayer -n "defaultLayer";
 	rename -uid "A8D8A3FE-4EB4-AB93-7DBB-9A8AFA162791";
 	setAttr ".ufem" -type "stringArray" 0  ;
 createNode renderLayerManager -n "renderLayerManager";
-	rename -uid "AB8E4BA5-4692-3BF8-AB75-ADB11BD9C0A6";
+	rename -uid "45FB3BA9-4F9C-45A7-3FE8-76A715BDE349";
 createNode renderLayer -n "defaultRenderLayer";
 	rename -uid "6C27EC28-4F9C-E4A2-7954-2CA51C76232F";
 	setAttr ".g" yes;
@@ -158,7 +158,7 @@ createNode script -n "uiConfigurationScriptNode";
 		+ "            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 0\n            -activeComponentsXray 0\n            -displayTextures 1\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 32768\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n            -depthOfFieldPreview 1\n            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n"
 		+ "            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n            -interactiveDisableShadows 0\n            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 1\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n"
 		+ "            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 1410\n            -height 870\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            -pluginObjects \"mayaUsdProxyShapeBaseDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Persp View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n"
-		+ "\t\tmodelPanel -edit -l (localizedPanelLabel(\"Persp View\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        modelEditor -e \n            -camera \"|front\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 0\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 1\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 1\n            -activeComponentsXray 0\n            -displayTextures 1\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 32768\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n"
+		+ "\t\tmodelPanel -edit -l (localizedPanelLabel(\"Persp View\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        modelEditor -e \n            -camera \"|front\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 0\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 1\n            -activeComponentsXray 0\n            -displayTextures 1\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 32768\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n"
 		+ "            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n            -depthOfFieldPreview 1\n            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n            -interactiveDisableShadows 0\n            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 1\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n"
 		+ "            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 1409\n            -height 870\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n"
 		+ "        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            -pluginObjects \"mayaUsdProxyShapeBaseDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"outlinerPanel\" (localizedPanelLabel(\"ToggledOutliner\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\toutlinerPanel -edit -l (localizedPanelLabel(\"ToggledOutliner\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        outlinerEditor -e \n            -showShapes 0\n            -showAssignedMaterials 0\n            -showTimeEditor 1\n            -showReferenceNodes 1\n            -showReferenceMembers 1\n            -showAttributes 0\n            -showConnected 0\n            -showAnimCurvesOnly 0\n            -showMuteInfo 0\n            -organizeByLayer 1\n            -organizeByClip 1\n            -showAnimLayerWeight 1\n            -autoExpandLayers 1\n            -autoExpand 0\n            -showDagOnly 1\n"
@@ -191,8 +191,8 @@ createNode script -n "uiConfigurationScriptNode";
 		+ "\t\t\t\t\t\"$panelName = `modelPanel -unParent -l (localizedPanelLabel(\\\"Front View\\\")) -mbv $menusOkayInPanels `;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -camera \\\"|Camera\\\" \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 0\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 1\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 1410\\n    -height 870\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    -pluginObjects \\\"mayaUsdProxyShapeBaseDisplayFilter\\\" 1 \\n    $editorName\"\n"
 		+ "\t\t\t\t\t\"modelPanel -edit -l (localizedPanelLabel(\\\"Front View\\\")) -mbv $menusOkayInPanels  $panelName;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -camera \\\"|Camera\\\" \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 0\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 1\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 1410\\n    -height 870\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    -pluginObjects \\\"mayaUsdProxyShapeBaseDisplayFilter\\\" 1 \\n    $editorName\"\n"
 		+ "\t\t\t\t-ap false\n\t\t\t\t\t(localizedPanelLabel(\"Persp View\")) \n\t\t\t\t\t\"modelPanel\"\n"
-		+ "\t\t\t\t\t\"$panelName = `modelPanel -unParent -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels `;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -cam `findStartUpCamera persp` \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 0\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 1\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 1\\n    -activeComponentsXray 0\\n    -displayTextures 1\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 1409\\n    -height 870\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    -pluginObjects \\\"mayaUsdProxyShapeBaseDisplayFilter\\\" 1 \\n    $editorName\"\n"
-		+ "\t\t\t\t\t\"modelPanel -edit -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels  $panelName;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -cam `findStartUpCamera persp` \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 0\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 1\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 1\\n    -activeComponentsXray 0\\n    -displayTextures 1\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 1409\\n    -height 870\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    -pluginObjects \\\"mayaUsdProxyShapeBaseDisplayFilter\\\" 1 \\n    $editorName\"\n"
+		+ "\t\t\t\t\t\"$panelName = `modelPanel -unParent -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels `;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -cam `findStartUpCamera persp` \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 0\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 1\\n    -activeComponentsXray 0\\n    -displayTextures 1\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 1409\\n    -height 870\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    -pluginObjects \\\"mayaUsdProxyShapeBaseDisplayFilter\\\" 1 \\n    $editorName\"\n"
+		+ "\t\t\t\t\t\"modelPanel -edit -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels  $panelName;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -cam `findStartUpCamera persp` \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 0\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 1\\n    -activeComponentsXray 0\\n    -displayTextures 1\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 1409\\n    -height 870\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    -pluginObjects \\\"mayaUsdProxyShapeBaseDisplayFilter\\\" 1 \\n    $editorName\"\n"
 		+ "\t\t\t\t$configName;\n\n            setNamedPanelLayout (localizedPanelLabel(\"Current Layout\"));\n        }\n\n        panelHistory -e -clear mainPanelHistory;\n        sceneUIReplacement -clear;\n\t}\n\n\ngrid -spacing 5 -size 12 -divisions 5 -displayAxes yes -displayGridLines yes -displayDivisionLines yes -displayPerspectiveLabels no -displayOrthographicLabels no -displayAxesBold yes -perspectiveLabelPosition axis -orthographicLabelPosition edge;\nviewManip -drawCompass 0 -compassAngle 0 -frontParameters \"\" -homeParameters \"\" -selectionLockParameters \"\";\n}\n");
 	setAttr ".st" 3;
 createNode script -n "sceneConfigurationScriptNode";
@@ -2206,151 +2206,23 @@ createNode reference -n "FacelessRN";
 		2 "Faceless:BaseChar2:groupParts8" "inputRemoveComponent" " -type \"componentList\" 1 \"f[580:963]\""
 		
 		2 "Faceless:BaseChar2:groupParts8" "groupId" " 350"
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_R|Faceless:BaseChar2:Knee_R|Faceless:BaseChar2:Ankle_R|Faceless:BaseChar2:Ankle_R_parentConstraint1.constraintTranslateX" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_R|Faceless:BaseChar2:Knee_R|Faceless:BaseChar2:Ankle_R.translateX" 
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine0_parentConstraint1.constraintTranslateX" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0.translateX" 
 		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_R|Faceless:BaseChar2:Knee_R|Faceless:BaseChar2:Ankle_R|Faceless:BaseChar2:Ankle_R_parentConstraint1.constraintTranslateY" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_R|Faceless:BaseChar2:Knee_R|Faceless:BaseChar2:Ankle_R.translateY" 
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine0_parentConstraint1.constraintTranslateY" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0.translateY" 
 		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_R|Faceless:BaseChar2:Knee_R|Faceless:BaseChar2:Ankle_R|Faceless:BaseChar2:Ankle_R_parentConstraint1.constraintTranslateZ" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_R|Faceless:BaseChar2:Knee_R|Faceless:BaseChar2:Ankle_R.translateZ" 
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine0_parentConstraint1.constraintTranslateZ" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0.translateZ" 
 		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_R|Faceless:BaseChar2:Knee_R|Faceless:BaseChar2:Ankle_R|Faceless:BaseChar2:Ankle_R_parentConstraint1.constraintRotateX" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_R|Faceless:BaseChar2:Knee_R|Faceless:BaseChar2:Ankle_R.rotateX" 
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine0_parentConstraint1.constraintRotateX" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0.rotateX" 
 		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_R|Faceless:BaseChar2:Knee_R|Faceless:BaseChar2:Ankle_R|Faceless:BaseChar2:Ankle_R_parentConstraint1.constraintRotateY" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_R|Faceless:BaseChar2:Knee_R|Faceless:BaseChar2:Ankle_R.rotateY" 
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine0_parentConstraint1.constraintRotateY" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0.rotateY" 
 		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_R|Faceless:BaseChar2:Knee_R|Faceless:BaseChar2:Ankle_R|Faceless:BaseChar2:Ankle_R_parentConstraint1.constraintRotateZ" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_R|Faceless:BaseChar2:Knee_R|Faceless:BaseChar2:Ankle_R.rotateZ" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_L|Faceless:BaseChar2:Shoulder_L_parentConstraint1.constraintTranslateX" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_L.translateX" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_L|Faceless:BaseChar2:Shoulder_L_parentConstraint1.constraintTranslateY" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_L.translateY" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_L|Faceless:BaseChar2:Shoulder_L_parentConstraint1.constraintTranslateZ" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_L.translateZ" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_L|Faceless:BaseChar2:Shoulder_L_parentConstraint1.constraintRotateX" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_L.rotateX" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_L|Faceless:BaseChar2:Shoulder_L_parentConstraint1.constraintRotateY" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_L.rotateY" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_L|Faceless:BaseChar2:Shoulder_L_parentConstraint1.constraintRotateZ" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_L.rotateZ" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:IKArm_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKShoulderJoint_R|Faceless:BaseChar2:IKElbowJoint_R|Faceless:BaseChar2:IKWristJoint_R.translateX" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:IKArm_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKShoulderJoint_R|Faceless:BaseChar2:IKElbowJoint_R|Faceless:BaseChar2:effector1.translateX" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:IKArm_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKShoulderJoint_R|Faceless:BaseChar2:IKElbowJoint_R|Faceless:BaseChar2:IKWristJoint_R.translateY" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:IKArm_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKShoulderJoint_R|Faceless:BaseChar2:IKElbowJoint_R|Faceless:BaseChar2:effector1.translateY" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:IKArm_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKShoulderJoint_R|Faceless:BaseChar2:IKElbowJoint_R|Faceless:BaseChar2:IKWristJoint_R.translateZ" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:IKArm_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKShoulderJoint_R|Faceless:BaseChar2:IKElbowJoint_R|Faceless:BaseChar2:effector1.translateZ" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_L|Faceless:BaseChar2:Elbow_L|Faceless:BaseChar2:Wrist_L|Faceless:BaseChar2:Wrist_L_parentConstraint1.constraintTranslateX" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_L|Faceless:BaseChar2:Elbow_L|Faceless:BaseChar2:Wrist_L.translateX" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_L|Faceless:BaseChar2:Elbow_L|Faceless:BaseChar2:Wrist_L|Faceless:BaseChar2:Wrist_L_parentConstraint1.constraintTranslateY" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_L|Faceless:BaseChar2:Elbow_L|Faceless:BaseChar2:Wrist_L.translateY" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_L|Faceless:BaseChar2:Elbow_L|Faceless:BaseChar2:Wrist_L|Faceless:BaseChar2:Wrist_L_parentConstraint1.constraintTranslateZ" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_L|Faceless:BaseChar2:Elbow_L|Faceless:BaseChar2:Wrist_L.translateZ" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_L|Faceless:BaseChar2:Elbow_L|Faceless:BaseChar2:Wrist_L|Faceless:BaseChar2:Wrist_L_parentConstraint1.constraintRotateX" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_L|Faceless:BaseChar2:Elbow_L|Faceless:BaseChar2:Wrist_L.rotateX" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_L|Faceless:BaseChar2:Elbow_L|Faceless:BaseChar2:Wrist_L|Faceless:BaseChar2:Wrist_L_parentConstraint1.constraintRotateY" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_L|Faceless:BaseChar2:Elbow_L|Faceless:BaseChar2:Wrist_L.rotateY" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_L|Faceless:BaseChar2:Elbow_L|Faceless:BaseChar2:Wrist_L|Faceless:BaseChar2:Wrist_L_parentConstraint1.constraintRotateZ" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_L|Faceless:BaseChar2:Elbow_L|Faceless:BaseChar2:Wrist_L.rotateZ" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine1_parentConstraint1.constraintTranslateX" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1.translateX" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine1_parentConstraint1.constraintTranslateY" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1.translateY" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine1_parentConstraint1.constraintTranslateZ" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1.translateZ" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine1_parentConstraint1.constraintRotateX" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1.rotateX" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine1_parentConstraint1.constraintRotateY" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1.rotateY" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine1_parentConstraint1.constraintRotateZ" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1.rotateZ" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:Head|Faceless:BaseChar2:Head_parentConstraint1.constraintTranslateX" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:Head.translateX" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:Head|Faceless:BaseChar2:Head_parentConstraint1.constraintTranslateY" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:Head.translateY" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:Head|Faceless:BaseChar2:Head_parentConstraint1.constraintTranslateZ" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:Head.translateZ" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Spine2_parentConstraint1.constraintTranslateX" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2.translateX" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Spine2_parentConstraint1.constraintTranslateY" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2.translateY" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Spine2_parentConstraint1.constraintTranslateZ" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2.translateZ" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Spine2_parentConstraint1.constraintRotateX" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2.rotateX" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Spine2_parentConstraint1.constraintRotateY" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2.rotateY" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Spine2_parentConstraint1.constraintRotateZ" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2.rotateZ" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Neck|Faceless:BaseChar2:Neck_parentConstraint1.constraintTranslateX" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Neck.translateX" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Neck|Faceless:BaseChar2:Neck_parentConstraint1.constraintTranslateY" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Neck.translateY" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Neck|Faceless:BaseChar2:Neck_parentConstraint1.constraintTranslateZ" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Neck.translateZ" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Neck|Faceless:BaseChar2:Neck_parentConstraint2.constraintRotateX" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Neck.rotateX" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Neck|Faceless:BaseChar2:Neck_parentConstraint2.constraintRotateY" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Neck.rotateY" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Neck|Faceless:BaseChar2:Neck_parentConstraint2.constraintRotateZ" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Neck.rotateZ" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_L|Faceless:BaseChar2:Knee_L|Faceless:BaseChar2:Knee_L_parentConstraint1.constraintTranslateX" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_L|Faceless:BaseChar2:Knee_L.translateX" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_L|Faceless:BaseChar2:Knee_L|Faceless:BaseChar2:Knee_L_parentConstraint1.constraintTranslateY" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_L|Faceless:BaseChar2:Knee_L.translateY" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_L|Faceless:BaseChar2:Knee_L|Faceless:BaseChar2:Knee_L_parentConstraint1.constraintTranslateZ" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_L|Faceless:BaseChar2:Knee_L.translateZ" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_L|Faceless:BaseChar2:Knee_L|Faceless:BaseChar2:Knee_L_parentConstraint1.constraintRotateX" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_L|Faceless:BaseChar2:Knee_L.rotateX" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_L|Faceless:BaseChar2:Knee_L|Faceless:BaseChar2:Knee_L_parentConstraint1.constraintRotateY" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_L|Faceless:BaseChar2:Knee_L.rotateY" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_L|Faceless:BaseChar2:Knee_L|Faceless:BaseChar2:Knee_L_parentConstraint1.constraintRotateZ" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_L|Faceless:BaseChar2:Knee_L.rotateZ" 
-		""
-		3 "Faceless:BaseChar2:groupId6.groupId" "Faceless:BaseChar2:groupParts8.groupId" 
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine0_parentConstraint1.constraintRotateZ" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0.rotateZ" 
 		""
 		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_R|Faceless:BaseChar2:Elbow_R|Faceless:BaseChar2:Elbow_R_parentConstraint1.constraintTranslateX" 
 		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_R|Faceless:BaseChar2:Elbow_R.translateX" 
@@ -2370,89 +2242,24 @@ createNode reference -n "FacelessRN";
 		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_R|Faceless:BaseChar2:Elbow_R|Faceless:BaseChar2:Elbow_R_parentConstraint1.constraintRotateZ" 
 		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_R|Faceless:BaseChar2:Elbow_R.rotateZ" 
 		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:IKArm_L|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKShoulderJoint_L|Faceless:BaseChar2:IKElbowJoint_L|Faceless:BaseChar2:IKWristJoint_L.translateX" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:IKArm_L|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKShoulderJoint_L|Faceless:BaseChar2:IKElbowJoint_L|Faceless:BaseChar2:effector2.translateX" 
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Neck|Faceless:BaseChar2:Neck_parentConstraint1.constraintTranslateX" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Neck.translateX" 
 		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:IKArm_L|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKShoulderJoint_L|Faceless:BaseChar2:IKElbowJoint_L|Faceless:BaseChar2:IKWristJoint_L.translateY" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:IKArm_L|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKShoulderJoint_L|Faceless:BaseChar2:IKElbowJoint_L|Faceless:BaseChar2:effector2.translateY" 
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Neck|Faceless:BaseChar2:Neck_parentConstraint1.constraintTranslateY" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Neck.translateY" 
 		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:IKArm_L|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKShoulderJoint_L|Faceless:BaseChar2:IKElbowJoint_L|Faceless:BaseChar2:IKWristJoint_L.translateZ" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:IKArm_L|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKShoulderJoint_L|Faceless:BaseChar2:IKElbowJoint_L|Faceless:BaseChar2:effector2.translateZ" 
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Neck|Faceless:BaseChar2:Neck_parentConstraint1.constraintTranslateZ" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Neck.translateZ" 
 		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_R|Faceless:BaseChar2:IKKneeJoint_R|Faceless:BaseChar2:IKAnkleJoint_R|Faceless:BaseChar2:IKAnkleJoint_R_orientConstraint1.constraintRotateX" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_R|Faceless:BaseChar2:IKKneeJoint_R|Faceless:BaseChar2:IKAnkleJoint_R.rotateX" 
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Neck|Faceless:BaseChar2:Neck_parentConstraint2.constraintRotateX" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Neck.rotateX" 
 		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_R|Faceless:BaseChar2:IKKneeJoint_R|Faceless:BaseChar2:IKAnkleJoint_R|Faceless:BaseChar2:IKAnkleJoint_R_orientConstraint1.constraintRotateY" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_R|Faceless:BaseChar2:IKKneeJoint_R|Faceless:BaseChar2:IKAnkleJoint_R.rotateY" 
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Neck|Faceless:BaseChar2:Neck_parentConstraint2.constraintRotateY" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Neck.rotateY" 
 		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_R|Faceless:BaseChar2:IKKneeJoint_R|Faceless:BaseChar2:IKAnkleJoint_R|Faceless:BaseChar2:IKAnkleJoint_R_orientConstraint1.constraintRotateZ" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_R|Faceless:BaseChar2:IKKneeJoint_R|Faceless:BaseChar2:IKAnkleJoint_R.rotateZ" 
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Neck|Faceless:BaseChar2:Neck_parentConstraint2.constraintRotateZ" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Neck.rotateZ" 
 		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_R|Faceless:BaseChar2:FKShoulder_Constraint.constraintTranslateX" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_R.translateX" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_R|Faceless:BaseChar2:FKShoulder_Constraint.constraintTranslateY" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_R.translateY" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_R|Faceless:BaseChar2:FKShoulder_Constraint.constraintTranslateZ" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_R.translateZ" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_R|Faceless:BaseChar2:FKShoulder_Constraint.constraintRotateX" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_R.rotateX" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_R|Faceless:BaseChar2:FKShoulder_Constraint.constraintRotateY" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_R.rotateY" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_R|Faceless:BaseChar2:FKShoulder_Constraint.constraintRotateZ" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_R.rotateZ" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_R|Faceless:BaseChar2:IKKneeJoint_R|Faceless:BaseChar2:IKAnkleJoint_R.translateX" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_R|Faceless:BaseChar2:IKKneeJoint_R|Faceless:BaseChar2:effector4.translateX" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_R|Faceless:BaseChar2:IKKneeJoint_R|Faceless:BaseChar2:IKAnkleJoint_R.translateY" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_R|Faceless:BaseChar2:IKKneeJoint_R|Faceless:BaseChar2:effector4.translateY" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_R|Faceless:BaseChar2:IKKneeJoint_R|Faceless:BaseChar2:IKAnkleJoint_R.translateZ" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_R|Faceless:BaseChar2:IKKneeJoint_R|Faceless:BaseChar2:effector4.translateZ" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_R|Faceless:BaseChar2:Knee_R|Faceless:BaseChar2:Knee_R_parentConstraint1.constraintTranslateX" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_R|Faceless:BaseChar2:Knee_R.translateX" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_R|Faceless:BaseChar2:Knee_R|Faceless:BaseChar2:Knee_R_parentConstraint1.constraintTranslateY" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_R|Faceless:BaseChar2:Knee_R.translateY" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_R|Faceless:BaseChar2:Knee_R|Faceless:BaseChar2:Knee_R_parentConstraint1.constraintTranslateZ" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_R|Faceless:BaseChar2:Knee_R.translateZ" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_R|Faceless:BaseChar2:Knee_R|Faceless:BaseChar2:Knee_R_parentConstraint1.constraintRotateX" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_R|Faceless:BaseChar2:Knee_R.rotateX" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_R|Faceless:BaseChar2:Knee_R|Faceless:BaseChar2:Knee_R_parentConstraint1.constraintRotateY" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_R|Faceless:BaseChar2:Knee_R.rotateY" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_R|Faceless:BaseChar2:Knee_R|Faceless:BaseChar2:Knee_R_parentConstraint1.constraintRotateZ" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_R|Faceless:BaseChar2:Knee_R.rotateZ" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine0_parentConstraint1.constraintTranslateX" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0.translateX" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine0_parentConstraint1.constraintTranslateY" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0.translateY" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine0_parentConstraint1.constraintTranslateZ" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0.translateZ" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine0_parentConstraint1.constraintRotateX" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0.rotateX" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine0_parentConstraint1.constraintRotateY" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0.rotateY" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine0_parentConstraint1.constraintRotateZ" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0.rotateZ" 
-		""
-		3 "Faceless:BaseChar2:groupId6.message" ":defaultLastHiddenSet.groupNodes" 
-		"-na"
 		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_R|Faceless:BaseChar2:Hip_R_parentConstraint1.constraintTranslateX" 
 		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_R.translateX" 
 		""
@@ -2470,6 +2277,15 @@ createNode reference -n "FacelessRN";
 		""
 		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_R|Faceless:BaseChar2:Hip_R_parentConstraint1.constraintRotateZ" 
 		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_R.rotateZ" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:IKArm_L|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKShoulderJoint_L|Faceless:BaseChar2:IKElbowJoint_L|Faceless:BaseChar2:IKWristJoint_L.translateX" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:IKArm_L|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKShoulderJoint_L|Faceless:BaseChar2:IKElbowJoint_L|Faceless:BaseChar2:effector2.translateX" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:IKArm_L|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKShoulderJoint_L|Faceless:BaseChar2:IKElbowJoint_L|Faceless:BaseChar2:IKWristJoint_L.translateY" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:IKArm_L|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKShoulderJoint_L|Faceless:BaseChar2:IKElbowJoint_L|Faceless:BaseChar2:effector2.translateY" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:IKArm_L|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKShoulderJoint_L|Faceless:BaseChar2:IKElbowJoint_L|Faceless:BaseChar2:IKWristJoint_L.translateZ" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:IKArm_L|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKShoulderJoint_L|Faceless:BaseChar2:IKElbowJoint_L|Faceless:BaseChar2:effector2.translateZ" 
 		""
 		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_L|Faceless:BaseChar2:Knee_L|Faceless:BaseChar2:Ankle_L|Faceless:BaseChar2:Ankle_L_parentConstraint1.constraintTranslateX" 
 		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_L|Faceless:BaseChar2:Knee_L|Faceless:BaseChar2:Ankle_L.translateX" 
@@ -2489,6 +2305,78 @@ createNode reference -n "FacelessRN";
 		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_L|Faceless:BaseChar2:Knee_L|Faceless:BaseChar2:Ankle_L|Faceless:BaseChar2:Ankle_L_parentConstraint1.constraintRotateZ" 
 		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_L|Faceless:BaseChar2:Knee_L|Faceless:BaseChar2:Ankle_L.rotateZ" 
 		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine1_parentConstraint1.constraintTranslateX" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1.translateX" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine1_parentConstraint1.constraintTranslateY" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1.translateY" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine1_parentConstraint1.constraintTranslateZ" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1.translateZ" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine1_parentConstraint1.constraintRotateX" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1.rotateX" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine1_parentConstraint1.constraintRotateY" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1.rotateY" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine1_parentConstraint1.constraintRotateZ" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1.rotateZ" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_R|Faceless:BaseChar2:FKShoulder_Constraint.constraintTranslateX" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_R.translateX" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_R|Faceless:BaseChar2:FKShoulder_Constraint.constraintTranslateY" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_R.translateY" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_R|Faceless:BaseChar2:FKShoulder_Constraint.constraintTranslateZ" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_R.translateZ" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_R|Faceless:BaseChar2:FKShoulder_Constraint.constraintRotateX" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_R.rotateX" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_R|Faceless:BaseChar2:FKShoulder_Constraint.constraintRotateY" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_R.rotateY" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_R|Faceless:BaseChar2:FKShoulder_Constraint.constraintRotateZ" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_R.rotateZ" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_R|Faceless:BaseChar2:Knee_R|Faceless:BaseChar2:Knee_R_parentConstraint1.constraintTranslateX" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_R|Faceless:BaseChar2:Knee_R.translateX" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_R|Faceless:BaseChar2:Knee_R|Faceless:BaseChar2:Knee_R_parentConstraint1.constraintTranslateY" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_R|Faceless:BaseChar2:Knee_R.translateY" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_R|Faceless:BaseChar2:Knee_R|Faceless:BaseChar2:Knee_R_parentConstraint1.constraintTranslateZ" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_R|Faceless:BaseChar2:Knee_R.translateZ" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_R|Faceless:BaseChar2:Knee_R|Faceless:BaseChar2:Knee_R_parentConstraint1.constraintRotateX" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_R|Faceless:BaseChar2:Knee_R.rotateX" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_R|Faceless:BaseChar2:Knee_R|Faceless:BaseChar2:Knee_R_parentConstraint1.constraintRotateY" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_R|Faceless:BaseChar2:Knee_R.rotateY" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_R|Faceless:BaseChar2:Knee_R|Faceless:BaseChar2:Knee_R_parentConstraint1.constraintRotateZ" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_R|Faceless:BaseChar2:Knee_R.rotateZ" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_L|Faceless:BaseChar2:Elbow_L|Faceless:BaseChar2:Wrist_L|Faceless:BaseChar2:Wrist_L_parentConstraint1.constraintTranslateX" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_L|Faceless:BaseChar2:Elbow_L|Faceless:BaseChar2:Wrist_L.translateX" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_L|Faceless:BaseChar2:Elbow_L|Faceless:BaseChar2:Wrist_L|Faceless:BaseChar2:Wrist_L_parentConstraint1.constraintTranslateY" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_L|Faceless:BaseChar2:Elbow_L|Faceless:BaseChar2:Wrist_L.translateY" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_L|Faceless:BaseChar2:Elbow_L|Faceless:BaseChar2:Wrist_L|Faceless:BaseChar2:Wrist_L_parentConstraint1.constraintTranslateZ" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_L|Faceless:BaseChar2:Elbow_L|Faceless:BaseChar2:Wrist_L.translateZ" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_L|Faceless:BaseChar2:Elbow_L|Faceless:BaseChar2:Wrist_L|Faceless:BaseChar2:Wrist_L_parentConstraint1.constraintRotateX" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_L|Faceless:BaseChar2:Elbow_L|Faceless:BaseChar2:Wrist_L.rotateX" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_L|Faceless:BaseChar2:Elbow_L|Faceless:BaseChar2:Wrist_L|Faceless:BaseChar2:Wrist_L_parentConstraint1.constraintRotateY" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_L|Faceless:BaseChar2:Elbow_L|Faceless:BaseChar2:Wrist_L.rotateY" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_L|Faceless:BaseChar2:Elbow_L|Faceless:BaseChar2:Wrist_L|Faceless:BaseChar2:Wrist_L_parentConstraint1.constraintRotateZ" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_L|Faceless:BaseChar2:Elbow_L|Faceless:BaseChar2:Wrist_L.rotateZ" 
+		""
 		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hips_parentConstraint1.constraintTranslateX" 
 		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips.translateX" 
 		""
@@ -2507,6 +2395,51 @@ createNode reference -n "FacelessRN";
 		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hips_parentConstraint1.constraintRotateZ" 
 		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips.rotateZ" 
 		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_L|Faceless:BaseChar2:Knee_L|Faceless:BaseChar2:Knee_L_parentConstraint1.constraintTranslateX" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_L|Faceless:BaseChar2:Knee_L.translateX" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_L|Faceless:BaseChar2:Knee_L|Faceless:BaseChar2:Knee_L_parentConstraint1.constraintTranslateY" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_L|Faceless:BaseChar2:Knee_L.translateY" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_L|Faceless:BaseChar2:Knee_L|Faceless:BaseChar2:Knee_L_parentConstraint1.constraintTranslateZ" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_L|Faceless:BaseChar2:Knee_L.translateZ" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_L|Faceless:BaseChar2:Knee_L|Faceless:BaseChar2:Knee_L_parentConstraint1.constraintRotateX" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_L|Faceless:BaseChar2:Knee_L.rotateX" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_L|Faceless:BaseChar2:Knee_L|Faceless:BaseChar2:Knee_L_parentConstraint1.constraintRotateY" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_L|Faceless:BaseChar2:Knee_L.rotateY" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_L|Faceless:BaseChar2:Knee_L|Faceless:BaseChar2:Knee_L_parentConstraint1.constraintRotateZ" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_L|Faceless:BaseChar2:Knee_L.rotateZ" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Spine2_parentConstraint1.constraintTranslateX" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2.translateX" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Spine2_parentConstraint1.constraintTranslateY" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2.translateY" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Spine2_parentConstraint1.constraintTranslateZ" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2.translateZ" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Spine2_parentConstraint1.constraintRotateX" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2.rotateX" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Spine2_parentConstraint1.constraintRotateY" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2.rotateY" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Spine2_parentConstraint1.constraintRotateZ" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2.rotateZ" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:IKArm_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKShoulderJoint_R|Faceless:BaseChar2:IKElbowJoint_R|Faceless:BaseChar2:IKWristJoint_R.translateX" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:IKArm_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKShoulderJoint_R|Faceless:BaseChar2:IKElbowJoint_R|Faceless:BaseChar2:effector1.translateX" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:IKArm_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKShoulderJoint_R|Faceless:BaseChar2:IKElbowJoint_R|Faceless:BaseChar2:IKWristJoint_R.translateY" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:IKArm_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKShoulderJoint_R|Faceless:BaseChar2:IKElbowJoint_R|Faceless:BaseChar2:effector1.translateY" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:IKArm_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKShoulderJoint_R|Faceless:BaseChar2:IKElbowJoint_R|Faceless:BaseChar2:IKWristJoint_R.translateZ" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:IKArm_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKShoulderJoint_R|Faceless:BaseChar2:IKElbowJoint_R|Faceless:BaseChar2:effector1.translateZ" 
+		""
 		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_L|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_L|Faceless:BaseChar2:IKKneeJoint_L|Faceless:BaseChar2:IKAnkleJoint_L|Faceless:BaseChar2:IKAnkleJoint_L_orientConstraint1.constraintRotateX" 
 		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_L|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_L|Faceless:BaseChar2:IKKneeJoint_L|Faceless:BaseChar2:IKAnkleJoint_L.rotateX" 
 		""
@@ -2516,27 +2449,23 @@ createNode reference -n "FacelessRN";
 		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_L|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_L|Faceless:BaseChar2:IKKneeJoint_L|Faceless:BaseChar2:IKAnkleJoint_L|Faceless:BaseChar2:IKAnkleJoint_L_orientConstraint1.constraintRotateZ" 
 		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_L|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_L|Faceless:BaseChar2:IKKneeJoint_L|Faceless:BaseChar2:IKAnkleJoint_L.rotateZ" 
 		""
-		3 "Faceless:BaseChar2:groupId6.groupId" "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Models|Faceless:BaseChar2:BodyMesh1|Faceless:BaseChar2:BodyMesh1Shape.instObjGroups.objectGroups[2].objectGroupId" 
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_L|Faceless:BaseChar2:Shoulder_L_parentConstraint1.constraintTranslateX" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_L.translateX" 
 		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Models|Faceless:BaseChar2:BodyMesh1|Faceless:BaseChar2:BodyMesh1Shape.instObjGroups.objectGroups[2]" 
-		":defaultLastHiddenSet.dagSetMembers" "-na"
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_R|Faceless:BaseChar2:Elbow_R|Faceless:BaseChar2:Wrist_R|Faceless:BaseChar2:Wrist_R_parentConstraint1.constraintTranslateX" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_R|Faceless:BaseChar2:Elbow_R|Faceless:BaseChar2:Wrist_R.translateX" 
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_L|Faceless:BaseChar2:Shoulder_L_parentConstraint1.constraintTranslateY" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_L.translateY" 
 		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_R|Faceless:BaseChar2:Elbow_R|Faceless:BaseChar2:Wrist_R|Faceless:BaseChar2:Wrist_R_parentConstraint1.constraintTranslateY" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_R|Faceless:BaseChar2:Elbow_R|Faceless:BaseChar2:Wrist_R.translateY" 
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_L|Faceless:BaseChar2:Shoulder_L_parentConstraint1.constraintTranslateZ" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_L.translateZ" 
 		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_R|Faceless:BaseChar2:Elbow_R|Faceless:BaseChar2:Wrist_R|Faceless:BaseChar2:Wrist_R_parentConstraint1.constraintTranslateZ" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_R|Faceless:BaseChar2:Elbow_R|Faceless:BaseChar2:Wrist_R.translateZ" 
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_L|Faceless:BaseChar2:Shoulder_L_parentConstraint1.constraintRotateX" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_L.rotateX" 
 		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_R|Faceless:BaseChar2:Elbow_R|Faceless:BaseChar2:Wrist_R|Faceless:BaseChar2:Wrist_R_parentConstraint1.constraintRotateX" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_R|Faceless:BaseChar2:Elbow_R|Faceless:BaseChar2:Wrist_R.rotateX" 
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_L|Faceless:BaseChar2:Shoulder_L_parentConstraint1.constraintRotateY" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_L.rotateY" 
 		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_R|Faceless:BaseChar2:Elbow_R|Faceless:BaseChar2:Wrist_R|Faceless:BaseChar2:Wrist_R_parentConstraint1.constraintRotateY" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_R|Faceless:BaseChar2:Elbow_R|Faceless:BaseChar2:Wrist_R.rotateY" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_R|Faceless:BaseChar2:Elbow_R|Faceless:BaseChar2:Wrist_R|Faceless:BaseChar2:Wrist_R_parentConstraint1.constraintRotateZ" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_R|Faceless:BaseChar2:Elbow_R|Faceless:BaseChar2:Wrist_R.rotateZ" 
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_L|Faceless:BaseChar2:Shoulder_L_parentConstraint1.constraintRotateZ" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_L.rotateZ" 
 		""
 		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_L|Faceless:BaseChar2:Hip_L_parentConstraint1.constraintTranslateX" 
 		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_L.translateX" 
@@ -2556,6 +2485,80 @@ createNode reference -n "FacelessRN";
 		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_L|Faceless:BaseChar2:Hip_L_parentConstraint1.constraintRotateZ" 
 		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_L.rotateZ" 
 		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:Head|Faceless:BaseChar2:Head_parentConstraint1.constraintTranslateX" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:Head.translateX" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:Head|Faceless:BaseChar2:Head_parentConstraint1.constraintTranslateY" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:Head.translateY" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:Head|Faceless:BaseChar2:Head_parentConstraint1.constraintTranslateZ" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:Head.translateZ" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_R|Faceless:BaseChar2:IKKneeJoint_R|Faceless:BaseChar2:IKAnkleJoint_R.translateX" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_R|Faceless:BaseChar2:IKKneeJoint_R|Faceless:BaseChar2:effector4.translateX" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_R|Faceless:BaseChar2:IKKneeJoint_R|Faceless:BaseChar2:IKAnkleJoint_R.translateY" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_R|Faceless:BaseChar2:IKKneeJoint_R|Faceless:BaseChar2:effector4.translateY" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_R|Faceless:BaseChar2:IKKneeJoint_R|Faceless:BaseChar2:IKAnkleJoint_R.translateZ" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_R|Faceless:BaseChar2:IKKneeJoint_R|Faceless:BaseChar2:effector4.translateZ" 
+		""
+		3 "Faceless:BaseChar2:groupId6.message" ":defaultLastHiddenSet.groupNodes" 
+		"-na"
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_R|Faceless:BaseChar2:Knee_R|Faceless:BaseChar2:Ankle_R|Faceless:BaseChar2:Ankle_R_parentConstraint1.constraintTranslateX" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_R|Faceless:BaseChar2:Knee_R|Faceless:BaseChar2:Ankle_R.translateX" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_R|Faceless:BaseChar2:Knee_R|Faceless:BaseChar2:Ankle_R|Faceless:BaseChar2:Ankle_R_parentConstraint1.constraintTranslateY" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_R|Faceless:BaseChar2:Knee_R|Faceless:BaseChar2:Ankle_R.translateY" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_R|Faceless:BaseChar2:Knee_R|Faceless:BaseChar2:Ankle_R|Faceless:BaseChar2:Ankle_R_parentConstraint1.constraintTranslateZ" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_R|Faceless:BaseChar2:Knee_R|Faceless:BaseChar2:Ankle_R.translateZ" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_R|Faceless:BaseChar2:Knee_R|Faceless:BaseChar2:Ankle_R|Faceless:BaseChar2:Ankle_R_parentConstraint1.constraintRotateX" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_R|Faceless:BaseChar2:Knee_R|Faceless:BaseChar2:Ankle_R.rotateX" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_R|Faceless:BaseChar2:Knee_R|Faceless:BaseChar2:Ankle_R|Faceless:BaseChar2:Ankle_R_parentConstraint1.constraintRotateY" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_R|Faceless:BaseChar2:Knee_R|Faceless:BaseChar2:Ankle_R.rotateY" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_R|Faceless:BaseChar2:Knee_R|Faceless:BaseChar2:Ankle_R|Faceless:BaseChar2:Ankle_R_parentConstraint1.constraintRotateZ" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Hips|Faceless:BaseChar2:Hip_R|Faceless:BaseChar2:Knee_R|Faceless:BaseChar2:Ankle_R.rotateZ" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_R|Faceless:BaseChar2:Elbow_R|Faceless:BaseChar2:Wrist_R|Faceless:BaseChar2:Wrist_R_parentConstraint1.constraintTranslateX" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_R|Faceless:BaseChar2:Elbow_R|Faceless:BaseChar2:Wrist_R.translateX" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_R|Faceless:BaseChar2:Elbow_R|Faceless:BaseChar2:Wrist_R|Faceless:BaseChar2:Wrist_R_parentConstraint1.constraintTranslateY" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_R|Faceless:BaseChar2:Elbow_R|Faceless:BaseChar2:Wrist_R.translateY" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_R|Faceless:BaseChar2:Elbow_R|Faceless:BaseChar2:Wrist_R|Faceless:BaseChar2:Wrist_R_parentConstraint1.constraintTranslateZ" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_R|Faceless:BaseChar2:Elbow_R|Faceless:BaseChar2:Wrist_R.translateZ" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_R|Faceless:BaseChar2:Elbow_R|Faceless:BaseChar2:Wrist_R|Faceless:BaseChar2:Wrist_R_parentConstraint1.constraintRotateX" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_R|Faceless:BaseChar2:Elbow_R|Faceless:BaseChar2:Wrist_R.rotateX" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_R|Faceless:BaseChar2:Elbow_R|Faceless:BaseChar2:Wrist_R|Faceless:BaseChar2:Wrist_R_parentConstraint1.constraintRotateY" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_R|Faceless:BaseChar2:Elbow_R|Faceless:BaseChar2:Wrist_R.rotateY" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_R|Faceless:BaseChar2:Elbow_R|Faceless:BaseChar2:Wrist_R|Faceless:BaseChar2:Wrist_R_parentConstraint1.constraintRotateZ" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_R|Faceless:BaseChar2:Elbow_R|Faceless:BaseChar2:Wrist_R.rotateZ" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_L|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_L|Faceless:BaseChar2:IKKneeJoint_L|Faceless:BaseChar2:IKAnkleJoint_L.translateX" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_L|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_L|Faceless:BaseChar2:IKKneeJoint_L|Faceless:BaseChar2:effector3.translateX" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_L|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_L|Faceless:BaseChar2:IKKneeJoint_L|Faceless:BaseChar2:IKAnkleJoint_L.translateY" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_L|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_L|Faceless:BaseChar2:IKKneeJoint_L|Faceless:BaseChar2:effector3.translateY" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_L|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_L|Faceless:BaseChar2:IKKneeJoint_L|Faceless:BaseChar2:IKAnkleJoint_L.translateZ" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_L|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_L|Faceless:BaseChar2:IKKneeJoint_L|Faceless:BaseChar2:effector3.translateZ" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Root_parentConstraint1.constraintTranslateX" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root.translateX" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Root_parentConstraint1.constraintTranslateY" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root.translateY" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Root_parentConstraint1.constraintTranslateZ" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root.translateZ" 
+		""
 		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_L|Faceless:BaseChar2:Elbow_L|Faceless:BaseChar2:Elbow_L_parentConstraint1.constraintTranslateX" 
 		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_L|Faceless:BaseChar2:Elbow_L.translateX" 
 		""
@@ -2574,23 +2577,20 @@ createNode reference -n "FacelessRN";
 		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_L|Faceless:BaseChar2:Elbow_L|Faceless:BaseChar2:Elbow_L_parentConstraint1.constraintRotateZ" 
 		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Spine0|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:Spine2|Faceless:BaseChar2:Shoulder_L|Faceless:BaseChar2:Elbow_L.rotateZ" 
 		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Root_parentConstraint1.constraintTranslateX" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root.translateX" 
+		3 "Faceless:BaseChar2:groupId6.groupId" "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Models|Faceless:BaseChar2:BodyMesh1|Faceless:BaseChar2:BodyMesh1Shape.instObjGroups.objectGroups[2].objectGroupId" 
 		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Root_parentConstraint1.constraintTranslateY" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root.translateY" 
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Models|Faceless:BaseChar2:BodyMesh1|Faceless:BaseChar2:BodyMesh1Shape.instObjGroups.objectGroups[2]" 
+		":defaultLastHiddenSet.dagSetMembers" "-na"
+		3 "Faceless:BaseChar2:groupId6.groupId" "Faceless:BaseChar2:groupParts8.groupId" 
 		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root|Faceless:BaseChar2:Root_parentConstraint1.constraintTranslateZ" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Root.translateZ" 
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_R|Faceless:BaseChar2:IKKneeJoint_R|Faceless:BaseChar2:IKAnkleJoint_R|Faceless:BaseChar2:IKAnkleJoint_R_orientConstraint1.constraintRotateX" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_R|Faceless:BaseChar2:IKKneeJoint_R|Faceless:BaseChar2:IKAnkleJoint_R.rotateX" 
 		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_L|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_L|Faceless:BaseChar2:IKKneeJoint_L|Faceless:BaseChar2:IKAnkleJoint_L.translateX" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_L|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_L|Faceless:BaseChar2:IKKneeJoint_L|Faceless:BaseChar2:effector3.translateX" 
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_R|Faceless:BaseChar2:IKKneeJoint_R|Faceless:BaseChar2:IKAnkleJoint_R|Faceless:BaseChar2:IKAnkleJoint_R_orientConstraint1.constraintRotateY" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_R|Faceless:BaseChar2:IKKneeJoint_R|Faceless:BaseChar2:IKAnkleJoint_R.rotateY" 
 		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_L|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_L|Faceless:BaseChar2:IKKneeJoint_L|Faceless:BaseChar2:IKAnkleJoint_L.translateY" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_L|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_L|Faceless:BaseChar2:IKKneeJoint_L|Faceless:BaseChar2:effector3.translateY" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_L|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_L|Faceless:BaseChar2:IKKneeJoint_L|Faceless:BaseChar2:IKAnkleJoint_L.translateZ" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_L|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_L|Faceless:BaseChar2:IKKneeJoint_L|Faceless:BaseChar2:effector3.translateZ" 
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_R|Faceless:BaseChar2:IKKneeJoint_R|Faceless:BaseChar2:IKAnkleJoint_R|Faceless:BaseChar2:IKAnkleJoint_R_orientConstraint1.constraintRotateZ" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_R|Faceless:BaseChar2:IKKneeJoint_R|Faceless:BaseChar2:IKAnkleJoint_R.rotateZ" 
 		""
 		5 4 "FacelessRN" "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase.translateX" 
 		"FacelessRN.placeHolderList[1]" ""
@@ -6485,7 +6485,7 @@ createNode reference -n "EmilyRN";
 		""
 		5 4 "EmilyRN" "|Emily:Emily.scaleZ" "EmilyRN.placeHolderList[1238]" 
 		""
-		"Emily:BaseChar2RN" 1480
+		"Emily:BaseChar2RN" 1481
 		1 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root" "blendParent1" 
 		"blendParent1" " -ci 1 -k 1 -dv 1 -smn 0 -smx 1 -at \"double\""
 		1 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips" 
@@ -6699,6 +6699,8 @@ createNode reference -n "EmilyRN";
 		"rotatePivotTranslate" " -type \"double3\" 0 0 0"
 		2 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:WaistUpperShape" 
 		"alwaysDrawOnTop" " 1"
+		2 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1" 
+		"rotatePivotTranslate" " -type \"double3\" 0 0 0"
 		2 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine1Shape" 
 		"alwaysDrawOnTop" " 1"
 		2 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders" 
@@ -6734,6 +6736,26 @@ createNode reference -n "EmilyRN";
 		2 "Emily:BaseChar2:groupParts8" "inputRemoveComponent" " -type \"componentList\" 1 \"f[580:963]\""
 		
 		2 "Emily:BaseChar2:groupParts8" "groupId" " 145"
+		3 "Emily:BaseChar2:groupId6.message" ":defaultLastHiddenSet.groupNodes" "-na"
+		
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_L|Emily:BaseChar2:Knee_L|Emily:BaseChar2:Knee_L_parentConstraint1.constraintTranslateX" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_L|Emily:BaseChar2:Knee_L.translateX" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_L|Emily:BaseChar2:Knee_L|Emily:BaseChar2:Knee_L_parentConstraint1.constraintTranslateY" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_L|Emily:BaseChar2:Knee_L.translateY" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_L|Emily:BaseChar2:Knee_L|Emily:BaseChar2:Knee_L_parentConstraint1.constraintTranslateZ" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_L|Emily:BaseChar2:Knee_L.translateZ" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_L|Emily:BaseChar2:Knee_L|Emily:BaseChar2:Knee_L_parentConstraint1.constraintRotateX" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_L|Emily:BaseChar2:Knee_L.rotateX" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_L|Emily:BaseChar2:Knee_L|Emily:BaseChar2:Knee_L_parentConstraint1.constraintRotateY" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_L|Emily:BaseChar2:Knee_L.rotateY" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_L|Emily:BaseChar2:Knee_L|Emily:BaseChar2:Knee_L_parentConstraint1.constraintRotateZ" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_L|Emily:BaseChar2:Knee_L.rotateZ" 
+		""
 		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_L|Emily:BaseChar2:Elbow_L|Emily:BaseChar2:Wrist_L|Emily:BaseChar2:Wrist_L_parentConstraint1.constraintTranslateX" 
 		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_L|Emily:BaseChar2:Elbow_L|Emily:BaseChar2:Wrist_L.translateX" 
 		""
@@ -6752,66 +6774,50 @@ createNode reference -n "EmilyRN";
 		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_L|Emily:BaseChar2:Elbow_L|Emily:BaseChar2:Wrist_L|Emily:BaseChar2:Wrist_L_parentConstraint1.constraintRotateZ" 
 		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_L|Emily:BaseChar2:Elbow_L|Emily:BaseChar2:Wrist_L.rotateZ" 
 		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_L|Emily:BaseChar2:IKKneeJoint_L|Emily:BaseChar2:IKAnkleJoint_L|Emily:BaseChar2:IKAnkleJoint_L_orientConstraint1.constraintRotateX" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_L|Emily:BaseChar2:IKKneeJoint_L|Emily:BaseChar2:IKAnkleJoint_L.rotateX" 
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_R|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_R|Emily:BaseChar2:IKKneeJoint_R|Emily:BaseChar2:IKAnkleJoint_R.translateX" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_R|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_R|Emily:BaseChar2:IKKneeJoint_R|Emily:BaseChar2:effector4.translateX" 
 		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_L|Emily:BaseChar2:IKKneeJoint_L|Emily:BaseChar2:IKAnkleJoint_L|Emily:BaseChar2:IKAnkleJoint_L_orientConstraint1.constraintRotateY" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_L|Emily:BaseChar2:IKKneeJoint_L|Emily:BaseChar2:IKAnkleJoint_L.rotateY" 
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_R|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_R|Emily:BaseChar2:IKKneeJoint_R|Emily:BaseChar2:IKAnkleJoint_R.translateY" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_R|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_R|Emily:BaseChar2:IKKneeJoint_R|Emily:BaseChar2:effector4.translateY" 
 		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_L|Emily:BaseChar2:IKKneeJoint_L|Emily:BaseChar2:IKAnkleJoint_L|Emily:BaseChar2:IKAnkleJoint_L_orientConstraint1.constraintRotateZ" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_L|Emily:BaseChar2:IKKneeJoint_L|Emily:BaseChar2:IKAnkleJoint_L.rotateZ" 
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_R|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_R|Emily:BaseChar2:IKKneeJoint_R|Emily:BaseChar2:IKAnkleJoint_R.translateZ" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_R|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_R|Emily:BaseChar2:IKKneeJoint_R|Emily:BaseChar2:effector4.translateZ" 
 		""
-		3 "Emily:BaseChar2:groupId6.message" ":defaultLastHiddenSet.groupNodes" "-na"
-		
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Hip_R_parentConstraint1.constraintTranslateX" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R.translateX" 
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Root_parentConstraint1.constraintTranslateX" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root.translateX" ""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Root_parentConstraint1.constraintTranslateY" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root.translateY" ""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Root_parentConstraint1.constraintTranslateZ" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root.translateZ" ""
+		3 "Emily:BaseChar2:groupId6.groupId" "Emily:BaseChar2:groupParts8.groupId" 
 		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Hip_R_parentConstraint1.constraintTranslateY" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R.translateY" 
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine0_parentConstraint1.constraintTranslateX" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0.translateX" 
 		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Hip_R_parentConstraint1.constraintTranslateZ" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R.translateZ" 
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine0_parentConstraint1.constraintTranslateY" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0.translateY" 
 		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Hip_R_parentConstraint1.constraintRotateX" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R.rotateX" 
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine0_parentConstraint1.constraintTranslateZ" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0.translateZ" 
 		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Hip_R_parentConstraint1.constraintRotateY" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R.rotateY" 
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine0_parentConstraint1.constraintRotateX" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0.rotateX" 
 		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Hip_R_parentConstraint1.constraintRotateZ" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R.rotateZ" 
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine0_parentConstraint1.constraintRotateY" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0.rotateY" 
 		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_R|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_R|Emily:BaseChar2:IKKneeJoint_R|Emily:BaseChar2:IKAnkleJoint_R|Emily:BaseChar2:IKAnkleJoint_R_orientConstraint1.constraintRotateX" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_R|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_R|Emily:BaseChar2:IKKneeJoint_R|Emily:BaseChar2:IKAnkleJoint_R.rotateX" 
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine0_parentConstraint1.constraintRotateZ" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0.rotateZ" 
 		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_R|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_R|Emily:BaseChar2:IKKneeJoint_R|Emily:BaseChar2:IKAnkleJoint_R|Emily:BaseChar2:IKAnkleJoint_R_orientConstraint1.constraintRotateY" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_R|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_R|Emily:BaseChar2:IKKneeJoint_R|Emily:BaseChar2:IKAnkleJoint_R.rotateY" 
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:IKArm_R|Emily:BaseChar2:Joints|Emily:BaseChar2:IKShoulderJoint_R|Emily:BaseChar2:IKElbowJoint_R|Emily:BaseChar2:IKWristJoint_R.translateX" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:IKArm_R|Emily:BaseChar2:Joints|Emily:BaseChar2:IKShoulderJoint_R|Emily:BaseChar2:IKElbowJoint_R|Emily:BaseChar2:effector1.translateX" 
 		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_R|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_R|Emily:BaseChar2:IKKneeJoint_R|Emily:BaseChar2:IKAnkleJoint_R|Emily:BaseChar2:IKAnkleJoint_R_orientConstraint1.constraintRotateZ" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_R|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_R|Emily:BaseChar2:IKKneeJoint_R|Emily:BaseChar2:IKAnkleJoint_R.rotateZ" 
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:IKArm_R|Emily:BaseChar2:Joints|Emily:BaseChar2:IKShoulderJoint_R|Emily:BaseChar2:IKElbowJoint_R|Emily:BaseChar2:IKWristJoint_R.translateY" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:IKArm_R|Emily:BaseChar2:Joints|Emily:BaseChar2:IKShoulderJoint_R|Emily:BaseChar2:IKElbowJoint_R|Emily:BaseChar2:effector1.translateY" 
 		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_L|Emily:BaseChar2:Elbow_L|Emily:BaseChar2:Elbow_L_parentConstraint1.constraintTranslateX" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_L|Emily:BaseChar2:Elbow_L.translateX" 
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:IKArm_R|Emily:BaseChar2:Joints|Emily:BaseChar2:IKShoulderJoint_R|Emily:BaseChar2:IKElbowJoint_R|Emily:BaseChar2:IKWristJoint_R.translateZ" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:IKArm_R|Emily:BaseChar2:Joints|Emily:BaseChar2:IKShoulderJoint_R|Emily:BaseChar2:IKElbowJoint_R|Emily:BaseChar2:effector1.translateZ" 
 		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_L|Emily:BaseChar2:Elbow_L|Emily:BaseChar2:Elbow_L_parentConstraint1.constraintTranslateY" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_L|Emily:BaseChar2:Elbow_L.translateY" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_L|Emily:BaseChar2:Elbow_L|Emily:BaseChar2:Elbow_L_parentConstraint1.constraintTranslateZ" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_L|Emily:BaseChar2:Elbow_L.translateZ" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_L|Emily:BaseChar2:Elbow_L|Emily:BaseChar2:Elbow_L_parentConstraint1.constraintRotateX" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_L|Emily:BaseChar2:Elbow_L.rotateX" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_L|Emily:BaseChar2:Elbow_L|Emily:BaseChar2:Elbow_L_parentConstraint1.constraintRotateY" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_L|Emily:BaseChar2:Elbow_L.rotateY" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_L|Emily:BaseChar2:Elbow_L|Emily:BaseChar2:Elbow_L_parentConstraint1.constraintRotateZ" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_L|Emily:BaseChar2:Elbow_L.rotateZ" 
-		""
-		3 "Emily:BaseChar2:groupId6.groupId" "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Models|Emily:BaseChar2:BodyMesh1|Emily:BaseChar2:BodyMesh1Shape.instObjGroups.objectGroups[2].objectGroupId" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Models|Emily:BaseChar2:BodyMesh1|Emily:BaseChar2:BodyMesh1Shape.instObjGroups.objectGroups[2]" 
-		":defaultLastHiddenSet.dagSetMembers" "-na"
 		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_L|Emily:BaseChar2:Hip_L_parentConstraint1.constraintTranslateX" 
 		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_L.translateX" 
 		""
@@ -6829,57 +6835,6 @@ createNode reference -n "EmilyRN";
 		""
 		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_L|Emily:BaseChar2:Hip_L_parentConstraint1.constraintRotateZ" 
 		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_L.rotateZ" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Spine2_parentConstraint1.constraintTranslateX" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2.translateX" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Spine2_parentConstraint1.constraintTranslateY" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2.translateY" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Spine2_parentConstraint1.constraintTranslateZ" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2.translateZ" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Spine2_parentConstraint1.constraintRotateX" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2.rotateX" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Spine2_parentConstraint1.constraintRotateY" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2.rotateY" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Spine2_parentConstraint1.constraintRotateZ" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2.rotateZ" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:IKArm_R|Emily:BaseChar2:Joints|Emily:BaseChar2:IKShoulderJoint_R|Emily:BaseChar2:IKElbowJoint_R|Emily:BaseChar2:IKWristJoint_R.translateX" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:IKArm_R|Emily:BaseChar2:Joints|Emily:BaseChar2:IKShoulderJoint_R|Emily:BaseChar2:IKElbowJoint_R|Emily:BaseChar2:effector1.translateX" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:IKArm_R|Emily:BaseChar2:Joints|Emily:BaseChar2:IKShoulderJoint_R|Emily:BaseChar2:IKElbowJoint_R|Emily:BaseChar2:IKWristJoint_R.translateY" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:IKArm_R|Emily:BaseChar2:Joints|Emily:BaseChar2:IKShoulderJoint_R|Emily:BaseChar2:IKElbowJoint_R|Emily:BaseChar2:effector1.translateY" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:IKArm_R|Emily:BaseChar2:Joints|Emily:BaseChar2:IKShoulderJoint_R|Emily:BaseChar2:IKElbowJoint_R|Emily:BaseChar2:IKWristJoint_R.translateZ" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:IKArm_R|Emily:BaseChar2:Joints|Emily:BaseChar2:IKShoulderJoint_R|Emily:BaseChar2:IKElbowJoint_R|Emily:BaseChar2:effector1.translateZ" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Root_parentConstraint1.constraintTranslateX" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root.translateX" ""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Root_parentConstraint1.constraintTranslateY" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root.translateY" ""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Root_parentConstraint1.constraintTranslateZ" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root.translateZ" ""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_R|Emily:BaseChar2:Elbow_R|Emily:BaseChar2:Elbow_R_parentConstraint1.constraintTranslateX" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_R|Emily:BaseChar2:Elbow_R.translateX" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_R|Emily:BaseChar2:Elbow_R|Emily:BaseChar2:Elbow_R_parentConstraint1.constraintTranslateY" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_R|Emily:BaseChar2:Elbow_R.translateY" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_R|Emily:BaseChar2:Elbow_R|Emily:BaseChar2:Elbow_R_parentConstraint1.constraintTranslateZ" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_R|Emily:BaseChar2:Elbow_R.translateZ" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_R|Emily:BaseChar2:Elbow_R|Emily:BaseChar2:Elbow_R_parentConstraint1.constraintRotateX" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_R|Emily:BaseChar2:Elbow_R.rotateX" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_R|Emily:BaseChar2:Elbow_R|Emily:BaseChar2:Elbow_R_parentConstraint1.constraintRotateY" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_R|Emily:BaseChar2:Elbow_R.rotateY" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_R|Emily:BaseChar2:Elbow_R|Emily:BaseChar2:Elbow_R_parentConstraint1.constraintRotateZ" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_R|Emily:BaseChar2:Elbow_R.rotateZ" 
 		""
 		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_R|Emily:BaseChar2:FKShoulder_Constraint.constraintTranslateX" 
 		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_R.translateX" 
@@ -6899,6 +6854,51 @@ createNode reference -n "EmilyRN";
 		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_R|Emily:BaseChar2:FKShoulder_Constraint.constraintRotateZ" 
 		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_R.rotateZ" 
 		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_R|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_R|Emily:BaseChar2:IKKneeJoint_R|Emily:BaseChar2:IKAnkleJoint_R|Emily:BaseChar2:IKAnkleJoint_R_orientConstraint1.constraintRotateX" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_R|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_R|Emily:BaseChar2:IKKneeJoint_R|Emily:BaseChar2:IKAnkleJoint_R.rotateX" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_R|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_R|Emily:BaseChar2:IKKneeJoint_R|Emily:BaseChar2:IKAnkleJoint_R|Emily:BaseChar2:IKAnkleJoint_R_orientConstraint1.constraintRotateY" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_R|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_R|Emily:BaseChar2:IKKneeJoint_R|Emily:BaseChar2:IKAnkleJoint_R.rotateY" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_R|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_R|Emily:BaseChar2:IKKneeJoint_R|Emily:BaseChar2:IKAnkleJoint_R|Emily:BaseChar2:IKAnkleJoint_R_orientConstraint1.constraintRotateZ" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_R|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_R|Emily:BaseChar2:IKKneeJoint_R|Emily:BaseChar2:IKAnkleJoint_R.rotateZ" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Hip_R_parentConstraint1.constraintTranslateX" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R.translateX" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Hip_R_parentConstraint1.constraintTranslateY" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R.translateY" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Hip_R_parentConstraint1.constraintTranslateZ" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R.translateZ" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Hip_R_parentConstraint1.constraintRotateX" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R.rotateX" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Hip_R_parentConstraint1.constraintRotateY" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R.rotateY" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Hip_R_parentConstraint1.constraintRotateZ" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R.rotateZ" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Neck|Emily:BaseChar2:Neck_parentConstraint1.constraintTranslateX" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Neck.translateX" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Neck|Emily:BaseChar2:Neck_parentConstraint1.constraintTranslateY" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Neck.translateY" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Neck|Emily:BaseChar2:Neck_parentConstraint1.constraintTranslateZ" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Neck.translateZ" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Neck|Emily:BaseChar2:Neck_parentConstraint2.constraintRotateX" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Neck.rotateX" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Neck|Emily:BaseChar2:Neck_parentConstraint2.constraintRotateY" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Neck.rotateY" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Neck|Emily:BaseChar2:Neck_parentConstraint2.constraintRotateZ" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Neck.rotateZ" 
+		""
 		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_L|Emily:BaseChar2:Knee_L|Emily:BaseChar2:Ankle_L|Emily:BaseChar2:Ankle_L_parentConstraint1.constraintTranslateX" 
 		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_L|Emily:BaseChar2:Knee_L|Emily:BaseChar2:Ankle_L.translateX" 
 		""
@@ -6917,7 +6917,32 @@ createNode reference -n "EmilyRN";
 		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_L|Emily:BaseChar2:Knee_L|Emily:BaseChar2:Ankle_L|Emily:BaseChar2:Ankle_L_parentConstraint1.constraintRotateZ" 
 		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_L|Emily:BaseChar2:Knee_L|Emily:BaseChar2:Ankle_L.rotateZ" 
 		""
-		3 "Emily:BaseChar2:groupId6.groupId" "Emily:BaseChar2:groupParts8.groupId" 
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_L|Emily:BaseChar2:IKKneeJoint_L|Emily:BaseChar2:IKAnkleJoint_L|Emily:BaseChar2:IKAnkleJoint_L_orientConstraint1.constraintRotateX" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_L|Emily:BaseChar2:IKKneeJoint_L|Emily:BaseChar2:IKAnkleJoint_L.rotateX" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_L|Emily:BaseChar2:IKKneeJoint_L|Emily:BaseChar2:IKAnkleJoint_L|Emily:BaseChar2:IKAnkleJoint_L_orientConstraint1.constraintRotateY" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_L|Emily:BaseChar2:IKKneeJoint_L|Emily:BaseChar2:IKAnkleJoint_L.rotateY" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_L|Emily:BaseChar2:IKKneeJoint_L|Emily:BaseChar2:IKAnkleJoint_L|Emily:BaseChar2:IKAnkleJoint_L_orientConstraint1.constraintRotateZ" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_L|Emily:BaseChar2:IKKneeJoint_L|Emily:BaseChar2:IKAnkleJoint_L.rotateZ" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Knee_R|Emily:BaseChar2:Ankle_R|Emily:BaseChar2:Ankle_R_parentConstraint1.constraintTranslateX" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Knee_R|Emily:BaseChar2:Ankle_R.translateX" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Knee_R|Emily:BaseChar2:Ankle_R|Emily:BaseChar2:Ankle_R_parentConstraint1.constraintTranslateY" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Knee_R|Emily:BaseChar2:Ankle_R.translateY" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Knee_R|Emily:BaseChar2:Ankle_R|Emily:BaseChar2:Ankle_R_parentConstraint1.constraintTranslateZ" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Knee_R|Emily:BaseChar2:Ankle_R.translateZ" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Knee_R|Emily:BaseChar2:Ankle_R|Emily:BaseChar2:Ankle_R_parentConstraint1.constraintRotateX" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Knee_R|Emily:BaseChar2:Ankle_R.rotateX" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Knee_R|Emily:BaseChar2:Ankle_R|Emily:BaseChar2:Ankle_R_parentConstraint1.constraintRotateY" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Knee_R|Emily:BaseChar2:Ankle_R.rotateY" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Knee_R|Emily:BaseChar2:Ankle_R|Emily:BaseChar2:Ankle_R_parentConstraint1.constraintRotateZ" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Knee_R|Emily:BaseChar2:Ankle_R.rotateZ" 
 		""
 		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hips_parentConstraint1.constraintTranslateX" 
 		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips.translateX" 
@@ -6955,23 +6980,59 @@ createNode reference -n "EmilyRN";
 		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_L|Emily:BaseChar2:Shoulder_L_parentConstraint1.constraintRotateZ" 
 		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_L.rotateZ" 
 		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Neck|Emily:BaseChar2:Neck_parentConstraint1.constraintTranslateX" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Neck.translateX" 
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine1_parentConstraint1.constraintTranslateX" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1.translateX" 
 		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Neck|Emily:BaseChar2:Neck_parentConstraint1.constraintTranslateY" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Neck.translateY" 
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine1_parentConstraint1.constraintTranslateY" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1.translateY" 
 		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Neck|Emily:BaseChar2:Neck_parentConstraint1.constraintTranslateZ" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Neck.translateZ" 
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine1_parentConstraint1.constraintTranslateZ" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1.translateZ" 
 		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Neck|Emily:BaseChar2:Neck_parentConstraint2.constraintRotateX" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Neck.rotateX" 
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine1_parentConstraint1.constraintRotateX" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1.rotateX" 
 		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Neck|Emily:BaseChar2:Neck_parentConstraint2.constraintRotateY" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Neck.rotateY" 
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine1_parentConstraint1.constraintRotateY" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1.rotateY" 
 		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Neck|Emily:BaseChar2:Neck_parentConstraint2.constraintRotateZ" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Neck.rotateZ" 
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine1_parentConstraint1.constraintRotateZ" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1.rotateZ" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_L|Emily:BaseChar2:Elbow_L|Emily:BaseChar2:Elbow_L_parentConstraint1.constraintTranslateX" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_L|Emily:BaseChar2:Elbow_L.translateX" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_L|Emily:BaseChar2:Elbow_L|Emily:BaseChar2:Elbow_L_parentConstraint1.constraintTranslateY" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_L|Emily:BaseChar2:Elbow_L.translateY" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_L|Emily:BaseChar2:Elbow_L|Emily:BaseChar2:Elbow_L_parentConstraint1.constraintTranslateZ" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_L|Emily:BaseChar2:Elbow_L.translateZ" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_L|Emily:BaseChar2:Elbow_L|Emily:BaseChar2:Elbow_L_parentConstraint1.constraintRotateX" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_L|Emily:BaseChar2:Elbow_L.rotateX" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_L|Emily:BaseChar2:Elbow_L|Emily:BaseChar2:Elbow_L_parentConstraint1.constraintRotateY" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_L|Emily:BaseChar2:Elbow_L.rotateY" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_L|Emily:BaseChar2:Elbow_L|Emily:BaseChar2:Elbow_L_parentConstraint1.constraintRotateZ" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_L|Emily:BaseChar2:Elbow_L.rotateZ" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Knee_R|Emily:BaseChar2:Knee_R_parentConstraint1.constraintTranslateX" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Knee_R.translateX" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Knee_R|Emily:BaseChar2:Knee_R_parentConstraint1.constraintTranslateY" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Knee_R.translateY" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Knee_R|Emily:BaseChar2:Knee_R_parentConstraint1.constraintTranslateZ" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Knee_R.translateZ" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Knee_R|Emily:BaseChar2:Knee_R_parentConstraint1.constraintRotateX" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Knee_R.rotateX" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Knee_R|Emily:BaseChar2:Knee_R_parentConstraint1.constraintRotateY" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Knee_R.rotateY" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Knee_R|Emily:BaseChar2:Knee_R_parentConstraint1.constraintRotateZ" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Knee_R.rotateZ" 
 		""
 		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_L|Emily:BaseChar2:IKKneeJoint_L|Emily:BaseChar2:IKAnkleJoint_L.translateX" 
 		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_L|Emily:BaseChar2:IKKneeJoint_L|Emily:BaseChar2:effector3.translateX" 
@@ -6981,6 +7042,37 @@ createNode reference -n "EmilyRN";
 		""
 		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_L|Emily:BaseChar2:IKKneeJoint_L|Emily:BaseChar2:IKAnkleJoint_L.translateZ" 
 		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_L|Emily:BaseChar2:IKKneeJoint_L|Emily:BaseChar2:effector3.translateZ" 
+		""
+		3 "Emily:BaseChar2:groupId6.groupId" "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Models|Emily:BaseChar2:BodyMesh1|Emily:BaseChar2:BodyMesh1Shape.instObjGroups.objectGroups[2].objectGroupId" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Models|Emily:BaseChar2:BodyMesh1|Emily:BaseChar2:BodyMesh1Shape.instObjGroups.objectGroups[2]" 
+		":defaultLastHiddenSet.dagSetMembers" "-na"
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:IKArm_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKShoulderJoint_L|Emily:BaseChar2:IKElbowJoint_L|Emily:BaseChar2:IKWristJoint_L.translateX" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:IKArm_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKShoulderJoint_L|Emily:BaseChar2:IKElbowJoint_L|Emily:BaseChar2:effector2.translateX" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:IKArm_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKShoulderJoint_L|Emily:BaseChar2:IKElbowJoint_L|Emily:BaseChar2:IKWristJoint_L.translateY" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:IKArm_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKShoulderJoint_L|Emily:BaseChar2:IKElbowJoint_L|Emily:BaseChar2:effector2.translateY" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:IKArm_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKShoulderJoint_L|Emily:BaseChar2:IKElbowJoint_L|Emily:BaseChar2:IKWristJoint_L.translateZ" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:IKArm_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKShoulderJoint_L|Emily:BaseChar2:IKElbowJoint_L|Emily:BaseChar2:effector2.translateZ" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Spine2_parentConstraint1.constraintTranslateX" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2.translateX" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Spine2_parentConstraint1.constraintTranslateY" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2.translateY" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Spine2_parentConstraint1.constraintTranslateZ" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2.translateZ" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Spine2_parentConstraint1.constraintRotateX" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2.rotateX" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Spine2_parentConstraint1.constraintRotateY" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2.rotateY" 
+		""
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Spine2_parentConstraint1.constraintRotateZ" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2.rotateZ" 
 		""
 		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_R|Emily:BaseChar2:Elbow_R|Emily:BaseChar2:Wrist_R|Emily:BaseChar2:Wrist_R_parentConstraint1.constraintTranslateX" 
 		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_R|Emily:BaseChar2:Elbow_R|Emily:BaseChar2:Wrist_R.translateX" 
@@ -7009,113 +7101,23 @@ createNode reference -n "EmilyRN";
 		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:Head|Emily:BaseChar2:Head_parentConstraint1.constraintTranslateZ" 
 		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:Head.translateZ" 
 		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:IKArm_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKShoulderJoint_L|Emily:BaseChar2:IKElbowJoint_L|Emily:BaseChar2:IKWristJoint_L.translateX" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:IKArm_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKShoulderJoint_L|Emily:BaseChar2:IKElbowJoint_L|Emily:BaseChar2:effector2.translateX" 
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_R|Emily:BaseChar2:Elbow_R|Emily:BaseChar2:Elbow_R_parentConstraint1.constraintTranslateX" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_R|Emily:BaseChar2:Elbow_R.translateX" 
 		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:IKArm_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKShoulderJoint_L|Emily:BaseChar2:IKElbowJoint_L|Emily:BaseChar2:IKWristJoint_L.translateY" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:IKArm_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKShoulderJoint_L|Emily:BaseChar2:IKElbowJoint_L|Emily:BaseChar2:effector2.translateY" 
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_R|Emily:BaseChar2:Elbow_R|Emily:BaseChar2:Elbow_R_parentConstraint1.constraintTranslateY" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_R|Emily:BaseChar2:Elbow_R.translateY" 
 		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:IKArm_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKShoulderJoint_L|Emily:BaseChar2:IKElbowJoint_L|Emily:BaseChar2:IKWristJoint_L.translateZ" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Spine|Emily:BaseChar2:WaistUpper|Emily:BaseChar2:Spine1|Emily:BaseChar2:SpineShoulders|Emily:BaseChar2:IKArm_L|Emily:BaseChar2:Joints|Emily:BaseChar2:IKShoulderJoint_L|Emily:BaseChar2:IKElbowJoint_L|Emily:BaseChar2:effector2.translateZ" 
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_R|Emily:BaseChar2:Elbow_R|Emily:BaseChar2:Elbow_R_parentConstraint1.constraintTranslateZ" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_R|Emily:BaseChar2:Elbow_R.translateZ" 
 		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine1_parentConstraint1.constraintTranslateX" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1.translateX" 
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_R|Emily:BaseChar2:Elbow_R|Emily:BaseChar2:Elbow_R_parentConstraint1.constraintRotateX" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_R|Emily:BaseChar2:Elbow_R.rotateX" 
 		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine1_parentConstraint1.constraintTranslateY" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1.translateY" 
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_R|Emily:BaseChar2:Elbow_R|Emily:BaseChar2:Elbow_R_parentConstraint1.constraintRotateY" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_R|Emily:BaseChar2:Elbow_R.rotateY" 
 		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine1_parentConstraint1.constraintTranslateZ" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1.translateZ" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine1_parentConstraint1.constraintRotateX" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1.rotateX" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine1_parentConstraint1.constraintRotateY" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1.rotateY" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine1_parentConstraint1.constraintRotateZ" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1.rotateZ" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Knee_R|Emily:BaseChar2:Ankle_R|Emily:BaseChar2:Ankle_R_parentConstraint1.constraintTranslateX" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Knee_R|Emily:BaseChar2:Ankle_R.translateX" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Knee_R|Emily:BaseChar2:Ankle_R|Emily:BaseChar2:Ankle_R_parentConstraint1.constraintTranslateY" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Knee_R|Emily:BaseChar2:Ankle_R.translateY" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Knee_R|Emily:BaseChar2:Ankle_R|Emily:BaseChar2:Ankle_R_parentConstraint1.constraintTranslateZ" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Knee_R|Emily:BaseChar2:Ankle_R.translateZ" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Knee_R|Emily:BaseChar2:Ankle_R|Emily:BaseChar2:Ankle_R_parentConstraint1.constraintRotateX" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Knee_R|Emily:BaseChar2:Ankle_R.rotateX" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Knee_R|Emily:BaseChar2:Ankle_R|Emily:BaseChar2:Ankle_R_parentConstraint1.constraintRotateY" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Knee_R|Emily:BaseChar2:Ankle_R.rotateY" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Knee_R|Emily:BaseChar2:Ankle_R|Emily:BaseChar2:Ankle_R_parentConstraint1.constraintRotateZ" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Knee_R|Emily:BaseChar2:Ankle_R.rotateZ" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine0_parentConstraint1.constraintTranslateX" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0.translateX" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine0_parentConstraint1.constraintTranslateY" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0.translateY" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine0_parentConstraint1.constraintTranslateZ" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0.translateZ" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine0_parentConstraint1.constraintRotateX" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0.rotateX" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine0_parentConstraint1.constraintRotateY" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0.rotateY" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine0_parentConstraint1.constraintRotateZ" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0.rotateZ" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Knee_R|Emily:BaseChar2:Knee_R_parentConstraint1.constraintTranslateX" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Knee_R.translateX" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Knee_R|Emily:BaseChar2:Knee_R_parentConstraint1.constraintTranslateY" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Knee_R.translateY" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Knee_R|Emily:BaseChar2:Knee_R_parentConstraint1.constraintTranslateZ" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Knee_R.translateZ" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Knee_R|Emily:BaseChar2:Knee_R_parentConstraint1.constraintRotateX" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Knee_R.rotateX" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Knee_R|Emily:BaseChar2:Knee_R_parentConstraint1.constraintRotateY" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Knee_R.rotateY" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Knee_R|Emily:BaseChar2:Knee_R_parentConstraint1.constraintRotateZ" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_R|Emily:BaseChar2:Knee_R.rotateZ" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_R|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_R|Emily:BaseChar2:IKKneeJoint_R|Emily:BaseChar2:IKAnkleJoint_R.translateX" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_R|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_R|Emily:BaseChar2:IKKneeJoint_R|Emily:BaseChar2:effector4.translateX" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_R|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_R|Emily:BaseChar2:IKKneeJoint_R|Emily:BaseChar2:IKAnkleJoint_R.translateY" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_R|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_R|Emily:BaseChar2:IKKneeJoint_R|Emily:BaseChar2:effector4.translateY" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_R|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_R|Emily:BaseChar2:IKKneeJoint_R|Emily:BaseChar2:IKAnkleJoint_R.translateZ" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Rig|Emily:BaseChar2:Root|Emily:BaseChar2:Core|Emily:BaseChar2:Hips|Emily:BaseChar2:IKLeg_R|Emily:BaseChar2:Joints|Emily:BaseChar2:IKHipJoint_R|Emily:BaseChar2:IKKneeJoint_R|Emily:BaseChar2:effector4.translateZ" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_L|Emily:BaseChar2:Knee_L|Emily:BaseChar2:Knee_L_parentConstraint1.constraintTranslateX" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_L|Emily:BaseChar2:Knee_L.translateX" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_L|Emily:BaseChar2:Knee_L|Emily:BaseChar2:Knee_L_parentConstraint1.constraintTranslateY" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_L|Emily:BaseChar2:Knee_L.translateY" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_L|Emily:BaseChar2:Knee_L|Emily:BaseChar2:Knee_L_parentConstraint1.constraintTranslateZ" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_L|Emily:BaseChar2:Knee_L.translateZ" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_L|Emily:BaseChar2:Knee_L|Emily:BaseChar2:Knee_L_parentConstraint1.constraintRotateX" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_L|Emily:BaseChar2:Knee_L.rotateX" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_L|Emily:BaseChar2:Knee_L|Emily:BaseChar2:Knee_L_parentConstraint1.constraintRotateY" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_L|Emily:BaseChar2:Knee_L.rotateY" 
-		""
-		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_L|Emily:BaseChar2:Knee_L|Emily:BaseChar2:Knee_L_parentConstraint1.constraintRotateZ" 
-		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Hips|Emily:BaseChar2:Hip_L|Emily:BaseChar2:Knee_L.rotateZ" 
+		3 "|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_R|Emily:BaseChar2:Elbow_R|Emily:BaseChar2:Elbow_R_parentConstraint1.constraintRotateZ" 
+		"|Emily:Emily|Emily:BaseChar2:CharacterBase|Emily:BaseChar2:Root|Emily:BaseChar2:Spine0|Emily:BaseChar2:Spine1|Emily:BaseChar2:Spine2|Emily:BaseChar2:Shoulder_R|Emily:BaseChar2:Elbow_R.rotateZ" 
 		""
 		5 4 "EmilyRN" "|Emily:Emily|Emily:BaseChar2:CharacterBase.translateX" 
 		"EmilyRN.placeHolderList[1]" ""
@@ -10666,48 +10668,52 @@ createNode animCurveTL -n "IKArmTarget_R_translateX";
 	rename -uid "D5E0A3E6-49A4-E0A6-A13A-14A45077B550";
 	setAttr ".tan" 16;
 	setAttr ".wgt" no;
-	setAttr -s 17 ".ktv[0:16]"  0 20.000535549049289 116 30.230703355944627
+	setAttr -s 20 ".ktv[0:19]"  0 20.000535549049289 116 30.230703355944627
 		 270 18.245591109754798 329 28.390188403884963 462 45.2436060169793 546 37.623356714355793
 		 582 40.929478528738343 594 35.302301890730348 635 28.838717288456451 646 30.424535101506933
 		 670 27.929382305971274 696 63.836280152204267 705 72.029386423848621 760 50.424491900210114
-		 772 33.460564778813534 837 66.093095285227548 849 70.325479543206598;
-	setAttr -s 17 ".kot[0:16]"  5 5 5 5 5 5 5 5 
-		5 5 5 5 5 5 5 5 5;
-	setAttr -s 17 ".kox[0:16]"  0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0;
-	setAttr -s 17 ".koy[0:16]"  0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0;
-	setAttr -s 17 ".ots[0:16]"  16 0 0 0 0 0 0 0 
-		0 0 0 0 0 0 0 0 0;
+		 772 33.460564778813534 837 66.093095285227548 849 70.325479543206598 890 55.313754876367568
+		 901 51.865095744236442 912 55.202949382361567;
+	setAttr -s 20 ".kot[0:19]"  5 5 5 5 5 5 5 5 
+		5 5 5 5 5 5 5 5 5 5 5 5;
+	setAttr -s 20 ".kox[0:19]"  0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0;
+	setAttr -s 20 ".koy[0:19]"  0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0;
+	setAttr -s 20 ".ots[0:19]"  16 0 0 0 0 0 0 0 
+		0 0 0 0 0 0 0 0 0 0 0 0;
 createNode animCurveTL -n "IKArmTarget_R_translateY";
 	rename -uid "D0D29964-4A4C-6B86-1A5E-BBA6E8808820";
 	setAttr ".tan" 16;
 	setAttr ".wgt" no;
-	setAttr -s 19 ".ktv[0:18]"  0 1.2039638598053557 19 -10.144176209746888
+	setAttr -s 22 ".ktv[0:21]"  0 1.2039638598053557 19 -10.144176209746888
 		 116 -28.521049164660297 181 -22.069406166790174 212 9.887693201577207 270 -18.13347071062455
 		 291 -12.723856912999594 329 2.4923101276616393 390 -0.7474162659882353 447 -14.862160820521055
 		 462 -25.629926461466937 546 -22.288380239484894 582 3.7142999501765956 594 -1.6780906051066182
 		 635 13.150983421889052 646 15.847178699492403 670 8.9323205059298374 760 9.3825955333176836
-		 849 2.877034067097;
+		 849 2.877034067097 890 7.7710226844522197 901 12.297962155482594 912 -5.3845953375748365;
+	setAttr -s 22 ".kot[0:21]"  5 5 5 5 5 5 5 5 
+		5 5 5 5 5 5 5 5 5 5 5 5 5 5;
+	setAttr -s 22 ".kox[0:21]"  0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 
+		0 0;
+	setAttr -s 22 ".koy[0:21]"  0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 
+		0 0;
+	setAttr -s 22 ".ots[0:21]"  16 0 0 0 0 0 0 0 
+		0 0 0 0 0 0 0 0 0 0 0 0 0 0;
+createNode animCurveTL -n "IKArmTarget_R_translateZ";
+	rename -uid "ABE55576-4874-5EF2-E6E5-0A8BE6FA8C7D";
+	setAttr ".tan" 16;
+	setAttr ".wgt" no;
+	setAttr -s 19 ".ktv[0:18]"  0 35.544905892946417 116 36.862149958044427
+		 181 32.23047986882932 270 30.43928992524701 329 26.423827286808148 390 24.352131662227805
+		 462 9.9803789760706536 546 11.870900480615376 582 17.417025076371203 594 33.38860202627842
+		 635 20.308744200506851 646 14.049016394037324 670 18.681008595479796 760 16.264822267718728
+		 837 23.904174799535667 849 17.264301707714253 890 30.684112495205397 901 31.269082532848017
+		 912 32.212261278824769;
 	setAttr -s 19 ".kot[0:18]"  5 5 5 5 5 5 5 5 
 		5 5 5 5 5 5 5 5 5 5 5;
 	setAttr -s 19 ".kox[0:18]"  0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0;
 	setAttr -s 19 ".koy[0:18]"  0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0;
 	setAttr -s 19 ".ots[0:18]"  16 0 0 0 0 0 0 0 
 		0 0 0 0 0 0 0 0 0 0 0;
-createNode animCurveTL -n "IKArmTarget_R_translateZ";
-	rename -uid "ABE55576-4874-5EF2-E6E5-0A8BE6FA8C7D";
-	setAttr ".tan" 16;
-	setAttr ".wgt" no;
-	setAttr -s 16 ".ktv[0:15]"  0 35.544905892946417 116 36.862149958044427
-		 181 32.23047986882932 270 30.43928992524701 329 26.423827286808148 390 24.352131662227805
-		 462 9.9803789760706536 546 11.870900480615376 582 17.417025076371203 594 33.38860202627842
-		 635 20.308744200506851 646 14.049016394037324 670 18.681008595479796 760 16.264822267718728
-		 837 23.904174799535667 849 17.264301707714253;
-	setAttr -s 16 ".kot[0:15]"  5 5 5 5 5 5 5 5 
-		5 5 5 5 5 5 5 5;
-	setAttr -s 16 ".kox[0:15]"  0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0;
-	setAttr -s 16 ".koy[0:15]"  0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0;
-	setAttr -s 16 ".ots[0:15]"  16 0 0 0 0 0 0 0 
-		0 0 0 0 0 0 0 0;
 createNode animCurveTL -n "ikHandle1_translateX";
 	rename -uid "E384F338-4A52-6606-8877-9FBB83249FF6";
 	setAttr ".tan" 16;
@@ -10861,28 +10867,29 @@ createNode animCurveTL -n "IKArmTarget_L_translateY";
 	rename -uid "12C5B3F1-48F0-679D-D32E-9991BAA81275";
 	setAttr ".tan" 16;
 	setAttr ".wgt" no;
-	setAttr -s 10 ".ktv[0:9]"  0 -38.740317659811893 181 -33.732780240969888
+	setAttr -s 14 ".ktv[0:13]"  0 -38.740317659811893 181 -33.732780240969888
 		 212 9.3560234128615463 270 -18.665140499340211 291 -15.280445967963047 329 -0.86755129193907976
-		 370 -5.4218859450585484 390 -10.484994670131854 447 -28.32108089309645 546 -26.650239994470553;
+		 370 -5.4218859450585484 390 -10.484994670131854 447 -28.32108089309645 546 -26.650239994470553
+		 890 -13.145664896621582 901 -4.8971871855301572 908 -16.058312221705677 912 -16.205852503248025;
+	setAttr -s 14 ".kot[0:13]"  5 5 5 5 5 5 5 5 
+		5 5 5 5 5 5;
+	setAttr -s 14 ".kox[0:13]"  0 0 0 0 0 0 0 0 0 0 0 0 0 0;
+	setAttr -s 14 ".koy[0:13]"  0 0 0 0 0 0 0 0 0 0 0 0 0 0;
+	setAttr -s 14 ".ots[0:13]"  16 0 0 0 0 0 0 0 
+		0 0 0 0 0 0;
+createNode animCurveTL -n "IKArmTarget_L_translateZ";
+	rename -uid "8D238AAE-4E3F-F23F-E00B-FA893F4C8B08";
+	setAttr ".tan" 16;
+	setAttr ".wgt" no;
+	setAttr -s 10 ".ktv[0:9]"  0 13.483161540694027 181 35.736060958354017
+		 212 44.31242424164941 270 44.20787420205761 329 37.863364755954137 370 45.988838600917063
+		 447 30.069296310805726 462 25.565856551443289 546 25.816295427748685 912 34.906326500241562;
 	setAttr -s 10 ".kot[0:9]"  5 5 5 5 5 5 5 5 
 		5 5;
 	setAttr -s 10 ".kox[0:9]"  0 0 0 0 0 0 0 0 0 0;
 	setAttr -s 10 ".koy[0:9]"  0 0 0 0 0 0 0 0 0 0;
 	setAttr -s 10 ".ots[0:9]"  16 0 0 0 0 0 0 0 
 		0 0;
-createNode animCurveTL -n "IKArmTarget_L_translateZ";
-	rename -uid "8D238AAE-4E3F-F23F-E00B-FA893F4C8B08";
-	setAttr ".tan" 16;
-	setAttr ".wgt" no;
-	setAttr -s 9 ".ktv[0:8]"  0 13.483161540694027 181 35.736060958354017
-		 212 44.31242424164941 270 44.20787420205761 329 37.863364755954137 370 45.988838600917063
-		 447 30.069296310805726 462 25.565856551443289 546 25.816295427748685;
-	setAttr -s 9 ".kot[0:8]"  5 5 5 5 5 5 5 5 
-		5;
-	setAttr -s 9 ".kox[0:8]"  0 0 0 0 0 0 0 0 0;
-	setAttr -s 9 ".koy[0:8]"  0 0 0 0 0 0 0 0 0;
-	setAttr -s 9 ".ots[0:8]"  16 0 0 0 0 0 0 0 
-		0;
 createNode animCurveTL -n "ikHandle2_translateX";
 	rename -uid "EB13C427-4700-4CCA-4693-C78B4886879C";
 	setAttr ".tan" 16;
@@ -18097,29 +18104,29 @@ createNode animCurveTA -n "WaistUpper_rotateX";
 	rename -uid "5EAD93B3-464D-564E-0CA4-BBA7D58A9707";
 	setAttr ".tan" 16;
 	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  0 0 270 -2.27642684997255;
-	setAttr -s 2 ".kot[0:1]"  5 5;
-	setAttr -s 2 ".kox[0:1]"  0 0;
-	setAttr -s 2 ".koy[0:1]"  0 0;
-	setAttr -s 2 ".ots[0:1]"  16 0;
+	setAttr -s 3 ".ktv[0:2]"  0 0 270 -2.27642684997255 912 2.2493055229347751;
+	setAttr -s 3 ".kot[0:2]"  5 5 5;
+	setAttr -s 3 ".kox[0:2]"  0 0 0;
+	setAttr -s 3 ".koy[0:2]"  0 0 0;
+	setAttr -s 3 ".ots[0:2]"  16 0 0;
 createNode animCurveTA -n "WaistUpper_rotateY";
 	rename -uid "7FAD91C8-4BDD-B5E4-DE52-B8B3C490938C";
 	setAttr ".tan" 16;
 	setAttr ".wgt" no;
-	setAttr ".ktv[0]"  0 0;
-	setAttr ".kot[0]"  5;
-	setAttr ".kox[0]"  0;
-	setAttr ".koy[0]"  0;
-	setAttr ".ots[0]"  16;
+	setAttr -s 2 ".ktv[0:1]"  0 0 912 0.36716833371249019;
+	setAttr -s 2 ".kot[0:1]"  5 5;
+	setAttr -s 2 ".kox[0:1]"  0 0;
+	setAttr -s 2 ".koy[0:1]"  0 0;
+	setAttr -s 2 ".ots[0:1]"  16 0;
 createNode animCurveTA -n "WaistUpper_rotateZ";
 	rename -uid "CBB9BEFA-40F6-85CD-919B-A1892DAC12D3";
 	setAttr ".tan" 16;
 	setAttr ".wgt" no;
-	setAttr ".ktv[0]"  0 0;
-	setAttr ".kot[0]"  5;
-	setAttr ".kox[0]"  0;
-	setAttr ".koy[0]"  0;
-	setAttr ".ots[0]"  16;
+	setAttr -s 2 ".ktv[0:1]"  0 0 912 -2.9161315827245065;
+	setAttr -s 2 ".kot[0:1]"  5 5;
+	setAttr -s 2 ".kox[0:1]"  0 0;
+	setAttr -s 2 ".koy[0:1]"  0 0;
+	setAttr -s 2 ".ots[0:1]"  16 0;
 createNode animCurveTU -n "Spine1_visibility1";
 	rename -uid "97F2DBAD-4A0C-7FEA-88A2-E295B337341F";
 	setAttr ".tan" 9;
@@ -18133,29 +18140,29 @@ createNode animCurveTA -n "Spine1_rotateX";
 	rename -uid "D8522B07-474D-9E21-9845-7C80DC5C0D40";
 	setAttr ".tan" 16;
 	setAttr ".wgt" no;
-	setAttr ".ktv[0]"  0 0;
-	setAttr ".kot[0]"  5;
-	setAttr ".kox[0]"  0;
-	setAttr ".koy[0]"  0;
-	setAttr ".ots[0]"  16;
+	setAttr -s 2 ".ktv[0:1]"  0 0 922 -0.12365831837644238;
+	setAttr -s 2 ".kot[0:1]"  5 5;
+	setAttr -s 2 ".kox[0:1]"  0 0;
+	setAttr -s 2 ".koy[0:1]"  0 0;
+	setAttr -s 2 ".ots[0:1]"  16 0;
 createNode animCurveTA -n "Spine1_rotateY";
 	rename -uid "A60E2EF6-4B96-B1FE-02D4-FEAB2A592B8E";
 	setAttr ".tan" 16;
 	setAttr ".wgt" no;
-	setAttr ".ktv[0]"  0 0;
-	setAttr ".kot[0]"  5;
-	setAttr ".kox[0]"  0;
-	setAttr ".koy[0]"  0;
-	setAttr ".ots[0]"  16;
+	setAttr -s 2 ".ktv[0:1]"  0 0 922 -0.0079436581530762176;
+	setAttr -s 2 ".kot[0:1]"  5 5;
+	setAttr -s 2 ".kox[0:1]"  0 0;
+	setAttr -s 2 ".koy[0:1]"  0 0;
+	setAttr -s 2 ".ots[0:1]"  16 0;
 createNode animCurveTA -n "Spine1_rotateZ";
 	rename -uid "D94F6E76-459E-B55E-B057-7B96EB38D902";
 	setAttr ".tan" 16;
 	setAttr ".wgt" no;
-	setAttr ".ktv[0]"  0 0;
-	setAttr ".kot[0]"  5;
-	setAttr ".kox[0]"  0;
-	setAttr ".koy[0]"  0;
-	setAttr ".ots[0]"  16;
+	setAttr -s 2 ".ktv[0:1]"  0 0 922 0.11714848966980987;
+	setAttr -s 2 ".kot[0:1]"  5 5;
+	setAttr -s 2 ".kox[0:1]"  0 0;
+	setAttr -s 2 ".koy[0:1]"  0 0;
+	setAttr -s 2 ".ots[0:1]"  16 0;
 createNode animCurveTU -n "SpineShoulders_visibility";
 	rename -uid "8ECC1664-43FA-2647-732F-5CB3AB77156A";
 	setAttr ".tan" 9;
@@ -18268,36 +18275,39 @@ createNode animCurveTA -n "Head_rotateX";
 	rename -uid "95628C4A-4C99-6AC1-5C04-3095AF286F86";
 	setAttr ".tan" 16;
 	setAttr ".wgt" no;
-	setAttr -s 13 ".ktv[0:12]"  0 0 42 7.1726841638825913 116 12.934016184120706
+	setAttr -s 16 ".ktv[0:15]"  0 0 42 7.1726841638825913 116 12.934016184120706
 		 199 1.8435302505993325 370 -7.0719970854816321 390 5.9647598217619633 462 17.757906892505396
 		 546 9.7336506374563641 594 1.1288119333834954 685 8.2920058975533379 706 9.2759517622806023
-		 770 12.406962783787385 785 12.794443752059813;
-	setAttr -s 13 ".kot[0:12]"  5 5 5 5 5 5 5 5 
-		5 5 5 5 5;
-	setAttr -s 13 ".kox[0:12]"  0 0 0 0 0 0 0 0 0 0 0 0 0;
-	setAttr -s 13 ".koy[0:12]"  0 0 0 0 0 0 0 0 0 0 0 0 0;
-	setAttr -s 13 ".ots[0:12]"  16 0 0 0 0 0 0 0 
-		0 0 0 0 0;
+		 770 12.406962783787385 785 12.794443752059815 839 12.50967081900251 890 4.9444385502297035
+		 901 1.432377410284531;
+	setAttr -s 16 ".kot[0:15]"  5 5 5 5 5 5 5 5 
+		5 5 5 5 5 5 5 5;
+	setAttr -s 16 ".kox[0:15]"  0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0;
+	setAttr -s 16 ".koy[0:15]"  0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0;
+	setAttr -s 16 ".ots[0:15]"  16 0 0 0 0 0 0 0 
+		0 0 0 0 0 0 0 0;
 createNode animCurveTA -n "Head_rotateY";
 	rename -uid "BC1DD510-420C-0A05-05E1-BEA98F51778A";
 	setAttr ".tan" 16;
 	setAttr ".wgt" no;
-	setAttr -s 6 ".ktv[0:5]"  0 -12.390416973011684 42 -12.264923124646289
-		 116 -13.126270717266337 706 -29.385957230151792 770 4.7511265909209826 785 14.790974779550256;
-	setAttr -s 6 ".kot[0:5]"  5 5 5 5 5 5;
-	setAttr -s 6 ".kox[0:5]"  0 0 0 0 0 0;
-	setAttr -s 6 ".koy[0:5]"  0 0 0 0 0 0;
-	setAttr -s 6 ".ots[0:5]"  16 0 0 0 0 0;
+	setAttr -s 8 ".ktv[0:7]"  0 -12.390416973011684 42 -12.264923124646289
+		 116 -13.126270717266337 706 -29.385957230151792 770 4.7511265909209834 785 14.790974779550256
+		 839 8.6936568304368471 901 1.4185850593354774;
+	setAttr -s 8 ".kot[0:7]"  5 5 5 5 5 5 5 5;
+	setAttr -s 8 ".kox[0:7]"  0 0 0 0 0 0 0 0;
+	setAttr -s 8 ".koy[0:7]"  0 0 0 0 0 0 0 0;
+	setAttr -s 8 ".ots[0:7]"  16 0 0 0 0 0 0 0;
 createNode animCurveTA -n "Head_rotateZ";
 	rename -uid "68ACBB4F-4C63-798C-90CC-929E5F2B26BD";
 	setAttr ".tan" 16;
 	setAttr ".wgt" no;
-	setAttr -s 6 ".ktv[0:5]"  0 0 42 -8.2888311612202408 116 -0.29532171217569392
-		 706 -2.9816723910797722 770 2.2758821758116827 785 4.5500080404067171;
-	setAttr -s 6 ".kot[0:5]"  5 5 5 5 5 5;
-	setAttr -s 6 ".kox[0:5]"  0 0 0 0 0 0;
-	setAttr -s 6 ".koy[0:5]"  0 0 0 0 0 0;
-	setAttr -s 6 ".ots[0:5]"  16 0 0 0 0 0;
+	setAttr -s 8 ".ktv[0:7]"  0 0 42 -8.2888311612202408 116 -0.29532171217569392
+		 706 -2.9816723910797722 770 2.2758821758116827 785 4.5500080404067171 839 3.1527510410049162
+		 901 2.9859622283151324;
+	setAttr -s 8 ".kot[0:7]"  5 5 5 5 5 5 5 5;
+	setAttr -s 8 ".kox[0:7]"  0 0 0 0 0 0 0 0;
+	setAttr -s 8 ".koy[0:7]"  0 0 0 0 0 0 0 0;
+	setAttr -s 8 ".ots[0:7]"  16 0 0 0 0 0 0 0;
 createNode animCurveTU -n "Head_scaleX";
 	rename -uid "C7C88431-4350-76CB-CD0F-DAA3E74C5C7A";
 	setAttr ".tan" 16;
@@ -29305,8 +29315,8 @@ createNode animCurveTU -n "effector2_blendIKWristJointL1";
 	setAttr ".koy[0]"  0;
 	setAttr ".ots[0]"  16;
 select -ne :time1;
-	setAttr ".o" 857;
-	setAttr ".unw" 857;
+	setAttr ".o" 910;
+	setAttr ".unw" 910;
 select -ne :hardwareRenderingGlobals;
 	setAttr ".otfna" -type "stringArray" 22 "NURBS Curves" "NURBS Surfaces" "Polygons" "Subdiv Surface" "Particles" "Particle Instance" "Fluids" "Strokes" "Image Planes" "UI" "Lights" "Cameras" "Locators" "Joints" "IK Handles" "Deformers" "Motion Trails" "Components" "Hair Systems" "Follicles" "Misc. UI" "Ornaments"  ;
 	setAttr ".otfva" -type "Int32Array" 22 0 1 1 1 1 1
