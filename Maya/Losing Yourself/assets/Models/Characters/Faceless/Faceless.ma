@@ -1,6 +1,6 @@
 //Maya ASCII 2026 scene
 //Name: Faceless.ma
-//Last modified: Thu, Dec 17, 2026 12:59:37 AM
+//Last modified: Thu, Dec 17, 2026 02:18:20 AM
 //Codeset: 1252
 file -rdi 1 -ns "BaseChar2" -rfn "BaseChar2RN" -op "v=0;" -typ "mayaAscii" "D:/Schoolwork/GAMES3660/LosingYourself/Maya/Losing Yourself//assets/Models/Characters/Base/BaseChar2.ma";
 file -r -ns "BaseChar2" -dr 1 -rfn "BaseChar2RN" -op "v=0;" -typ "mayaAscii" "D:/Schoolwork/GAMES3660/LosingYourself/Maya/Losing Yourself//assets/Models/Characters/Base/BaseChar2.ma";
@@ -16,16 +16,16 @@ fileInfo "product" "Maya 2026";
 fileInfo "version" "2026";
 fileInfo "cutIdentifier" "202510291147-60ec9eda33";
 fileInfo "osv" "Windows 11 Pro v2009 (Build: 26300)";
-fileInfo "UUID" "479CF626-4888-7228-AC26-A9AA0F0C5E19";
+fileInfo "UUID" "C0220046-4953-1E73-F83A-72A6CF6AAD95";
 createNode transform -s -n "persp";
 	rename -uid "E06E3B13-4660-EEB8-859C-188C9E0028DB";
-	setAttr ".t" -type "double3" 212.27912177324629 215.3548941639466 292.55907016980962 ;
-	setAttr ".r" -type "double3" -15.33835275409082 -2485.7999999981798 9.6137993699159006e-16 ;
+	setAttr ".t" -type "double3" 372.7087314793132 253.45536876177098 284.84419407688762 ;
+	setAttr ".r" -type "double3" -24.338352754090668 -2464.1999999981199 0 ;
 createNode camera -s -n "perspShape" -p "persp";
 	rename -uid "C649B645-4C9F-AA99-8D27-38AC36581DB6";
 	setAttr -k off ".v";
 	setAttr ".fl" 34.999999999999993;
-	setAttr ".coi" 369.44158632870875;
+	setAttr ".coi" 474.74429773499253;
 	setAttr ".imn" -type "string" "persp";
 	setAttr ".den" -type "string" "persp_depth";
 	setAttr ".man" -type "string" "persp_mask";
@@ -81,7 +81,7 @@ createNode camera -s -n "sideShape" -p "side";
 createNode transform -n "Faceless";
 	rename -uid "548F9723-408D-5A47-66F6-0A89D610E28E";
 createNode fosterParent -n "BaseChar2RNfosterParent1";
-	rename -uid "79D307D4-4626-B5CD-2F18-3BB502A34452";
+	rename -uid "3604093E-4FA2-FEBF-F65F-328361226A8E";
 createNode transform -n "BodyMeshSmol" -p "BaseChar2RNfosterParent1";
 	rename -uid "60BE58DC-4723-708E-396A-0191811771E7";
 	addAttr -is true -ci true -k true -sn "currentUVSet" -ln "currentUVSet" -dt "string";
@@ -10655,220 +10655,221 @@ createNode mesh -n "HoodieShapeOrig" -p "Hoodie";
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
 	setAttr ".vcs" 2;
 createNode lightLinker -s -n "lightLinker1";
-	rename -uid "5224415D-47B4-6B0B-552A-3EB54266DC34";
-	setAttr -s 6 ".lnk";
-	setAttr -s 6 ".slnk";
+	rename -uid "C3AB7B37-44C4-9624-C9FF-78BCACAEDEFC";
+	setAttr -s 7 ".lnk";
+	setAttr -s 7 ".slnk";
 createNode shapeEditorManager -n "shapeEditorManager";
-	rename -uid "243C3131-4767-BD67-747E-5C90EB7C21D5";
+	rename -uid "28246132-4E4A-B86B-69C5-AA97FFA940F6";
 createNode poseInterpolatorManager -n "poseInterpolatorManager";
-	rename -uid "BD7BCB59-4AC7-0A53-C7A5-E0AC99890687";
+	rename -uid "12BE387A-4A41-959F-8BC8-BE998965EB2A";
 createNode displayLayerManager -n "layerManager";
-	rename -uid "239A182E-4D88-3853-24B7-4C99F29E8223";
+	rename -uid "41655D21-42D1-6ACB-8378-A29C9AA7BF09";
 createNode displayLayer -n "defaultLayer";
 	rename -uid "D245804E-4BEF-FB07-7751-A986E453886B";
 	setAttr ".ufem" -type "stringArray" 0  ;
 createNode renderLayerManager -n "renderLayerManager";
-	rename -uid "5DD991E9-4AD8-660D-71D8-47BA10C7EF6B";
+	rename -uid "A8DAB0F7-4BF0-83F4-CCB2-30902B99E1A8";
 createNode renderLayer -n "defaultRenderLayer";
 	rename -uid "5B563E89-4756-2032-9E49-0BAE8810AE5D";
 	setAttr ".g" yes;
 createNode reference -n "BaseChar2RN";
 	rename -uid "50C8F924-4DB8-F79B-CA81-6F8E65BA39A9";
-	setAttr -s 191 ".phl";
-	setAttr ".phl[1]" 0;
-	setAttr ".phl[2]" 0;
-	setAttr ".phl[3]" 0;
-	setAttr ".phl[4]" 0;
-	setAttr ".phl[5]" 0;
-	setAttr ".phl[6]" 0;
-	setAttr ".phl[7]" 0;
-	setAttr ".phl[8]" 0;
-	setAttr ".phl[9]" 0;
-	setAttr ".phl[10]" 0;
-	setAttr ".phl[11]" 0;
-	setAttr ".phl[12]" 0;
-	setAttr ".phl[13]" 0;
-	setAttr ".phl[14]" 0;
-	setAttr ".phl[15]" 0;
-	setAttr ".phl[16]" 0;
-	setAttr ".phl[17]" 0;
-	setAttr ".phl[18]" 0;
-	setAttr ".phl[19]" 0;
-	setAttr ".phl[20]" 0;
-	setAttr ".phl[21]" 0;
-	setAttr ".phl[22]" 0;
-	setAttr ".phl[23]" 0;
-	setAttr ".phl[24]" 0;
-	setAttr ".phl[25]" 0;
-	setAttr ".phl[26]" 0;
-	setAttr ".phl[27]" 0;
-	setAttr ".phl[28]" 0;
-	setAttr ".phl[29]" 0;
-	setAttr ".phl[30]" 0;
-	setAttr ".phl[31]" 0;
-	setAttr ".phl[32]" 0;
-	setAttr ".phl[33]" 0;
-	setAttr ".phl[34]" 0;
-	setAttr ".phl[35]" 0;
-	setAttr ".phl[36]" 0;
-	setAttr ".phl[37]" 0;
-	setAttr ".phl[38]" 0;
-	setAttr ".phl[39]" 0;
-	setAttr ".phl[40]" 0;
-	setAttr ".phl[41]" 0;
-	setAttr ".phl[42]" 0;
-	setAttr ".phl[43]" 0;
-	setAttr ".phl[44]" 0;
-	setAttr ".phl[45]" 0;
-	setAttr ".phl[46]" 0;
-	setAttr ".phl[47]" 0;
-	setAttr ".phl[48]" 0;
-	setAttr ".phl[49]" 0;
-	setAttr ".phl[50]" 0;
-	setAttr ".phl[51]" 0;
-	setAttr ".phl[52]" 0;
-	setAttr ".phl[53]" 0;
-	setAttr ".phl[54]" 0;
-	setAttr ".phl[55]" 0;
-	setAttr ".phl[56]" 0;
-	setAttr ".phl[57]" 0;
-	setAttr ".phl[58]" 0;
-	setAttr ".phl[59]" 0;
-	setAttr ".phl[60]" 0;
-	setAttr ".phl[61]" 0;
-	setAttr ".phl[62]" 0;
-	setAttr ".phl[63]" 0;
-	setAttr ".phl[64]" 0;
-	setAttr ".phl[65]" 0;
-	setAttr ".phl[66]" 0;
-	setAttr ".phl[67]" 0;
-	setAttr ".phl[68]" 0;
-	setAttr ".phl[69]" 0;
-	setAttr ".phl[70]" 0;
-	setAttr ".phl[71]" 0;
-	setAttr ".phl[72]" 0;
-	setAttr ".phl[73]" 0;
-	setAttr ".phl[74]" 0;
-	setAttr ".phl[75]" 0;
-	setAttr ".phl[76]" 0;
-	setAttr ".phl[77]" 0;
-	setAttr ".phl[78]" 0;
-	setAttr ".phl[79]" 0;
-	setAttr ".phl[80]" 0;
-	setAttr ".phl[81]" 0;
-	setAttr ".phl[82]" 0;
-	setAttr ".phl[83]" 0;
-	setAttr ".phl[84]" 0;
-	setAttr ".phl[85]" 0;
-	setAttr ".phl[86]" 0;
-	setAttr ".phl[87]" 0;
-	setAttr ".phl[88]" 0;
-	setAttr ".phl[89]" 0;
-	setAttr ".phl[90]" 0;
-	setAttr ".phl[91]" 0;
-	setAttr ".phl[92]" 0;
-	setAttr ".phl[93]" 0;
-	setAttr ".phl[94]" 0;
-	setAttr ".phl[95]" 0;
-	setAttr ".phl[96]" 0;
-	setAttr ".phl[97]" 0;
-	setAttr ".phl[98]" 0;
-	setAttr ".phl[99]" 0;
-	setAttr ".phl[100]" 0;
-	setAttr ".phl[101]" 0;
-	setAttr ".phl[102]" 0;
-	setAttr ".phl[103]" 0;
-	setAttr ".phl[104]" 0;
-	setAttr ".phl[105]" 0;
-	setAttr ".phl[106]" 0;
-	setAttr ".phl[107]" 0;
-	setAttr ".phl[108]" 0;
-	setAttr ".phl[109]" 0;
-	setAttr ".phl[110]" 0;
-	setAttr ".phl[111]" 0;
-	setAttr ".phl[112]" 0;
-	setAttr ".phl[113]" 0;
-	setAttr ".phl[114]" 0;
-	setAttr ".phl[115]" 0;
-	setAttr ".phl[116]" 0;
-	setAttr ".phl[117]" 0;
-	setAttr ".phl[118]" 0;
-	setAttr ".phl[119]" 0;
-	setAttr ".phl[120]" 0;
-	setAttr ".phl[121]" 0;
-	setAttr ".phl[122]" 0;
-	setAttr ".phl[123]" 0;
-	setAttr ".phl[124]" 0;
-	setAttr ".phl[125]" 0;
-	setAttr ".phl[126]" 0;
-	setAttr ".phl[127]" 0;
-	setAttr ".phl[128]" 0;
-	setAttr ".phl[129]" 0;
-	setAttr ".phl[130]" 0;
-	setAttr ".phl[131]" 0;
-	setAttr ".phl[132]" 0;
-	setAttr ".phl[133]" 0;
-	setAttr ".phl[134]" 0;
-	setAttr ".phl[135]" 0;
-	setAttr ".phl[136]" 0;
-	setAttr ".phl[137]" 0;
-	setAttr ".phl[138]" 0;
-	setAttr ".phl[139]" 0;
-	setAttr ".phl[140]" 0;
-	setAttr ".phl[141]" 0;
-	setAttr ".phl[142]" 0;
-	setAttr ".phl[143]" 0;
-	setAttr ".phl[144]" 0;
-	setAttr ".phl[145]" 0;
-	setAttr ".phl[146]" 0;
-	setAttr ".phl[147]" 0;
-	setAttr ".phl[148]" 0;
-	setAttr ".phl[149]" 0;
-	setAttr ".phl[150]" 0;
-	setAttr ".phl[151]" 0;
-	setAttr ".phl[152]" 0;
-	setAttr ".phl[153]" 0;
-	setAttr ".phl[154]" 0;
-	setAttr ".phl[155]" 0;
-	setAttr ".phl[156]" 0;
-	setAttr ".phl[157]" 0;
-	setAttr ".phl[158]" 0;
-	setAttr ".phl[159]" 0;
-	setAttr ".phl[160]" 0;
-	setAttr ".phl[161]" 0;
-	setAttr ".phl[162]" 0;
-	setAttr ".phl[163]" 0;
-	setAttr ".phl[164]" 0;
-	setAttr ".phl[165]" 0;
-	setAttr ".phl[166]" 0;
-	setAttr ".phl[167]" 0;
-	setAttr ".phl[168]" 0;
-	setAttr ".phl[169]" 0;
-	setAttr ".phl[170]" 0;
-	setAttr ".phl[171]" 0;
-	setAttr ".phl[172]" 0;
-	setAttr ".phl[173]" 0;
-	setAttr ".phl[174]" 0;
-	setAttr ".phl[175]" 0;
-	setAttr ".phl[176]" 0;
-	setAttr ".phl[177]" 0;
-	setAttr ".phl[178]" 0;
-	setAttr ".phl[179]" 0;
-	setAttr ".phl[180]" 0;
-	setAttr ".phl[181]" 0;
-	setAttr ".phl[182]" 0;
-	setAttr ".phl[183]" 0;
-	setAttr ".phl[184]" 0;
-	setAttr ".phl[185]" 0;
-	setAttr ".phl[186]" 0;
-	setAttr ".phl[187]" 0;
-	setAttr ".phl[188]" 0;
-	setAttr ".phl[189]" 0;
+	setAttr -s 192 ".phl";
 	setAttr ".phl[190]" 0;
 	setAttr ".phl[191]" 0;
+	setAttr ".phl[192]" 0;
+	setAttr ".phl[193]" 0;
+	setAttr ".phl[194]" 0;
+	setAttr ".phl[195]" 0;
+	setAttr ".phl[196]" 0;
+	setAttr ".phl[197]" 0;
+	setAttr ".phl[198]" 0;
+	setAttr ".phl[199]" 0;
+	setAttr ".phl[200]" 0;
+	setAttr ".phl[201]" 0;
+	setAttr ".phl[202]" 0;
+	setAttr ".phl[203]" 0;
+	setAttr ".phl[204]" 0;
+	setAttr ".phl[205]" 0;
+	setAttr ".phl[206]" 0;
+	setAttr ".phl[207]" 0;
+	setAttr ".phl[208]" 0;
+	setAttr ".phl[209]" 0;
+	setAttr ".phl[210]" 0;
+	setAttr ".phl[211]" 0;
+	setAttr ".phl[212]" 0;
+	setAttr ".phl[213]" 0;
+	setAttr ".phl[214]" 0;
+	setAttr ".phl[215]" 0;
+	setAttr ".phl[216]" 0;
+	setAttr ".phl[217]" 0;
+	setAttr ".phl[218]" 0;
+	setAttr ".phl[219]" 0;
+	setAttr ".phl[220]" 0;
+	setAttr ".phl[221]" 0;
+	setAttr ".phl[222]" 0;
+	setAttr ".phl[223]" 0;
+	setAttr ".phl[224]" 0;
+	setAttr ".phl[225]" 0;
+	setAttr ".phl[226]" 0;
+	setAttr ".phl[227]" 0;
+	setAttr ".phl[228]" 0;
+	setAttr ".phl[229]" 0;
+	setAttr ".phl[230]" 0;
+	setAttr ".phl[231]" 0;
+	setAttr ".phl[232]" 0;
+	setAttr ".phl[233]" 0;
+	setAttr ".phl[234]" 0;
+	setAttr ".phl[235]" 0;
+	setAttr ".phl[236]" 0;
+	setAttr ".phl[237]" 0;
+	setAttr ".phl[238]" 0;
+	setAttr ".phl[239]" 0;
+	setAttr ".phl[240]" 0;
+	setAttr ".phl[241]" 0;
+	setAttr ".phl[242]" 0;
+	setAttr ".phl[243]" 0;
+	setAttr ".phl[244]" 0;
+	setAttr ".phl[245]" 0;
+	setAttr ".phl[246]" 0;
+	setAttr ".phl[247]" 0;
+	setAttr ".phl[248]" 0;
+	setAttr ".phl[249]" 0;
+	setAttr ".phl[250]" 0;
+	setAttr ".phl[251]" 0;
+	setAttr ".phl[252]" 0;
+	setAttr ".phl[253]" 0;
+	setAttr ".phl[254]" 0;
+	setAttr ".phl[255]" 0;
+	setAttr ".phl[256]" 0;
+	setAttr ".phl[257]" 0;
+	setAttr ".phl[258]" 0;
+	setAttr ".phl[259]" 0;
+	setAttr ".phl[260]" 0;
+	setAttr ".phl[261]" 0;
+	setAttr ".phl[262]" 0;
+	setAttr ".phl[263]" 0;
+	setAttr ".phl[264]" 0;
+	setAttr ".phl[265]" 0;
+	setAttr ".phl[266]" 0;
+	setAttr ".phl[267]" 0;
+	setAttr ".phl[268]" 0;
+	setAttr ".phl[269]" 0;
+	setAttr ".phl[270]" 0;
+	setAttr ".phl[271]" 0;
+	setAttr ".phl[272]" 0;
+	setAttr ".phl[273]" 0;
+	setAttr ".phl[274]" 0;
+	setAttr ".phl[275]" 0;
+	setAttr ".phl[276]" 0;
+	setAttr ".phl[277]" 0;
+	setAttr ".phl[278]" 0;
+	setAttr ".phl[279]" 0;
+	setAttr ".phl[280]" 0;
+	setAttr ".phl[281]" 0;
+	setAttr ".phl[282]" 0;
+	setAttr ".phl[283]" 0;
+	setAttr ".phl[284]" 0;
+	setAttr ".phl[285]" 0;
+	setAttr ".phl[286]" 0;
+	setAttr ".phl[287]" 0;
+	setAttr ".phl[288]" 0;
+	setAttr ".phl[289]" 0;
+	setAttr ".phl[290]" 0;
+	setAttr ".phl[291]" 0;
+	setAttr ".phl[292]" 0;
+	setAttr ".phl[293]" 0;
+	setAttr ".phl[294]" 0;
+	setAttr ".phl[295]" 0;
+	setAttr ".phl[296]" 0;
+	setAttr ".phl[297]" 0;
+	setAttr ".phl[298]" 0;
+	setAttr ".phl[299]" 0;
+	setAttr ".phl[300]" 0;
+	setAttr ".phl[301]" 0;
+	setAttr ".phl[302]" 0;
+	setAttr ".phl[303]" 0;
+	setAttr ".phl[304]" 0;
+	setAttr ".phl[305]" 0;
+	setAttr ".phl[306]" 0;
+	setAttr ".phl[307]" 0;
+	setAttr ".phl[308]" 0;
+	setAttr ".phl[309]" 0;
+	setAttr ".phl[310]" 0;
+	setAttr ".phl[311]" 0;
+	setAttr ".phl[312]" 0;
+	setAttr ".phl[313]" 0;
+	setAttr ".phl[314]" 0;
+	setAttr ".phl[315]" 0;
+	setAttr ".phl[316]" 0;
+	setAttr ".phl[317]" 0;
+	setAttr ".phl[318]" 0;
+	setAttr ".phl[319]" 0;
+	setAttr ".phl[320]" 0;
+	setAttr ".phl[321]" 0;
+	setAttr ".phl[322]" 0;
+	setAttr ".phl[323]" 0;
+	setAttr ".phl[324]" 0;
+	setAttr ".phl[325]" 0;
+	setAttr ".phl[326]" 0;
+	setAttr ".phl[327]" 0;
+	setAttr ".phl[328]" 0;
+	setAttr ".phl[329]" 0;
+	setAttr ".phl[330]" 0;
+	setAttr ".phl[331]" 0;
+	setAttr ".phl[332]" 0;
+	setAttr ".phl[333]" 0;
+	setAttr ".phl[334]" 0;
+	setAttr ".phl[335]" 0;
+	setAttr ".phl[336]" 0;
+	setAttr ".phl[337]" 0;
+	setAttr ".phl[338]" 0;
+	setAttr ".phl[339]" 0;
+	setAttr ".phl[340]" 0;
+	setAttr ".phl[341]" 0;
+	setAttr ".phl[342]" 0;
+	setAttr ".phl[343]" 0;
+	setAttr ".phl[344]" 0;
+	setAttr ".phl[345]" 0;
+	setAttr ".phl[346]" 0;
+	setAttr ".phl[347]" 0;
+	setAttr ".phl[348]" 0;
+	setAttr ".phl[349]" 0;
+	setAttr ".phl[350]" 0;
+	setAttr ".phl[351]" 0;
+	setAttr ".phl[352]" 0;
+	setAttr ".phl[353]" 0;
+	setAttr ".phl[354]" 0;
+	setAttr ".phl[355]" 0;
+	setAttr ".phl[356]" 0;
+	setAttr ".phl[357]" 0;
+	setAttr ".phl[358]" 0;
+	setAttr ".phl[359]" 0;
+	setAttr ".phl[360]" 0;
+	setAttr ".phl[361]" 0;
+	setAttr ".phl[362]" 0;
+	setAttr ".phl[363]" 0;
+	setAttr ".phl[364]" 0;
+	setAttr ".phl[365]" 0;
+	setAttr ".phl[366]" 0;
+	setAttr ".phl[367]" 0;
+	setAttr ".phl[368]" 0;
+	setAttr ".phl[369]" 0;
+	setAttr ".phl[370]" 0;
+	setAttr ".phl[371]" 0;
+	setAttr ".phl[372]" 0;
+	setAttr ".phl[373]" 0;
+	setAttr ".phl[374]" 0;
+	setAttr ".phl[375]" 0;
+	setAttr ".phl[376]" 0;
+	setAttr ".phl[377]" 0;
+	setAttr ".phl[378]" 0;
+	setAttr ".phl[379]" 0;
+	setAttr ".phl[380]" 0;
+	setAttr ".phl[381]" 0;
 	setAttr ".ed" -type "dataReferenceEdits" 
 		"BaseChar2RN"
-		"BaseChar2RN" 36
+		"BaseChar2RN" 37
 		2 "BaseChar2:skinCluster3" "wl[0:27].w" (" 18 0 0 1 0 2 0 3 0 4 0 5 0 6 0 7 0 8 0 9 0 10 1 11 0 12 0 13 0 14 0 15 0 16 0 17 0 18 0 0 1 0 2 0 3 0 4 0 5 0 6 0 7 0 8 0 9 0 10 1 11 0 12 0 13 0 14 0 15 0 16 0 17 0 18 0 0 1 0 2 0 3 0 4 0 5 0 6 0 7 0 8 0 9 0 10 0.94135316088795662 11 0 12 0.058646839112043381 13 0 14 0 15 0 16 0 17 0 18 0 0 1 0 2 0 3 0 4 0 5 0 6 0 7 0 8 0 9 0 10 0.71840000152587891 11 0 12 0 13 0 14 0 15 0.28159999847412109 16 0 17 0 18 0 0 1 0 2 0 3 0 4 0 5 0 6 0 7 0 8 0 9 0 10 0.62139999866485596 11 0 12 0.37860000133514404 13 0 14 0 15 0 16 0 17 0 18 0 0 1 0 2 0 3 0 4 0 5 0 6 0 7 0 8 0 9 0 10 0.63427197933197021 11 0 12 0.36572802066802979 13 0 14 0 15 0 16 0 17 0 18 0 0 1 0 2 0 3 0 4 0 5 0 6 0 7 0 8 0 9 0 10 0.62288856506347656 11 0 12 0.37711143493652344 13 0 14 0 15 0 16 0 17 0 18 0 0 1 0 2 0 3 0 4 0 5 0 6 0 7 0 8 0 9 0 10 0.65391966700553894 11 0 12 0.34608033299446106 13 0 14 0 15 0 16 0 17 0 18 0 0 1 0 2 0 3 0 4 0 5 0 6 0 7 0 8 0 9 0 10 0.94142810255289078 11 0 12 0.058571897447109222 13 0 14 0 15 0 16 0 17 0 18 0 0 1 0 2 0 3 0 4 0"
 		+ " 5 0 6 0 7 0 8 0 9 0 10 0.94170000031590462 11 0 12 0.058299999684095383 13 0 14 0 15 0 16 0 17 0 18 0 0 1 0 2 0 3 0 4 0 5 0 6 0 7 0 8 0 9 0 10 0.91640551388263702 11 0 12 0.083594486117362976 13 0 14 0 15 0 16 0 17 0 18 0 0 1 0 2 0 3 0 4 0 5 0 6 0 7 0 8 0 9 0 10 0.92160274088382721 11 0 12 0.078397259116172791 13 0 14 0 15 0 16 0 17 0 18 0 0 1 0 2 0 3 0 4 0 5 0 6 0 7 0 8 0 9 0 10 0.93479374796152115 11 0 12 0.065206252038478851 13 0 14 0 15 0 16 0 17 0 18 0 0 1 0 2 0 3 0 4 0 5 0 6 0 7 0 8 0 9 0 10 0.94009238854050636 11 0 12 0.059907611459493637 13 0 14 0 15 0 16 0 17 0 18 0 0 1 0 2 0 3 0 4 0 5 0 6 0 7 0 8 0 9 0 10 0.93857873231172562 11 0 12 0.061421267688274384 13 0 14 0 15 0 16 0 17 0 18 0 0 1 0 2 0 3 0 4 0 5 0 6 0 7 0 8 0 9 0 10 0.93488037586212158 11 0 12 0.065119624137878418 13 0 14 0 15 0 16 0 17 0 18 0 0 1 0 2 0 3 0 4 0 5 0 6 0 7 0 8 0 9 0 10 0.78557124611898277 11 0 12 0.21442875388101723 13 0 14 0 15 0 16 0 17 0 18 0 0 1 0 2 0 3 0 4 0 5 0 6 0 7 0 8 0 9 0 10 0.77772402381862049 11 0 12 0.22227597618"
 		+ "137951 13 0 14 0 15 0 16 0 17 0 18 0 0 1 0 2 0 3 0 4 0 5 0 6 0 7 0 8 0 9 0 10 0.76443142705130418 11 0 12 0.23556857294869593 13 0 14 0 15 0 16 0 17 0 18 0 0 1 0 2 0 3 0 4 0 5 0 6 0 7 0 8 0 9 0 10 0.76443142705130418 11 0 12 0.23556857294869593 13 0 14 0 15 0 16 0 17 0 18 0 0 1 0 2 0 3 0 4 0 5 0 6 0 7 0 8 0 9 0 10 1 11 0 12 0 13 0 14 0 15 0 16 0 17 0 18 0 0 1 0 2 0 3 0 4 0 5 0 6 0 7 0 8 0 9 0 10 1 11 0 12 0 13 0 14 0 15 0 16 0 17 0 18 0 0 1 0 2 0 3 0 4 0 5 0 6 0 7 0 8 0 9 0 10 1 11 0 12 0 13 0 14 0 15 0 16 0 17 0 18 0 0 1 0 2 0 3 0 4 0 5 0 6 0 7 0 8 0 9 0 10 1 11 0 12 0 13 0 14 0 15 0 16 0 17 0 18 0 0 1 0 2 0 3 0 4 0 5 0 6 0 7 0 8 0 9 0 10 0.73122123428822317 11 0 12 0 13 0 14 0 15 0.26877876571177683 16 0 17 0 18 0 0 1 0 2 0 3 0 4 0 5 0 6 0 7 0 8 0 9 0 10 0.73562178377243226 11 0 12 0 13 0 14 0 15 0.2643782162275678 16 0 17 0 18 0 0 1 0 2 0 3 0 4 0 5 0 6 0 7 0 8 0 9 0 10 0.72988314550210154 11 0 12 0 13 0 14 0 15 0.27011685449789846 16 0 17 0 14 0 0 1 0 2 0 3 0 4 0 5 0 6 0 7 0 8 0 9 0 10 0.72510960122789658 "
@@ -11019,439 +11020,437 @@ createNode reference -n "BaseChar2RN";
 		2 "BaseChar2:skinCluster3" "wl[972:995].w" (" 14 4 0 5 0 6 0 7 0 8 0 9 0 10 0 11 1 12 0 13 0 14 0 15 0 16 0 17 0 18 0 0 1 0 2 0 3 0 4 0 5 0 6 0 7 0 8 0 9 0 10 0 11 1 12 0 13 0 14 0 15 0 16 0 17 0 18 0 0 1 0 2 0 3 0 4 0 5 0 6 0 7 0 8 0 9 0 10 0 11 1 12 0 13 0 14 0 15 0 16 0 17 0 18 0 0 1 0 2 0 3 0 4 0 5 0 6 0 7 0 8 0 9 0 10 0 11 1 12 0 13 0 14 0 15 0 16 0 17 0 18 0 0 1 0 2 0 3 0 4 0 5 0 6 0 7 0 8 0 9 0 10 0 11 1 12 0 13 0 14 0 15 0 16 0 17 0 18 0 0 1 0 2 0 3 0 4 0 5 0 6 0 7 0 8 0 9 0 10 0 11 1 12 0 13 0 14 0 15 0 16 0 17 0 18 0 0 1 0 2 0 3 0 4 0 5 0 6 0 7 0 8 0 9 0 10 0 11 1 12 0 13 0 14 0 15 0 16 0 17 0 18 0 0 1 0 2 0 3 0 4 0 5 0 6 0 7 0 8 0 9 0 10 0 11 1 12 0 13 0 14 0 15 0 16 0 17 0 18 0 0 1 0 2 0 3 0 4 0 5 0 6 0 7 0 8 0 9 0 10 0 11 1 12 0 13 0 14 0 15 0 16 0 17 0 18 0 0 1 0 2 0 3 0 4 0 5 0 6 0 7 0 8 0 9 0 10 0 11 1 12 0 13 0 14 0 15 0 16 0 17 0 18 0 0 1 0 2 0 3 0 4 0 5 0 6 0 7 0 8 0 9 0 10 0 11 1 12 0 13 0 14 0 15 0 16 0 17 0 18 0 0 1 0 2 0 3 0 4 0 5 0 6 0 7 0 8 0 9 0 10 0 11 1 12 0 13 0 14 0 15 0 16 0 17 0 18 0 0 1 0 2 0 3 0 4 0 5 0 6 0 7 0 8 0 9 0 "
 		+ "10 0 11 1 12 0 13 0 14 0 15 0 16 0 17 0 18 0 0 1 0 2 0 3 0 4 0 5 0 6 0 7 0 8 0 9 0 10 0 11 1 12 0 13 0 14 0 15 0 16 0 17 0 18 0 0 1 0 2 0 3 0 4 0 5 0 6 0 7 0 8 0 9 0 10 0 11 1 12 0 13 0 14 0 15 0 16 0 17 0 18 0 0 1 0 2 0 3 0 4 0 5 0 6 0 7 0 8 0 9 0 10 0 11 1 12 0 13 0 14 0 15 0 16 0 17 0 18 0 0 1 0 2 0 3 0 4 0 5 0 6 0 7 0 8 0 9 0 10 0 11 1 12 0 13 0 14 0 15 0 16 0 17 0 18 0 0 1 0 2 0 3 0 4 0 5 0 6 0 7 0 8 0 9 0 10 0 11 1 12 0 13 0 14 0 15 0 16 0 17 0 18 0 0 1 0 2 0 3 0 4 0 5 0 6 0 7 0 8 0 9 0 10 0 11 1 12 0 13 0 14 0 15 0 16 0 17 0 18 0 0 1 0 2 0 3 0 4 0 5 0 6 0 7 0 8 0 9 0 10 0 11 1 12 0 13 0 14 0 15 0 16 0 17 0 18 0 0 1 0 2 0 3 0 4 0 5 0 6 0 7 0 8 0 9 0 10 0 11 1 12 0 13 0 14 0 15 0 16 0 17 0 18 0 0 1 0 2 0 3 0 4 0 5 0 6 0 7 0 8 0 9 0 10 0 11 1 12 0 13 0 14 0 15 0 16 0 17 0 18 0 0 1 0 2 0 3 0 4 0 5 0 6 0 7 0 8 0 9 0 10 0 11 1 12 0 13 0 14 0 15 0 16 0 17 0 18 0 0 1 0 2 0 3 0 4 0 5 0 6 0 7 0 8 0 9 0 10 0 11 1 12 0 13 0 14 0 15 0 16 0 17 0"
 		)
-		"BaseChar2RN" 405
-		0 "|BaseChar2:CharacterBase" "|Faceless" "-s -r "
-		0 "|BaseChar2RNfosterParent1|Hoodie" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Models" 
+		5 3 "BaseChar2RN" "BaseChar2:BodyShader.message" "BaseChar2RN.placeHolderList[190]" 
+		""
+		"BaseChar2RN" 404
+		0 "|BaseChar2RNfosterParent1|Hoodie" "|BaseChar2:CharacterBase|BaseChar2:Models" 
 		"-s -r "
-		0 "|BaseChar2RNfosterParent1|Shirt" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Models" 
+		0 "|BaseChar2RNfosterParent1|Shirt" "|BaseChar2:CharacterBase|BaseChar2:Models" 
 		"-s -r "
-		0 "|BaseChar2RNfosterParent1|BodyMeshSmol" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Models" 
+		0 "|BaseChar2RNfosterParent1|BodyMeshSmol" "|BaseChar2:CharacterBase|BaseChar2:Models" 
 		"-s -r "
-		1 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Settings|BaseChar2:PartsSettings" 
+		1 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Settings|BaseChar2:PartsSettings" 
 		"hoodieVisible" "hoodieVisible" " -ci 1 -min 0 -max 1 -at \"bool\""
-		1 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Settings|BaseChar2:PartsSettings" 
+		1 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Settings|BaseChar2:PartsSettings" 
 		"shirtVisible" "shirtVisible" " -ci 1 -min 0 -max 1 -at \"bool\""
-		1 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Settings|BaseChar2:PartsSettings" 
+		1 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Settings|BaseChar2:PartsSettings" 
 		"SmolBody" "SmolBody" " -ci 1 -min 0 -max 1 -at \"bool\""
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root" "useObjectColor" " 1"
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root" "useObjectColor" " 1"
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root" "objectColor" " 0"
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root" "bindPose" " -type \"matrix\" 0.11043152607484547 -0.99388373467361868 0 0 0 0 -1 0 0.99388373467361901 0.11043152607484556 0 0 0 76 0 1"
 		
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root" "objectColor" " 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root" "bindPose" " -type \"matrix\" 0.11043152607484547 -0.99388373467361868 0 0 0 0 -1 0 0.99388373467361901 0.11043152607484556 0 0 0 76 0 1"
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root" "lockInfluenceWeights" " -k 1 0"
 		
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root" "lockInfluenceWeights" 
-		" -k 1 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips" "useObjectColor" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips" "useObjectColor" 
 		" 1"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips" "objectColor" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips" "objectColor" 
 		" 1"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips" "bindPose" 
-		" -type \"matrix\" -0.89442719099991619 -0.44721359549995832 0 0 0 0 -1 0 0.44721359549995726 -0.89442719099991397 0 0 0.041756209185753956 74.58137714386269579 0 1"
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips" "bindPose" " -type \"matrix\" -0.89442719099991619 -0.44721359549995832 0 0 0 0 -1 0 0.44721359549995726 -0.89442719099991397 0 0 0.041756209185753956 74.58137714386269579 0 1"
 		
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips" "lockInfluenceWeights" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips" "lockInfluenceWeights" 
 		" -k 1 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R" 
 		"useObjectColor" " 1"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R" 
 		"objectColor" " 2"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R" 
 		"bindPose" " -type \"matrix\" -0.050246167914295481 -0.99873686354811453 0 0 0 0 1 0 -0.99873686354811653 0.050246167914295703 0 0 -9.18559322989961125 76.46431050420578401 0 1"
 		
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R" 
 		"lockInfluenceWeights" " -k 1 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R|BaseChar2:Knee_R" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R|BaseChar2:Knee_R" 
 		"useObjectColor" " 1"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R|BaseChar2:Knee_R" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R|BaseChar2:Knee_R" 
 		"objectColor" " 3"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R|BaseChar2:Knee_R" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R|BaseChar2:Knee_R" 
 		"bindPose" " -type \"matrix\" -0.019996001199602629 -0.99980005998000587 0 0 0 0 1 0 -0.99980005998000632 0.019996001199602778 0 0 -10.56822145405587143 41.09014574197640002 0 1"
 		
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R|BaseChar2:Knee_R" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R|BaseChar2:Knee_R" 
 		"lockInfluenceWeights" " -k 1 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R|BaseChar2:Knee_R|BaseChar2:Ankle_R" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R|BaseChar2:Knee_R|BaseChar2:Ankle_R" 
 		"useObjectColor" " 1"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R|BaseChar2:Knee_R|BaseChar2:Ankle_R" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R|BaseChar2:Knee_R|BaseChar2:Ankle_R" 
 		"objectColor" " 4"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R|BaseChar2:Knee_R|BaseChar2:Ankle_R" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R|BaseChar2:Knee_R|BaseChar2:Ankle_R" 
 		"bindPose" " -type \"matrix\" -0.019996001199602622 -0.99980005998000554 0 0 0 0 1 0 -0.99980005998000721 0.019996001199602795 0 0 -11.92613130356343909 5.53946819392372447 0 1"
 		
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R|BaseChar2:Knee_R|BaseChar2:Ankle_R" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R|BaseChar2:Knee_R|BaseChar2:Ankle_R" 
 		"lockInfluenceWeights" " -k 1 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L" 
 		"useObjectColor" " 1"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L" 
 		"objectColor" " 2"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L" 
 		"bindPose" " -type \"matrix\" 0.06984435929239774 -0.99755790081329843 0 0 0 0 1 0 -0.99755790081329843 -0.06984435929239774 0 0 9.26910143023211575 76.46428843637526995 0 1"
 		
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L" 
 		"lockInfluenceWeights" " -k 1 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L|BaseChar2:Knee_L" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L|BaseChar2:Knee_L" 
 		"useObjectColor" " 1"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L|BaseChar2:Knee_L" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L|BaseChar2:Knee_L" 
 		"objectColor" " 3"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L|BaseChar2:Knee_L" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L|BaseChar2:Knee_L" 
 		"bindPose" " -type \"matrix\" 0.10000383060504296 -0.99498705210888039 0 0 0 0 1 0 -0.99498705210888039 -0.10000383060504296 0 0 10.29452065401843619 41.09047777365156406 0 1"
 		
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L|BaseChar2:Knee_L" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L|BaseChar2:Knee_L" 
 		"lockInfluenceWeights" " -k 1 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L|BaseChar2:Knee_L|BaseChar2:Ankle_L" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L|BaseChar2:Knee_L|BaseChar2:Ankle_L" 
 		"useObjectColor" " 1"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L|BaseChar2:Knee_L|BaseChar2:Ankle_L" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L|BaseChar2:Knee_L|BaseChar2:Ankle_L" 
 		"objectColor" " 4"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L|BaseChar2:Knee_L|BaseChar2:Ankle_L" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L|BaseChar2:Knee_L|BaseChar2:Ankle_L" 
 		"bindPose" " -type \"matrix\" 0.10000383060504285 -0.99498705210887928 0 0 0 0 1 0 -0.99498705210888039 -0.10000383060504296 0 0 11.56512068374821744 5.63309086468482434 0 1"
 		
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L|BaseChar2:Knee_L|BaseChar2:Ankle_L" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L|BaseChar2:Knee_L|BaseChar2:Ankle_L" 
 		"lockInfluenceWeights" " -k 1 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0" "useObjectColor" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0" "useObjectColor" 
 		" 1"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0" "objectColor" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0" "objectColor" 
 		" 1"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0" "bindPose" 
-		" -type \"matrix\" 0.029421584733453812 -0.99956709147098843 0 0 0 0 -1 0 0.99956709147099065 0.029421584733453951 0 0 -0.015650841721306465 76.53172072409806503 0 1"
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0" "bindPose" " -type \"matrix\" 0.029421584733453812 -0.99956709147098843 0 0 0 0 -1 0 0.99956709147099065 0.029421584733453951 0 0 -0.015650841721306465 76.53172072409806503 0 1"
 		
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0" "lockInfluenceWeights" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0" "lockInfluenceWeights" 
 		" -k 1 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1" 
 		"useObjectColor" " 1"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1" 
 		"objectColor" " 2"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1" 
 		"bindPose" " -type \"matrix\" -0.022415890859893373 0.99974873235076334 0 0 0 0 -1 0 -0.99974873235076334 -0.022415890859893442 0 0 -0.015650841721307075 91.90237586948828152 0 1"
 		
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1" 
 		"lockInfluenceWeights" " -k 1 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2" 
 		"useObjectColor" " 1"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2" 
 		"objectColor" " 3"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2" 
 		"bindPose" " -type \"matrix\" 0.027017161347913873 0.99963496987285372 0 0 0 0 -1 0 -0.99963496987285594 0.027017161347913862 0 0 -0.015650841721421983 114.6181380425096421 0 1"
 		
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2" 
 		"lockInfluenceWeights" " -k 1 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Neck" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Neck" 
 		"useObjectColor" " 1"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Neck" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Neck" 
 		"objectColor" " 4"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Neck" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Neck" 
 		"bindPose" " -type \"matrix\" 0.02701716134791397 0.99963496987285727 0 0 0 0 -1 0 -0.99963496987285372 0.027017161347913803 0 0 0.15977352760014757 128.05583225514035917 0 1"
 		
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Neck" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Neck" 
 		"lockInfluenceWeights" " -k 1 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R" 
 		"useObjectColor" " 1"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R" 
 		"objectColor" " 4"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R" 
 		"bindPose" " -type \"matrix\" -0.99986995253212252 0.016126934718259892 0 0 0 0 -1 0 -0.016126934718260027 -0.9998699525321264 0 0 -17.59853228707281758 121.56513059104274532 0 1"
 		
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R" 
 		"lockInfluenceWeights" " -k 1 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R" 
 		"useObjectColor" " 1"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R" 
 		"objectColor" " 5"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R" 
 		"bindPose" " -type \"matrix\" 1.00000000000000133 0 0 0 0 1.00000000000000044 0 0 0 0 0.99999999999999989 0 -36.72829635756990285 121.96418108436738237 0 1"
 		
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R" 
 		"lockInfluenceWeights" " -k 1 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R|BaseChar2:Wrist_R" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R|BaseChar2:Wrist_R" 
 		"useObjectColor" " 1"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R|BaseChar2:Wrist_R" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R|BaseChar2:Wrist_R" 
 		"objectColor" " 6"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R|BaseChar2:Wrist_R" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R|BaseChar2:Wrist_R" 
 		"bindPose" " -type \"matrix\" -0.99965391935284909 -0.026306682088234452 0 0 0 0 -1 0 0.026306682088234334 -0.99965391935284753 0 0 -67.05613379086653936 121.16608009928043543 0 1"
 		
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R|BaseChar2:Wrist_R" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R|BaseChar2:Wrist_R" 
 		"lockInfluenceWeights" " -k 1 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L" 
 		"useObjectColor" " 1"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L" 
 		"objectColor" " 4"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L" 
 		"bindPose" " -type \"matrix\" -0.99986995253212296 -0.016126934718260381 0 0 0 0 -1 0 0.016126934718260297 -0.99986995253212196 0 0 20.40146771291799865 121.56512566015467769 0 1"
 		
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L" 
 		"lockInfluenceWeights" " -k 1 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L" 
 		"useObjectColor" " 1"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L" 
 		"objectColor" " 5"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L" 
 		"bindPose" " -type \"matrix\" -0.99965391935284764 0.026306682088234407 0 0 0 0 -1 0 -0.02630668208823448 -0.99965391935284731 0 0 36.6969670371385206 121.9642256483206495 0 1"
 		
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L" 
 		"lockInfluenceWeights" " -k 1 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L|BaseChar2:Wrist_L" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L|BaseChar2:Wrist_L" 
 		"useObjectColor" " 1"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L|BaseChar2:Wrist_L" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L|BaseChar2:Wrist_L" 
 		"objectColor" " 6"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L|BaseChar2:Wrist_L" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L|BaseChar2:Wrist_L" 
 		"bindPose" " -type \"matrix\" -0.99965391935284642 0.026306682088234376 0 0 0 0 -1 0 -0.026306682088234487 -0.99965391935284753 0 0 67.02486746036157683 121.16612563718797446 0 1"
 		
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L|BaseChar2:Wrist_L" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L|BaseChar2:Wrist_L" 
 		"lockInfluenceWeights" " -k 1 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Models|BaseChar2:BodyMesh1" 
-		"visibility" " 1"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Models|BaseChar2:BodyMesh1|BaseChar2:BodyMesh1Shape" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Models|BaseChar2:BodyMesh1" "visibility" 
+		" 1"
+		2 "|BaseChar2:CharacterBase|BaseChar2:Models|BaseChar2:BodyMesh1|BaseChar2:BodyMesh1Shape" 
 		"visibility" " -k 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Models|BaseChar2:BodyMesh1|BaseChar2:BodyMesh1Shape" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Models|BaseChar2:BodyMesh1|BaseChar2:BodyMesh1Shape" 
 		"uvPivot" " -type \"double2\" 0.83569279313087463 0.50616752356290817"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Models|BaseChar2:BodyMesh1|BaseChar2:BodyMesh1Shape" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Models|BaseChar2:BodyMesh1|BaseChar2:BodyMesh1Shape" 
 		"pnts" " -s 16"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Models|BaseChar2:BodyMesh1|BaseChar2:BodyMesh1Shape" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Models|BaseChar2:BodyMesh1|BaseChar2:BodyMesh1Shape" 
 		"pt[49:52]" " -type \"float3\" 1.4901161e-07 3.5762787000000001e-07 2.9802322e-07 -1.7881393000000001e-07 -9.536743200000001e-07 7.1525574000000002e-07 -2.3841858000000002e-07 8.3446503e-07 -3.5762787000000001e-07 -5.9604644999999993e-07 -2.3841858000000002e-07 -1.1920929000000001e-07"
 		
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Models|BaseChar2:BodyMesh1|BaseChar2:BodyMesh1Shape" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Models|BaseChar2:BodyMesh1|BaseChar2:BodyMesh1Shape" 
 		"pt[57:68]" " -type \"float3\" 5.9604644999999993e-07 4.1723251000000004e-07 1.1920929000000001e-07 3.5762787000000001e-07 2.3841858000000002e-07 2.3841858000000002e-07 3.5762787000000001e-07 -1.3113022e-06 1.7881393000000001e-07 -3.8743018999999997e-07 -2.3841858000000002e-07 3.8743018999999997e-07 1.8477440000000001e-06 4.1723251000000004e-07 5.9604644999999993e-07 -2.3841858000000002e-07 1.1324882999999999e-06 4.7683716000000005e-07 2.3841858000000002e-07 1.4305114999999999e-06 -5.3644179999999997e-07 -4.1723251000000004e-07 -1.3113022e-06 -1.4901161e-07 -8.3446503e-07 1.3113022e-06 5.9604644999999993e-07 1.1920929000000001e-07 -1.0728835999999999e-06 -8.3446503e-07 2.9802322e-07 -2.3841858000000002e-07 -4.7683716000000005e-07 7.1525574000000002e-07 1.7881393000000001e-07 1.1920929000000001e-07"
 		
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Models|BaseChar2:Face1" "visibility" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Models|BaseChar2:Face1" "visibility" 
 		" 1"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Models|BaseChar2:Face1|BaseChar2:Face1ShapeOrig" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Models|BaseChar2:Face1|BaseChar2:Face1ShapeOrig" 
 		"uvPivot" " -type \"double2\" 0.5 0.49999997019767761"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig" "rotate" " -type \"double3\" 0 0 0"
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig" "rotate" " -type \"double3\" 0 0 0"
 		
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root" "rotate" 
-		" -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Settings" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root" "rotate" " -type \"double3\" 0 0 0"
+		
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Settings" 
 		"rotate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Settings|BaseChar2:KinematicSettings" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Settings|BaseChar2:KinematicSettings" 
 		"RArmIK" " -k 1 1"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Settings|BaseChar2:KinematicSettings" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Settings|BaseChar2:KinematicSettings" 
 		"LArmIK" " -k 1 1"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Settings|BaseChar2:KinematicSettings" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Settings|BaseChar2:KinematicSettings" 
 		"LLegIK" " -k 1 1"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Settings|BaseChar2:KinematicSettings" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Settings|BaseChar2:KinematicSettings" 
 		"RLegIK" " -k 1 1"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Settings|BaseChar2:PartsSettings" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Settings|BaseChar2:PartsSettings" 
 		"visibility" " 1"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Settings|BaseChar2:PartsSettings" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Settings|BaseChar2:PartsSettings" 
 		"bodyVisible" " -k 1 1"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Settings|BaseChar2:PartsSettings" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Settings|BaseChar2:PartsSettings" 
 		"faceVisible" " -k 1 1"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Settings|BaseChar2:PartsSettings" 
-		"hoodieVisible" " -k 1 1"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Settings|BaseChar2:PartsSettings" 
-		"shirtVisible" " -k 1 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Settings|BaseChar2:PartsSettings" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Settings|BaseChar2:PartsSettings" 
+		"hoodieVisible" " -k 1 0"
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Settings|BaseChar2:PartsSettings" 
+		"shirtVisible" " -k 1 1"
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Settings|BaseChar2:PartsSettings" 
 		"SmolBody" " -k 1 1"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:LeftLeg|BaseChar2:IKLegTarget_L" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:LeftLeg|BaseChar2:IKLegTarget_L" 
 		"rotate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:LeftLeg|BaseChar2:IKLegTarget_L|BaseChar2:ikHandle3" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:LeftLeg|BaseChar2:IKLegTarget_L|BaseChar2:ikHandle3" 
 		"rotate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:LeftLeg|BaseChar2:IKLegTarget_L|BaseChar2:ikHandle3|BaseChar2:ikHandle3_poleVectorConstraint1" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:LeftLeg|BaseChar2:IKLegTarget_L|BaseChar2:ikHandle3|BaseChar2:ikHandle3_poleVectorConstraint1" 
 		"rotate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:LeftLeg|BaseChar2:IKLegTarget_L|BaseChar2:ikHandle3|BaseChar2:ikHandle3_poleVectorConstraint1" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:LeftLeg|BaseChar2:IKLegTarget_L|BaseChar2:ikHandle3|BaseChar2:ikHandle3_poleVectorConstraint1" 
 		"rotateX" " -k 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:LeftLeg|BaseChar2:IKLegTarget_L|BaseChar2:ikHandle3|BaseChar2:ikHandle3_poleVectorConstraint1" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:LeftLeg|BaseChar2:IKLegTarget_L|BaseChar2:ikHandle3|BaseChar2:ikHandle3_poleVectorConstraint1" 
 		"rotateY" " -k 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:LeftLeg|BaseChar2:IKLegTarget_L|BaseChar2:ikHandle3|BaseChar2:ikHandle3_poleVectorConstraint1" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:LeftLeg|BaseChar2:IKLegTarget_L|BaseChar2:ikHandle3|BaseChar2:ikHandle3_poleVectorConstraint1" 
 		"rotateZ" " -k 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:LeftLeg|BaseChar2:IKKneeTarget_L" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:LeftLeg|BaseChar2:IKKneeTarget_L" 
 		"rotate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:RightLeg|BaseChar2:IKLegTarget_R" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:RightLeg|BaseChar2:IKLegTarget_R" 
 		"rotate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:RightLeg|BaseChar2:IKLegTarget_R|BaseChar2:ikHandle4" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:RightLeg|BaseChar2:IKLegTarget_R|BaseChar2:ikHandle4" 
 		"rotate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:RightLeg|BaseChar2:IKLegTarget_R|BaseChar2:ikHandle4|BaseChar2:ikHandle4_poleVectorConstraint1" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:RightLeg|BaseChar2:IKLegTarget_R|BaseChar2:ikHandle4|BaseChar2:ikHandle4_poleVectorConstraint1" 
 		"rotate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:RightLeg|BaseChar2:IKLegTarget_R|BaseChar2:ikHandle4|BaseChar2:ikHandle4_poleVectorConstraint1" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:RightLeg|BaseChar2:IKLegTarget_R|BaseChar2:ikHandle4|BaseChar2:ikHandle4_poleVectorConstraint1" 
 		"rotateX" " -k 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:RightLeg|BaseChar2:IKLegTarget_R|BaseChar2:ikHandle4|BaseChar2:ikHandle4_poleVectorConstraint1" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:RightLeg|BaseChar2:IKLegTarget_R|BaseChar2:ikHandle4|BaseChar2:ikHandle4_poleVectorConstraint1" 
 		"rotateY" " -k 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:RightLeg|BaseChar2:IKLegTarget_R|BaseChar2:ikHandle4|BaseChar2:ikHandle4_poleVectorConstraint1" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:RightLeg|BaseChar2:IKLegTarget_R|BaseChar2:ikHandle4|BaseChar2:ikHandle4_poleVectorConstraint1" 
 		"rotateZ" " -k 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:RightLeg|BaseChar2:IKKneeTarget_R" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:RightLeg|BaseChar2:IKKneeTarget_R" 
 		"rotate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:RightArm|BaseChar2:IKArmTarget_R" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:RightArm|BaseChar2:IKArmTarget_R" 
 		"translate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:RightArm|BaseChar2:IKArmTarget_R" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:RightArm|BaseChar2:IKArmTarget_R" 
 		"rotate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:RightArm|BaseChar2:IKArmTarget_R|BaseChar2:ikHandle1" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:RightArm|BaseChar2:IKArmTarget_R|BaseChar2:ikHandle1" 
 		"rotate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:RightArm|BaseChar2:IKArmTarget_R|BaseChar2:ikHandle1|BaseChar2:ikHandle1_poleVectorConstraint1" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:RightArm|BaseChar2:IKArmTarget_R|BaseChar2:ikHandle1|BaseChar2:ikHandle1_poleVectorConstraint1" 
 		"rotate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:RightArm|BaseChar2:IKArmTarget_R|BaseChar2:ikHandle1|BaseChar2:ikHandle1_poleVectorConstraint1" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:RightArm|BaseChar2:IKArmTarget_R|BaseChar2:ikHandle1|BaseChar2:ikHandle1_poleVectorConstraint1" 
 		"rotateX" " -k 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:RightArm|BaseChar2:IKArmTarget_R|BaseChar2:ikHandle1|BaseChar2:ikHandle1_poleVectorConstraint1" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:RightArm|BaseChar2:IKArmTarget_R|BaseChar2:ikHandle1|BaseChar2:ikHandle1_poleVectorConstraint1" 
 		"rotateY" " -k 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:RightArm|BaseChar2:IKArmTarget_R|BaseChar2:ikHandle1|BaseChar2:ikHandle1_poleVectorConstraint1" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:RightArm|BaseChar2:IKArmTarget_R|BaseChar2:ikHandle1|BaseChar2:ikHandle1_poleVectorConstraint1" 
 		"rotateZ" " -k 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:RightArm|BaseChar2:IKElbowTarget_R" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:RightArm|BaseChar2:IKElbowTarget_R" 
 		"rotate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:RightArm|BaseChar2:IKElbowTarget_R" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:RightArm|BaseChar2:IKElbowTarget_R" 
 		"rotatePivot" " -type \"double3\" -36.69254865029642332 121.88033443498889596 -23.66000209708805002"
 		
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:RightArm|BaseChar2:IKElbowTarget_R" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:RightArm|BaseChar2:IKElbowTarget_R" 
 		"rotatePivotTranslate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:group1|BaseChar2:IKElbowTarget_L" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:group1|BaseChar2:IKElbowTarget_L" 
 		"rotate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:group1|BaseChar2:IKArmTarget_L" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:group1|BaseChar2:IKArmTarget_L" 
 		"translate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:group1|BaseChar2:IKArmTarget_L" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:group1|BaseChar2:IKArmTarget_L" 
 		"rotate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:group1|BaseChar2:IKArmTarget_L|BaseChar2:ikHandle2" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:group1|BaseChar2:IKArmTarget_L|BaseChar2:ikHandle2" 
 		"rotate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:group1|BaseChar2:IKArmTarget_L|BaseChar2:ikHandle2|BaseChar2:ikHandle2_poleVectorConstraint1" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:group1|BaseChar2:IKArmTarget_L|BaseChar2:ikHandle2|BaseChar2:ikHandle2_poleVectorConstraint1" 
 		"rotate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:group1|BaseChar2:IKArmTarget_L|BaseChar2:ikHandle2|BaseChar2:ikHandle2_poleVectorConstraint1" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:group1|BaseChar2:IKArmTarget_L|BaseChar2:ikHandle2|BaseChar2:ikHandle2_poleVectorConstraint1" 
 		"rotateX" " -k 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:group1|BaseChar2:IKArmTarget_L|BaseChar2:ikHandle2|BaseChar2:ikHandle2_poleVectorConstraint1" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:group1|BaseChar2:IKArmTarget_L|BaseChar2:ikHandle2|BaseChar2:ikHandle2_poleVectorConstraint1" 
 		"rotateY" " -k 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:group1|BaseChar2:IKArmTarget_L|BaseChar2:ikHandle2|BaseChar2:ikHandle2_poleVectorConstraint1" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:IK|BaseChar2:group1|BaseChar2:IKArmTarget_L|BaseChar2:ikHandle2|BaseChar2:ikHandle2_poleVectorConstraint1" 
 		"rotateZ" " -k 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core" 
 		"rotate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips" 
 		"rotate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips|BaseChar2:FKLeg_R|BaseChar2:FKThigh_R" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips|BaseChar2:FKLeg_R|BaseChar2:FKThigh_R" 
 		"rotate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips|BaseChar2:FKLeg_R|BaseChar2:FKThigh_R|BaseChar2:FKKnee_R" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips|BaseChar2:FKLeg_R|BaseChar2:FKThigh_R|BaseChar2:FKKnee_R" 
 		"rotate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips|BaseChar2:FKLeg_R|BaseChar2:FKThigh_R|BaseChar2:FKKnee_R" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips|BaseChar2:FKLeg_R|BaseChar2:FKThigh_R|BaseChar2:FKKnee_R" 
 		"rotateY" " -k 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips|BaseChar2:FKLeg_R|BaseChar2:FKThigh_R|BaseChar2:FKKnee_R" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips|BaseChar2:FKLeg_R|BaseChar2:FKThigh_R|BaseChar2:FKKnee_R" 
 		"rotateZ" " -k 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips|BaseChar2:FKLeg_R|BaseChar2:FKThigh_R|BaseChar2:FKKnee_R|BaseChar2:FKAnkle_R" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips|BaseChar2:FKLeg_R|BaseChar2:FKThigh_R|BaseChar2:FKKnee_R|BaseChar2:FKAnkle_R" 
 		"rotate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips|BaseChar2:FKLeg_L|BaseChar2:FKThigh_L" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips|BaseChar2:FKLeg_L|BaseChar2:FKThigh_L" 
 		"rotate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips|BaseChar2:FKLeg_L|BaseChar2:FKThigh_L|BaseChar2:FKKnee_L" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips|BaseChar2:FKLeg_L|BaseChar2:FKThigh_L|BaseChar2:FKKnee_L" 
 		"rotate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips|BaseChar2:FKLeg_L|BaseChar2:FKThigh_L|BaseChar2:FKKnee_L" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips|BaseChar2:FKLeg_L|BaseChar2:FKThigh_L|BaseChar2:FKKnee_L" 
 		"rotateY" " -k 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips|BaseChar2:FKLeg_L|BaseChar2:FKThigh_L|BaseChar2:FKKnee_L" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips|BaseChar2:FKLeg_L|BaseChar2:FKThigh_L|BaseChar2:FKKnee_L" 
 		"rotateZ" " -k 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips|BaseChar2:FKLeg_L|BaseChar2:FKThigh_L|BaseChar2:FKKnee_L|BaseChar2:FKAnkle_L" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips|BaseChar2:FKLeg_L|BaseChar2:FKThigh_L|BaseChar2:FKKnee_L|BaseChar2:FKAnkle_L" 
 		"rotate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips|BaseChar2:IKLeg_L|BaseChar2:Joints|BaseChar2:IKHipJoint_L" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips|BaseChar2:IKLeg_L|BaseChar2:Joints|BaseChar2:IKHipJoint_L" 
 		"rotate" " -type \"double3\" -7.02868650395191352 -49.69665687782608643 -174.51279089005359424"
 		
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips|BaseChar2:IKLeg_L|BaseChar2:Joints|BaseChar2:IKHipJoint_L|BaseChar2:IKKneeJoint_L" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips|BaseChar2:IKLeg_L|BaseChar2:Joints|BaseChar2:IKHipJoint_L|BaseChar2:IKKneeJoint_L" 
 		"rotate" " -type \"double3\" 0 0 -7.12174144654127161"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips|BaseChar2:IKLeg_L|BaseChar2:Joints|BaseChar2:IKHipJoint_L|BaseChar2:IKKneeJoint_L|BaseChar2:IKAnkleJoint_L|BaseChar2:IKAnkleJoint_L_orientConstraint1" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips|BaseChar2:IKLeg_L|BaseChar2:Joints|BaseChar2:IKHipJoint_L|BaseChar2:IKKneeJoint_L|BaseChar2:IKAnkleJoint_L|BaseChar2:IKAnkleJoint_L_orientConstraint1" 
 		"rotate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips|BaseChar2:IKLeg_L|BaseChar2:Joints|BaseChar2:IKHipJoint_L|BaseChar2:IKKneeJoint_L|BaseChar2:IKAnkleJoint_L|BaseChar2:IKAnkleJoint_L_orientConstraint1" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips|BaseChar2:IKLeg_L|BaseChar2:Joints|BaseChar2:IKHipJoint_L|BaseChar2:IKKneeJoint_L|BaseChar2:IKAnkleJoint_L|BaseChar2:IKAnkleJoint_L_orientConstraint1" 
 		"rotateX" " -k 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips|BaseChar2:IKLeg_L|BaseChar2:Joints|BaseChar2:IKHipJoint_L|BaseChar2:IKKneeJoint_L|BaseChar2:IKAnkleJoint_L|BaseChar2:IKAnkleJoint_L_orientConstraint1" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips|BaseChar2:IKLeg_L|BaseChar2:Joints|BaseChar2:IKHipJoint_L|BaseChar2:IKKneeJoint_L|BaseChar2:IKAnkleJoint_L|BaseChar2:IKAnkleJoint_L_orientConstraint1" 
 		"rotateY" " -k 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips|BaseChar2:IKLeg_L|BaseChar2:Joints|BaseChar2:IKHipJoint_L|BaseChar2:IKKneeJoint_L|BaseChar2:IKAnkleJoint_L|BaseChar2:IKAnkleJoint_L_orientConstraint1" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips|BaseChar2:IKLeg_L|BaseChar2:Joints|BaseChar2:IKHipJoint_L|BaseChar2:IKKneeJoint_L|BaseChar2:IKAnkleJoint_L|BaseChar2:IKAnkleJoint_L_orientConstraint1" 
 		"rotateZ" " -k 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips|BaseChar2:IKLeg_L|BaseChar2:Joints|BaseChar2:IKHipJoint_L|BaseChar2:IKKneeJoint_L|BaseChar2:effector3" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips|BaseChar2:IKLeg_L|BaseChar2:Joints|BaseChar2:IKHipJoint_L|BaseChar2:IKKneeJoint_L|BaseChar2:effector3" 
 		"visibility" " 1"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips|BaseChar2:IKLeg_L|BaseChar2:Joints|BaseChar2:IKHipJoint_L|BaseChar2:IKKneeJoint_L|BaseChar2:effector3" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips|BaseChar2:IKLeg_L|BaseChar2:Joints|BaseChar2:IKHipJoint_L|BaseChar2:IKKneeJoint_L|BaseChar2:effector3" 
 		"rotate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips|BaseChar2:IKLeg_R|BaseChar2:Joints|BaseChar2:IKHipJoint_R" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips|BaseChar2:IKLeg_R|BaseChar2:Joints|BaseChar2:IKHipJoint_R" 
 		"rotate" " -type \"double3\" 1.34857906780831027 -0.044797205884521463 1.71735531748840842"
 		
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips|BaseChar2:IKLeg_R|BaseChar2:Joints|BaseChar2:IKHipJoint_R|BaseChar2:IKKneeJoint_R" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips|BaseChar2:IKLeg_R|BaseChar2:Joints|BaseChar2:IKHipJoint_R|BaseChar2:IKKneeJoint_R" 
 		"rotate" " -type \"double3\" 0 0 -3.8120926557761341"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips|BaseChar2:IKLeg_R|BaseChar2:Joints|BaseChar2:IKHipJoint_R|BaseChar2:IKKneeJoint_R|BaseChar2:IKAnkleJoint_R|BaseChar2:IKAnkleJoint_R_orientConstraint1" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips|BaseChar2:IKLeg_R|BaseChar2:Joints|BaseChar2:IKHipJoint_R|BaseChar2:IKKneeJoint_R|BaseChar2:IKAnkleJoint_R|BaseChar2:IKAnkleJoint_R_orientConstraint1" 
 		"rotate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips|BaseChar2:IKLeg_R|BaseChar2:Joints|BaseChar2:IKHipJoint_R|BaseChar2:IKKneeJoint_R|BaseChar2:IKAnkleJoint_R|BaseChar2:IKAnkleJoint_R_orientConstraint1" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips|BaseChar2:IKLeg_R|BaseChar2:Joints|BaseChar2:IKHipJoint_R|BaseChar2:IKKneeJoint_R|BaseChar2:IKAnkleJoint_R|BaseChar2:IKAnkleJoint_R_orientConstraint1" 
 		"rotateX" " -k 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips|BaseChar2:IKLeg_R|BaseChar2:Joints|BaseChar2:IKHipJoint_R|BaseChar2:IKKneeJoint_R|BaseChar2:IKAnkleJoint_R|BaseChar2:IKAnkleJoint_R_orientConstraint1" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips|BaseChar2:IKLeg_R|BaseChar2:Joints|BaseChar2:IKHipJoint_R|BaseChar2:IKKneeJoint_R|BaseChar2:IKAnkleJoint_R|BaseChar2:IKAnkleJoint_R_orientConstraint1" 
 		"rotateY" " -k 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips|BaseChar2:IKLeg_R|BaseChar2:Joints|BaseChar2:IKHipJoint_R|BaseChar2:IKKneeJoint_R|BaseChar2:IKAnkleJoint_R|BaseChar2:IKAnkleJoint_R_orientConstraint1" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips|BaseChar2:IKLeg_R|BaseChar2:Joints|BaseChar2:IKHipJoint_R|BaseChar2:IKKneeJoint_R|BaseChar2:IKAnkleJoint_R|BaseChar2:IKAnkleJoint_R_orientConstraint1" 
 		"rotateZ" " -k 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips|BaseChar2:IKLeg_R|BaseChar2:Joints|BaseChar2:IKHipJoint_R|BaseChar2:IKKneeJoint_R|BaseChar2:effector4" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips|BaseChar2:IKLeg_R|BaseChar2:Joints|BaseChar2:IKHipJoint_R|BaseChar2:IKKneeJoint_R|BaseChar2:effector4" 
 		"visibility" " 1"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips|BaseChar2:IKLeg_R|BaseChar2:Joints|BaseChar2:IKHipJoint_R|BaseChar2:IKKneeJoint_R|BaseChar2:effector4" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Hips|BaseChar2:IKLeg_R|BaseChar2:Joints|BaseChar2:IKHipJoint_R|BaseChar2:IKKneeJoint_R|BaseChar2:effector4" 
 		"rotate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper" 
 		"rotate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1" 
 		"rotate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders" 
 		"rotate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:NeckLow" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:NeckLow" 
 		"rotate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:Head" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:Head" 
 		"rotate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:Head|BaseChar2:Head_parentConstraint1" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:Head|BaseChar2:Head_parentConstraint1" 
 		"rotate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:Head|BaseChar2:Head_parentConstraint1" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:Head|BaseChar2:Head_parentConstraint1" 
 		"rotateX" " -k 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:Head|BaseChar2:Head_parentConstraint1" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:Head|BaseChar2:Head_parentConstraint1" 
 		"rotateY" " -k 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:Head|BaseChar2:Head_parentConstraint1" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:Head|BaseChar2:Head_parentConstraint1" 
 		"rotateZ" " -k 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:FKArm_L|BaseChar2:FKSShoulder_L" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:FKArm_L|BaseChar2:FKSShoulder_L" 
 		"translate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:FKArm_L|BaseChar2:FKSShoulder_L" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:FKArm_L|BaseChar2:FKSShoulder_L" 
 		"rotate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:FKArm_L|BaseChar2:FKSShoulder_L" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:FKArm_L|BaseChar2:FKSShoulder_L" 
 		"rotatePivot" " -type \"double3\" 20.25913612395586938 121.14974968191083349 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:FKArm_L|BaseChar2:FKSShoulder_L" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:FKArm_L|BaseChar2:FKSShoulder_L" 
 		"rotatePivotTranslate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:FKArm_L|BaseChar2:FKSShoulder_L|BaseChar2:FKElbow_L" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:FKArm_L|BaseChar2:FKSShoulder_L|BaseChar2:FKElbow_L" 
 		"translate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:FKArm_L|BaseChar2:FKSShoulder_L|BaseChar2:FKElbow_L" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:FKArm_L|BaseChar2:FKSShoulder_L|BaseChar2:FKElbow_L" 
 		"rotate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:FKArm_L|BaseChar2:FKSShoulder_L|BaseChar2:FKElbow_L" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:FKArm_L|BaseChar2:FKSShoulder_L|BaseChar2:FKElbow_L" 
 		"rotatePivot" " -type \"double3\" 36.69254865029782309 121.88033443500630426 0.29464651399892539"
 		
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:FKArm_L|BaseChar2:FKSShoulder_L|BaseChar2:FKElbow_L" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:FKArm_L|BaseChar2:FKSShoulder_L|BaseChar2:FKElbow_L" 
 		"rotatePivotTranslate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:FKArm_L|BaseChar2:FKSShoulder_L|BaseChar2:FKElbow_L|BaseChar2:FKWrist_L" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:FKArm_L|BaseChar2:FKSShoulder_L|BaseChar2:FKElbow_L|BaseChar2:FKWrist_L" 
 		"translate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:FKArm_L|BaseChar2:FKSShoulder_L|BaseChar2:FKElbow_L|BaseChar2:FKWrist_L" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:FKArm_L|BaseChar2:FKSShoulder_L|BaseChar2:FKElbow_L|BaseChar2:FKWrist_L" 
 		"rotate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:FKArm_L|BaseChar2:FKSShoulder_L|BaseChar2:FKElbow_L|BaseChar2:FKWrist_L" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:FKArm_L|BaseChar2:FKSShoulder_L|BaseChar2:FKElbow_L|BaseChar2:FKWrist_L" 
 		"rotatePivot" " -type \"double3\" 66.91122329713830652 121.22540826875655284 -0.038456538733540435"
 		
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:FKArm_L|BaseChar2:FKSShoulder_L|BaseChar2:FKElbow_L|BaseChar2:FKWrist_L" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:FKArm_L|BaseChar2:FKSShoulder_L|BaseChar2:FKElbow_L|BaseChar2:FKWrist_L" 
 		"rotatePivotTranslate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:FKArm_R|BaseChar2:FKSShoulder_R" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:FKArm_R|BaseChar2:FKSShoulder_R" 
 		"translate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:FKArm_R|BaseChar2:FKSShoulder_R" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:FKArm_R|BaseChar2:FKSShoulder_R" 
 		"rotate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:FKArm_R|BaseChar2:FKSShoulder_R" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:FKArm_R|BaseChar2:FKSShoulder_R" 
 		"rotatePivot" " -type \"double3\" -20.25913612395454777 121.14974968190854554 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:FKArm_R|BaseChar2:FKSShoulder_R" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:FKArm_R|BaseChar2:FKSShoulder_R" 
 		"rotatePivotTranslate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:FKArm_R|BaseChar2:FKSShoulder_R|BaseChar2:FKElbow_R" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:FKArm_R|BaseChar2:FKSShoulder_R|BaseChar2:FKElbow_R" 
 		"translate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:FKArm_R|BaseChar2:FKSShoulder_R|BaseChar2:FKElbow_R" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:FKArm_R|BaseChar2:FKSShoulder_R|BaseChar2:FKElbow_R" 
 		"rotate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:FKArm_R|BaseChar2:FKSShoulder_R|BaseChar2:FKElbow_R" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:FKArm_R|BaseChar2:FKSShoulder_R|BaseChar2:FKElbow_R" 
 		"rotatePivot" " -type \"double3\" -36.69254865029688517 121.88033443500401631 0.29464651400460029"
 		
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:FKArm_R|BaseChar2:FKSShoulder_R|BaseChar2:FKElbow_R" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:FKArm_R|BaseChar2:FKSShoulder_R|BaseChar2:FKElbow_R" 
 		"rotatePivotTranslate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:FKArm_R|BaseChar2:FKSShoulder_R|BaseChar2:FKElbow_R|BaseChar2:FKWrist_R" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:FKArm_R|BaseChar2:FKSShoulder_R|BaseChar2:FKElbow_R|BaseChar2:FKWrist_R" 
 		"translate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:FKArm_R|BaseChar2:FKSShoulder_R|BaseChar2:FKElbow_R|BaseChar2:FKWrist_R" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:FKArm_R|BaseChar2:FKSShoulder_R|BaseChar2:FKElbow_R|BaseChar2:FKWrist_R" 
 		"rotate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:FKArm_R|BaseChar2:FKSShoulder_R|BaseChar2:FKElbow_R|BaseChar2:FKWrist_R" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:FKArm_R|BaseChar2:FKSShoulder_R|BaseChar2:FKElbow_R|BaseChar2:FKWrist_R" 
 		"rotatePivot" " -type \"double3\" -66.91122329713734018 121.2254082687542649 -0.03845653872786553"
 		
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:FKArm_R|BaseChar2:FKSShoulder_R|BaseChar2:FKElbow_R|BaseChar2:FKWrist_R" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:FKArm_R|BaseChar2:FKSShoulder_R|BaseChar2:FKElbow_R|BaseChar2:FKWrist_R" 
 		"rotatePivotTranslate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:IKArm_R|BaseChar2:Joints|BaseChar2:IKShoulderJoint_R" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:IKArm_R|BaseChar2:Joints|BaseChar2:IKShoulderJoint_R" 
 		"rotate" " -type \"double3\" 3.45931136630291602 -1.62521354995735989 1.65333622990629969"
 		
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:IKArm_R|BaseChar2:Joints|BaseChar2:IKShoulderJoint_R|BaseChar2:IKElbowJoint_R" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:IKArm_R|BaseChar2:Joints|BaseChar2:IKShoulderJoint_R|BaseChar2:IKElbowJoint_R" 
 		"rotate" " -type \"double3\" 0 -2.4829133839312334 2.71627511792382936"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:IKArm_R|BaseChar2:Joints|BaseChar2:IKShoulderJoint_R|BaseChar2:IKElbowJoint_R|BaseChar2:IKWristJoint_R" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:IKArm_R|BaseChar2:Joints|BaseChar2:IKShoulderJoint_R|BaseChar2:IKElbowJoint_R|BaseChar2:IKWristJoint_R" 
 		"rotate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:IKArm_R|BaseChar2:Joints|BaseChar2:IKShoulderJoint_R|BaseChar2:IKElbowJoint_R|BaseChar2:effector1" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:IKArm_R|BaseChar2:Joints|BaseChar2:IKShoulderJoint_R|BaseChar2:IKElbowJoint_R|BaseChar2:effector1" 
 		"visibility" " 1"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:IKArm_R|BaseChar2:Joints|BaseChar2:IKShoulderJoint_R|BaseChar2:IKElbowJoint_R|BaseChar2:effector1" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:IKArm_R|BaseChar2:Joints|BaseChar2:IKShoulderJoint_R|BaseChar2:IKElbowJoint_R|BaseChar2:effector1" 
 		"rotate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:IKArm_L|BaseChar2:Joints|BaseChar2:IKShoulderJoint_L" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:IKArm_L|BaseChar2:Joints|BaseChar2:IKShoulderJoint_L" 
 		"rotate" " -type \"double3\" -170.99866585828056031 -1.86172483126337496 1.83914760867977112"
 		
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:IKArm_L|BaseChar2:Joints|BaseChar2:IKShoulderJoint_L|BaseChar2:IKElbowJoint_L" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:IKArm_L|BaseChar2:Joints|BaseChar2:IKShoulderJoint_L|BaseChar2:IKElbowJoint_L" 
 		"rotate" " -type \"double3\" 181.33026189846646048 -2.45011788028743327 -2.9015358090861656"
 		
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:IKArm_L|BaseChar2:Joints|BaseChar2:IKShoulderJoint_L|BaseChar2:IKElbowJoint_L|BaseChar2:IKWristJoint_L" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:IKArm_L|BaseChar2:Joints|BaseChar2:IKShoulderJoint_L|BaseChar2:IKElbowJoint_L|BaseChar2:IKWristJoint_L" 
 		"rotate" " -type \"double3\" 0 0 0"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:IKArm_L|BaseChar2:Joints|BaseChar2:IKShoulderJoint_L|BaseChar2:IKElbowJoint_L|BaseChar2:effector2" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:IKArm_L|BaseChar2:Joints|BaseChar2:IKShoulderJoint_L|BaseChar2:IKElbowJoint_L|BaseChar2:effector2" 
 		"visibility" " 1"
-		2 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:IKArm_L|BaseChar2:Joints|BaseChar2:IKShoulderJoint_L|BaseChar2:IKElbowJoint_L|BaseChar2:effector2" 
+		2 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Core|BaseChar2:Spine|BaseChar2:WaistUpper|BaseChar2:Spine1|BaseChar2:SpineShoulders|BaseChar2:IKArm_L|BaseChar2:Joints|BaseChar2:IKShoulderJoint_L|BaseChar2:IKElbowJoint_L|BaseChar2:effector2" 
 		"rotate" " -type \"double3\" 0 0 0"
 		2 "BaseChar2:groupParts8" "inputRemoveComponent" " -type \"componentList\" 1 \"f[580:963]\""
 		
@@ -11462,396 +11461,396 @@ createNode reference -n "BaseChar2RN";
 		
 		2 "BaseChar2:file2" "viewNameUsed" " 0"
 		2 "BaseChar2:file2" "viewNameStr" " -type \"string\" \"<N/A>\""
-		3 "BaseChar2:groupId6.groupId" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Models|BaseChar2:BodyMesh1|BaseChar2:BodyMesh1Shape.instObjGroups.objectGroups[2].objectGroupId" 
-		""
-		3 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Models|BaseChar2:BodyMesh1|BaseChar2:BodyMesh1Shape.instObjGroups.objectGroups[2]" 
-		":defaultLastHiddenSet.dagSetMembers" "-na"
-		3 "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Settings|BaseChar2:PartsSettings.bodyVisible" 
-		"|Faceless|BaseChar2:CharacterBase|BaseChar2:Models|BaseChar2:BodyMesh1|BaseChar2:BodyMesh1Shape.visibility" 
-		""
 		3 "BaseChar2:groupId6.message" ":defaultLastHiddenSet.groupNodes" "-na"
+		3 "BaseChar2:groupId6.groupId" "|BaseChar2:CharacterBase|BaseChar2:Models|BaseChar2:BodyMesh1|BaseChar2:BodyMesh1Shape.instObjGroups.objectGroups[2].objectGroupId" 
+		""
+		3 "|BaseChar2:CharacterBase|BaseChar2:Models|BaseChar2:BodyMesh1|BaseChar2:BodyMesh1Shape.instObjGroups.objectGroups[2]" 
+		":defaultLastHiddenSet.dagSetMembers" "-na"
+		3 "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Settings|BaseChar2:PartsSettings.bodyVisible" 
+		"|BaseChar2:CharacterBase|BaseChar2:Models|BaseChar2:BodyMesh1|BaseChar2:BodyMesh1Shape.visibility" 
+		""
 		3 "BaseChar2:groupId6.groupId" "BaseChar2:groupParts8.groupId" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase.message" "BaseChar2RN.placeHolderList[1]" 
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase.message" "BaseChar2RN.placeHolderList[191]" 
 		""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase.message" "BaseChar2RN.placeHolderList[2]" 
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase.message" "BaseChar2RN.placeHolderList[192]" 
 		""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root.message" 
-		"BaseChar2RN.placeHolderList[3]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root.message" 
-		"BaseChar2RN.placeHolderList[4]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root.worldMatrix" 
-		"BaseChar2RN.placeHolderList[5]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root.worldMatrix" 
-		"BaseChar2RN.placeHolderList[6]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root.worldMatrix" 
-		"BaseChar2RN.placeHolderList[7]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root.lockInfluenceWeights" 
-		"BaseChar2RN.placeHolderList[8]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root.lockInfluenceWeights" 
-		"BaseChar2RN.placeHolderList[9]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root.lockInfluenceWeights" 
-		"BaseChar2RN.placeHolderList[10]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root.objectColorRGB" 
-		"BaseChar2RN.placeHolderList[11]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root.objectColorRGB" 
-		"BaseChar2RN.placeHolderList[12]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root.objectColorRGB" 
-		"BaseChar2RN.placeHolderList[13]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root.instObjGroups" 
-		"BaseChar2RN.placeHolderList[14]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips.message" 
-		"BaseChar2RN.placeHolderList[15]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips.message" 
-		"BaseChar2RN.placeHolderList[16]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips.worldMatrix" 
-		"BaseChar2RN.placeHolderList[17]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips.worldMatrix" 
-		"BaseChar2RN.placeHolderList[18]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips.worldMatrix" 
-		"BaseChar2RN.placeHolderList[19]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips.lockInfluenceWeights" 
-		"BaseChar2RN.placeHolderList[20]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips.lockInfluenceWeights" 
-		"BaseChar2RN.placeHolderList[21]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips.lockInfluenceWeights" 
-		"BaseChar2RN.placeHolderList[22]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips.objectColorRGB" 
-		"BaseChar2RN.placeHolderList[23]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips.objectColorRGB" 
-		"BaseChar2RN.placeHolderList[24]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips.objectColorRGB" 
-		"BaseChar2RN.placeHolderList[25]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R.message" 
-		"BaseChar2RN.placeHolderList[26]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R.message" 
-		"BaseChar2RN.placeHolderList[27]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R.worldMatrix" 
-		"BaseChar2RN.placeHolderList[28]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R.worldMatrix" 
-		"BaseChar2RN.placeHolderList[29]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R.worldMatrix" 
-		"BaseChar2RN.placeHolderList[30]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R.lockInfluenceWeights" 
-		"BaseChar2RN.placeHolderList[31]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R.lockInfluenceWeights" 
-		"BaseChar2RN.placeHolderList[32]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R.lockInfluenceWeights" 
-		"BaseChar2RN.placeHolderList[33]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R.objectColorRGB" 
-		"BaseChar2RN.placeHolderList[34]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R.objectColorRGB" 
-		"BaseChar2RN.placeHolderList[35]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R.objectColorRGB" 
-		"BaseChar2RN.placeHolderList[36]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R|BaseChar2:Knee_R.message" 
-		"BaseChar2RN.placeHolderList[37]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R|BaseChar2:Knee_R.message" 
-		"BaseChar2RN.placeHolderList[38]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R|BaseChar2:Knee_R.worldMatrix" 
-		"BaseChar2RN.placeHolderList[39]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R|BaseChar2:Knee_R.lockInfluenceWeights" 
-		"BaseChar2RN.placeHolderList[40]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R|BaseChar2:Knee_R.objectColorRGB" 
-		"BaseChar2RN.placeHolderList[41]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R|BaseChar2:Knee_R|BaseChar2:Ankle_R.message" 
-		"BaseChar2RN.placeHolderList[42]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R|BaseChar2:Knee_R|BaseChar2:Ankle_R.message" 
-		"BaseChar2RN.placeHolderList[43]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R|BaseChar2:Knee_R|BaseChar2:Ankle_R.worldMatrix" 
-		"BaseChar2RN.placeHolderList[44]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R|BaseChar2:Knee_R|BaseChar2:Ankle_R.lockInfluenceWeights" 
-		"BaseChar2RN.placeHolderList[45]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R|BaseChar2:Knee_R|BaseChar2:Ankle_R.objectColorRGB" 
-		"BaseChar2RN.placeHolderList[46]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L.message" 
-		"BaseChar2RN.placeHolderList[47]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L.message" 
-		"BaseChar2RN.placeHolderList[48]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L.worldMatrix" 
-		"BaseChar2RN.placeHolderList[49]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L.worldMatrix" 
-		"BaseChar2RN.placeHolderList[50]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L.worldMatrix" 
-		"BaseChar2RN.placeHolderList[51]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L.lockInfluenceWeights" 
-		"BaseChar2RN.placeHolderList[52]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L.lockInfluenceWeights" 
-		"BaseChar2RN.placeHolderList[53]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L.lockInfluenceWeights" 
-		"BaseChar2RN.placeHolderList[54]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L.objectColorRGB" 
-		"BaseChar2RN.placeHolderList[55]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L.objectColorRGB" 
-		"BaseChar2RN.placeHolderList[56]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L.objectColorRGB" 
-		"BaseChar2RN.placeHolderList[57]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L|BaseChar2:Knee_L.message" 
-		"BaseChar2RN.placeHolderList[58]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L|BaseChar2:Knee_L.message" 
-		"BaseChar2RN.placeHolderList[59]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L|BaseChar2:Knee_L.worldMatrix" 
-		"BaseChar2RN.placeHolderList[60]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L|BaseChar2:Knee_L.lockInfluenceWeights" 
-		"BaseChar2RN.placeHolderList[61]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L|BaseChar2:Knee_L.objectColorRGB" 
-		"BaseChar2RN.placeHolderList[62]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L|BaseChar2:Knee_L|BaseChar2:Ankle_L.message" 
-		"BaseChar2RN.placeHolderList[63]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L|BaseChar2:Knee_L|BaseChar2:Ankle_L.message" 
-		"BaseChar2RN.placeHolderList[64]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L|BaseChar2:Knee_L|BaseChar2:Ankle_L.worldMatrix" 
-		"BaseChar2RN.placeHolderList[65]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L|BaseChar2:Knee_L|BaseChar2:Ankle_L.lockInfluenceWeights" 
-		"BaseChar2RN.placeHolderList[66]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L|BaseChar2:Knee_L|BaseChar2:Ankle_L.objectColorRGB" 
-		"BaseChar2RN.placeHolderList[67]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0.message" 
-		"BaseChar2RN.placeHolderList[68]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0.message" 
-		"BaseChar2RN.placeHolderList[69]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0.message" 
-		"BaseChar2RN.placeHolderList[70]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0.worldMatrix" 
-		"BaseChar2RN.placeHolderList[71]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0.worldMatrix" 
-		"BaseChar2RN.placeHolderList[72]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0.worldMatrix" 
-		"BaseChar2RN.placeHolderList[73]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0.lockInfluenceWeights" 
-		"BaseChar2RN.placeHolderList[74]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0.lockInfluenceWeights" 
-		"BaseChar2RN.placeHolderList[75]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0.lockInfluenceWeights" 
-		"BaseChar2RN.placeHolderList[76]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0.objectColorRGB" 
-		"BaseChar2RN.placeHolderList[77]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0.objectColorRGB" 
-		"BaseChar2RN.placeHolderList[78]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0.objectColorRGB" 
-		"BaseChar2RN.placeHolderList[79]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1.message" 
-		"BaseChar2RN.placeHolderList[80]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1.message" 
-		"BaseChar2RN.placeHolderList[81]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1.worldMatrix" 
-		"BaseChar2RN.placeHolderList[82]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1.worldMatrix" 
-		"BaseChar2RN.placeHolderList[83]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1.worldMatrix" 
-		"BaseChar2RN.placeHolderList[84]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1.lockInfluenceWeights" 
-		"BaseChar2RN.placeHolderList[85]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1.lockInfluenceWeights" 
-		"BaseChar2RN.placeHolderList[86]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1.lockInfluenceWeights" 
-		"BaseChar2RN.placeHolderList[87]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1.objectColorRGB" 
-		"BaseChar2RN.placeHolderList[88]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1.objectColorRGB" 
-		"BaseChar2RN.placeHolderList[89]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1.objectColorRGB" 
-		"BaseChar2RN.placeHolderList[90]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2.message" 
-		"BaseChar2RN.placeHolderList[91]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2.message" 
-		"BaseChar2RN.placeHolderList[92]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2.worldMatrix" 
-		"BaseChar2RN.placeHolderList[93]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2.worldMatrix" 
-		"BaseChar2RN.placeHolderList[94]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2.worldMatrix" 
-		"BaseChar2RN.placeHolderList[95]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2.lockInfluenceWeights" 
-		"BaseChar2RN.placeHolderList[96]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2.lockInfluenceWeights" 
-		"BaseChar2RN.placeHolderList[97]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2.lockInfluenceWeights" 
-		"BaseChar2RN.placeHolderList[98]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2.objectColorRGB" 
-		"BaseChar2RN.placeHolderList[99]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2.objectColorRGB" 
-		"BaseChar2RN.placeHolderList[100]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2.objectColorRGB" 
-		"BaseChar2RN.placeHolderList[101]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Neck.message" 
-		"BaseChar2RN.placeHolderList[102]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Neck.message" 
-		"BaseChar2RN.placeHolderList[103]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Neck.worldMatrix" 
-		"BaseChar2RN.placeHolderList[104]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Neck.worldMatrix" 
-		"BaseChar2RN.placeHolderList[105]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Neck.worldMatrix" 
-		"BaseChar2RN.placeHolderList[106]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Neck.lockInfluenceWeights" 
-		"BaseChar2RN.placeHolderList[107]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Neck.lockInfluenceWeights" 
-		"BaseChar2RN.placeHolderList[108]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Neck.lockInfluenceWeights" 
-		"BaseChar2RN.placeHolderList[109]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Neck.objectColorRGB" 
-		"BaseChar2RN.placeHolderList[110]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Neck.objectColorRGB" 
-		"BaseChar2RN.placeHolderList[111]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Neck.objectColorRGB" 
-		"BaseChar2RN.placeHolderList[112]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R.message" 
-		"BaseChar2RN.placeHolderList[113]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R.message" 
-		"BaseChar2RN.placeHolderList[114]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R.worldMatrix" 
-		"BaseChar2RN.placeHolderList[115]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R.worldMatrix" 
-		"BaseChar2RN.placeHolderList[116]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R.worldMatrix" 
-		"BaseChar2RN.placeHolderList[117]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R.lockInfluenceWeights" 
-		"BaseChar2RN.placeHolderList[118]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R.lockInfluenceWeights" 
-		"BaseChar2RN.placeHolderList[119]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R.lockInfluenceWeights" 
-		"BaseChar2RN.placeHolderList[120]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R.objectColorRGB" 
-		"BaseChar2RN.placeHolderList[121]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R.objectColorRGB" 
-		"BaseChar2RN.placeHolderList[122]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R.objectColorRGB" 
-		"BaseChar2RN.placeHolderList[123]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R.message" 
-		"BaseChar2RN.placeHolderList[124]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R.message" 
-		"BaseChar2RN.placeHolderList[125]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R.worldMatrix" 
-		"BaseChar2RN.placeHolderList[126]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R.worldMatrix" 
-		"BaseChar2RN.placeHolderList[127]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R.worldMatrix" 
-		"BaseChar2RN.placeHolderList[128]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R.lockInfluenceWeights" 
-		"BaseChar2RN.placeHolderList[129]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R.lockInfluenceWeights" 
-		"BaseChar2RN.placeHolderList[130]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R.lockInfluenceWeights" 
-		"BaseChar2RN.placeHolderList[131]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R.objectColorRGB" 
-		"BaseChar2RN.placeHolderList[132]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R.objectColorRGB" 
-		"BaseChar2RN.placeHolderList[133]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R.objectColorRGB" 
-		"BaseChar2RN.placeHolderList[134]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R|BaseChar2:Wrist_R.message" 
-		"BaseChar2RN.placeHolderList[135]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R|BaseChar2:Wrist_R.message" 
-		"BaseChar2RN.placeHolderList[136]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R|BaseChar2:Wrist_R.worldMatrix" 
-		"BaseChar2RN.placeHolderList[137]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R|BaseChar2:Wrist_R.worldMatrix" 
-		"BaseChar2RN.placeHolderList[138]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R|BaseChar2:Wrist_R.worldMatrix" 
-		"BaseChar2RN.placeHolderList[139]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R|BaseChar2:Wrist_R.lockInfluenceWeights" 
-		"BaseChar2RN.placeHolderList[140]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R|BaseChar2:Wrist_R.lockInfluenceWeights" 
-		"BaseChar2RN.placeHolderList[141]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R|BaseChar2:Wrist_R.lockInfluenceWeights" 
-		"BaseChar2RN.placeHolderList[142]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R|BaseChar2:Wrist_R.objectColorRGB" 
-		"BaseChar2RN.placeHolderList[143]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R|BaseChar2:Wrist_R.objectColorRGB" 
-		"BaseChar2RN.placeHolderList[144]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R|BaseChar2:Wrist_R.objectColorRGB" 
-		"BaseChar2RN.placeHolderList[145]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L.message" 
-		"BaseChar2RN.placeHolderList[146]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L.message" 
-		"BaseChar2RN.placeHolderList[147]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L.message" 
-		"BaseChar2RN.placeHolderList[148]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L.worldMatrix" 
-		"BaseChar2RN.placeHolderList[149]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L.worldMatrix" 
-		"BaseChar2RN.placeHolderList[150]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L.worldMatrix" 
-		"BaseChar2RN.placeHolderList[151]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L.lockInfluenceWeights" 
-		"BaseChar2RN.placeHolderList[152]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L.lockInfluenceWeights" 
-		"BaseChar2RN.placeHolderList[153]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L.lockInfluenceWeights" 
-		"BaseChar2RN.placeHolderList[154]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L.objectColorRGB" 
-		"BaseChar2RN.placeHolderList[155]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L.objectColorRGB" 
-		"BaseChar2RN.placeHolderList[156]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L.objectColorRGB" 
-		"BaseChar2RN.placeHolderList[157]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L.message" 
-		"BaseChar2RN.placeHolderList[158]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L.message" 
-		"BaseChar2RN.placeHolderList[159]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L.worldMatrix" 
-		"BaseChar2RN.placeHolderList[160]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L.worldMatrix" 
-		"BaseChar2RN.placeHolderList[161]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L.worldMatrix" 
-		"BaseChar2RN.placeHolderList[162]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L.lockInfluenceWeights" 
-		"BaseChar2RN.placeHolderList[163]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L.lockInfluenceWeights" 
-		"BaseChar2RN.placeHolderList[164]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L.lockInfluenceWeights" 
-		"BaseChar2RN.placeHolderList[165]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L.objectColorRGB" 
-		"BaseChar2RN.placeHolderList[166]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L.objectColorRGB" 
-		"BaseChar2RN.placeHolderList[167]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L.objectColorRGB" 
-		"BaseChar2RN.placeHolderList[168]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L|BaseChar2:Wrist_L.message" 
-		"BaseChar2RN.placeHolderList[169]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L|BaseChar2:Wrist_L.message" 
-		"BaseChar2RN.placeHolderList[170]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L|BaseChar2:Wrist_L.worldMatrix" 
-		"BaseChar2RN.placeHolderList[171]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L|BaseChar2:Wrist_L.worldMatrix" 
-		"BaseChar2RN.placeHolderList[172]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L|BaseChar2:Wrist_L.worldMatrix" 
-		"BaseChar2RN.placeHolderList[173]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L|BaseChar2:Wrist_L.lockInfluenceWeights" 
-		"BaseChar2RN.placeHolderList[174]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L|BaseChar2:Wrist_L.lockInfluenceWeights" 
-		"BaseChar2RN.placeHolderList[175]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L|BaseChar2:Wrist_L.lockInfluenceWeights" 
-		"BaseChar2RN.placeHolderList[176]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L|BaseChar2:Wrist_L.objectColorRGB" 
-		"BaseChar2RN.placeHolderList[177]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L|BaseChar2:Wrist_L.objectColorRGB" 
-		"BaseChar2RN.placeHolderList[178]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L|BaseChar2:Wrist_L.objectColorRGB" 
-		"BaseChar2RN.placeHolderList[179]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Models|BaseChar2:BodyMesh1.instObjGroups" 
-		"BaseChar2RN.placeHolderList[180]" ""
-		5 4 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Models|BaseChar2:BodyMesh1|BaseChar2:BodyMesh1Shape.visibility" 
-		"BaseChar2RN.placeHolderList[181]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Models|BaseChar2:Face1.instObjGroups" 
-		"BaseChar2RN.placeHolderList[182]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Settings|BaseChar2:PartsSettings.bodyVisible" 
-		"BaseChar2RN.placeHolderList[183]" "BaseChar2:BodyMesh1Shape.v"
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Settings|BaseChar2:PartsSettings.bodyVisible" 
-		"BaseChar2RN.placeHolderList[184]" "BaseChar2:BodyMesh1Shape.v"
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Settings|BaseChar2:PartsSettings.message" 
-		"BaseChar2RN.placeHolderList[185]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Settings|BaseChar2:PartsSettings.hoodieVisible" 
-		"BaseChar2RN.placeHolderList[186]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Settings|BaseChar2:PartsSettings.shirtVisible" 
-		"BaseChar2RN.placeHolderList[187]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Settings|BaseChar2:PartsSettings.SmolBody" 
-		"BaseChar2RN.placeHolderList[188]" ""
-		5 3 "BaseChar2RN" "|Faceless|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Settings|BaseChar2:PartsSettings.SmolBody" 
-		"BaseChar2RN.placeHolderList[189]" ""
-		5 3 "BaseChar2RN" "BaseChar2:lambert3SG.message" "BaseChar2RN.placeHolderList[190]" 
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root.message" 
+		"BaseChar2RN.placeHolderList[193]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root.message" 
+		"BaseChar2RN.placeHolderList[194]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root.worldMatrix" 
+		"BaseChar2RN.placeHolderList[195]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root.worldMatrix" 
+		"BaseChar2RN.placeHolderList[196]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root.worldMatrix" 
+		"BaseChar2RN.placeHolderList[197]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root.lockInfluenceWeights" 
+		"BaseChar2RN.placeHolderList[198]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root.lockInfluenceWeights" 
+		"BaseChar2RN.placeHolderList[199]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root.lockInfluenceWeights" 
+		"BaseChar2RN.placeHolderList[200]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root.objectColorRGB" 
+		"BaseChar2RN.placeHolderList[201]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root.objectColorRGB" 
+		"BaseChar2RN.placeHolderList[202]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root.objectColorRGB" 
+		"BaseChar2RN.placeHolderList[203]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root.instObjGroups" 
+		"BaseChar2RN.placeHolderList[204]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips.message" 
+		"BaseChar2RN.placeHolderList[205]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips.message" 
+		"BaseChar2RN.placeHolderList[206]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips.worldMatrix" 
+		"BaseChar2RN.placeHolderList[207]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips.worldMatrix" 
+		"BaseChar2RN.placeHolderList[208]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips.worldMatrix" 
+		"BaseChar2RN.placeHolderList[209]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips.lockInfluenceWeights" 
+		"BaseChar2RN.placeHolderList[210]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips.lockInfluenceWeights" 
+		"BaseChar2RN.placeHolderList[211]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips.lockInfluenceWeights" 
+		"BaseChar2RN.placeHolderList[212]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips.objectColorRGB" 
+		"BaseChar2RN.placeHolderList[213]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips.objectColorRGB" 
+		"BaseChar2RN.placeHolderList[214]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips.objectColorRGB" 
+		"BaseChar2RN.placeHolderList[215]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R.message" 
+		"BaseChar2RN.placeHolderList[216]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R.message" 
+		"BaseChar2RN.placeHolderList[217]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R.worldMatrix" 
+		"BaseChar2RN.placeHolderList[218]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R.worldMatrix" 
+		"BaseChar2RN.placeHolderList[219]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R.worldMatrix" 
+		"BaseChar2RN.placeHolderList[220]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R.lockInfluenceWeights" 
+		"BaseChar2RN.placeHolderList[221]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R.lockInfluenceWeights" 
+		"BaseChar2RN.placeHolderList[222]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R.lockInfluenceWeights" 
+		"BaseChar2RN.placeHolderList[223]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R.objectColorRGB" 
+		"BaseChar2RN.placeHolderList[224]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R.objectColorRGB" 
+		"BaseChar2RN.placeHolderList[225]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R.objectColorRGB" 
+		"BaseChar2RN.placeHolderList[226]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R|BaseChar2:Knee_R.message" 
+		"BaseChar2RN.placeHolderList[227]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R|BaseChar2:Knee_R.message" 
+		"BaseChar2RN.placeHolderList[228]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R|BaseChar2:Knee_R.worldMatrix" 
+		"BaseChar2RN.placeHolderList[229]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R|BaseChar2:Knee_R.lockInfluenceWeights" 
+		"BaseChar2RN.placeHolderList[230]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R|BaseChar2:Knee_R.objectColorRGB" 
+		"BaseChar2RN.placeHolderList[231]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R|BaseChar2:Knee_R|BaseChar2:Ankle_R.message" 
+		"BaseChar2RN.placeHolderList[232]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R|BaseChar2:Knee_R|BaseChar2:Ankle_R.message" 
+		"BaseChar2RN.placeHolderList[233]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R|BaseChar2:Knee_R|BaseChar2:Ankle_R.worldMatrix" 
+		"BaseChar2RN.placeHolderList[234]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R|BaseChar2:Knee_R|BaseChar2:Ankle_R.lockInfluenceWeights" 
+		"BaseChar2RN.placeHolderList[235]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_R|BaseChar2:Knee_R|BaseChar2:Ankle_R.objectColorRGB" 
+		"BaseChar2RN.placeHolderList[236]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L.message" 
+		"BaseChar2RN.placeHolderList[237]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L.message" 
+		"BaseChar2RN.placeHolderList[238]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L.worldMatrix" 
+		"BaseChar2RN.placeHolderList[239]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L.worldMatrix" 
+		"BaseChar2RN.placeHolderList[240]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L.worldMatrix" 
+		"BaseChar2RN.placeHolderList[241]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L.lockInfluenceWeights" 
+		"BaseChar2RN.placeHolderList[242]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L.lockInfluenceWeights" 
+		"BaseChar2RN.placeHolderList[243]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L.lockInfluenceWeights" 
+		"BaseChar2RN.placeHolderList[244]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L.objectColorRGB" 
+		"BaseChar2RN.placeHolderList[245]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L.objectColorRGB" 
+		"BaseChar2RN.placeHolderList[246]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L.objectColorRGB" 
+		"BaseChar2RN.placeHolderList[247]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L|BaseChar2:Knee_L.message" 
+		"BaseChar2RN.placeHolderList[248]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L|BaseChar2:Knee_L.message" 
+		"BaseChar2RN.placeHolderList[249]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L|BaseChar2:Knee_L.worldMatrix" 
+		"BaseChar2RN.placeHolderList[250]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L|BaseChar2:Knee_L.lockInfluenceWeights" 
+		"BaseChar2RN.placeHolderList[251]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L|BaseChar2:Knee_L.objectColorRGB" 
+		"BaseChar2RN.placeHolderList[252]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L|BaseChar2:Knee_L|BaseChar2:Ankle_L.message" 
+		"BaseChar2RN.placeHolderList[253]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L|BaseChar2:Knee_L|BaseChar2:Ankle_L.message" 
+		"BaseChar2RN.placeHolderList[254]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L|BaseChar2:Knee_L|BaseChar2:Ankle_L.worldMatrix" 
+		"BaseChar2RN.placeHolderList[255]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L|BaseChar2:Knee_L|BaseChar2:Ankle_L.lockInfluenceWeights" 
+		"BaseChar2RN.placeHolderList[256]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Hips|BaseChar2:Hip_L|BaseChar2:Knee_L|BaseChar2:Ankle_L.objectColorRGB" 
+		"BaseChar2RN.placeHolderList[257]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0.message" 
+		"BaseChar2RN.placeHolderList[258]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0.message" 
+		"BaseChar2RN.placeHolderList[259]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0.message" 
+		"BaseChar2RN.placeHolderList[260]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0.worldMatrix" 
+		"BaseChar2RN.placeHolderList[261]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0.worldMatrix" 
+		"BaseChar2RN.placeHolderList[262]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0.worldMatrix" 
+		"BaseChar2RN.placeHolderList[263]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0.lockInfluenceWeights" 
+		"BaseChar2RN.placeHolderList[264]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0.lockInfluenceWeights" 
+		"BaseChar2RN.placeHolderList[265]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0.lockInfluenceWeights" 
+		"BaseChar2RN.placeHolderList[266]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0.objectColorRGB" 
+		"BaseChar2RN.placeHolderList[267]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0.objectColorRGB" 
+		"BaseChar2RN.placeHolderList[268]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0.objectColorRGB" 
+		"BaseChar2RN.placeHolderList[269]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1.message" 
+		"BaseChar2RN.placeHolderList[270]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1.message" 
+		"BaseChar2RN.placeHolderList[271]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1.worldMatrix" 
+		"BaseChar2RN.placeHolderList[272]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1.worldMatrix" 
+		"BaseChar2RN.placeHolderList[273]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1.worldMatrix" 
+		"BaseChar2RN.placeHolderList[274]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1.lockInfluenceWeights" 
+		"BaseChar2RN.placeHolderList[275]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1.lockInfluenceWeights" 
+		"BaseChar2RN.placeHolderList[276]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1.lockInfluenceWeights" 
+		"BaseChar2RN.placeHolderList[277]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1.objectColorRGB" 
+		"BaseChar2RN.placeHolderList[278]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1.objectColorRGB" 
+		"BaseChar2RN.placeHolderList[279]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1.objectColorRGB" 
+		"BaseChar2RN.placeHolderList[280]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2.message" 
+		"BaseChar2RN.placeHolderList[281]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2.message" 
+		"BaseChar2RN.placeHolderList[282]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2.worldMatrix" 
+		"BaseChar2RN.placeHolderList[283]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2.worldMatrix" 
+		"BaseChar2RN.placeHolderList[284]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2.worldMatrix" 
+		"BaseChar2RN.placeHolderList[285]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2.lockInfluenceWeights" 
+		"BaseChar2RN.placeHolderList[286]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2.lockInfluenceWeights" 
+		"BaseChar2RN.placeHolderList[287]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2.lockInfluenceWeights" 
+		"BaseChar2RN.placeHolderList[288]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2.objectColorRGB" 
+		"BaseChar2RN.placeHolderList[289]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2.objectColorRGB" 
+		"BaseChar2RN.placeHolderList[290]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2.objectColorRGB" 
+		"BaseChar2RN.placeHolderList[291]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Neck.message" 
+		"BaseChar2RN.placeHolderList[292]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Neck.message" 
+		"BaseChar2RN.placeHolderList[293]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Neck.worldMatrix" 
+		"BaseChar2RN.placeHolderList[294]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Neck.worldMatrix" 
+		"BaseChar2RN.placeHolderList[295]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Neck.worldMatrix" 
+		"BaseChar2RN.placeHolderList[296]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Neck.lockInfluenceWeights" 
+		"BaseChar2RN.placeHolderList[297]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Neck.lockInfluenceWeights" 
+		"BaseChar2RN.placeHolderList[298]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Neck.lockInfluenceWeights" 
+		"BaseChar2RN.placeHolderList[299]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Neck.objectColorRGB" 
+		"BaseChar2RN.placeHolderList[300]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Neck.objectColorRGB" 
+		"BaseChar2RN.placeHolderList[301]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Neck.objectColorRGB" 
+		"BaseChar2RN.placeHolderList[302]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R.message" 
+		"BaseChar2RN.placeHolderList[303]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R.message" 
+		"BaseChar2RN.placeHolderList[304]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R.worldMatrix" 
+		"BaseChar2RN.placeHolderList[305]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R.worldMatrix" 
+		"BaseChar2RN.placeHolderList[306]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R.worldMatrix" 
+		"BaseChar2RN.placeHolderList[307]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R.lockInfluenceWeights" 
+		"BaseChar2RN.placeHolderList[308]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R.lockInfluenceWeights" 
+		"BaseChar2RN.placeHolderList[309]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R.lockInfluenceWeights" 
+		"BaseChar2RN.placeHolderList[310]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R.objectColorRGB" 
+		"BaseChar2RN.placeHolderList[311]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R.objectColorRGB" 
+		"BaseChar2RN.placeHolderList[312]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R.objectColorRGB" 
+		"BaseChar2RN.placeHolderList[313]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R.message" 
+		"BaseChar2RN.placeHolderList[314]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R.message" 
+		"BaseChar2RN.placeHolderList[315]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R.worldMatrix" 
+		"BaseChar2RN.placeHolderList[316]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R.worldMatrix" 
+		"BaseChar2RN.placeHolderList[317]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R.worldMatrix" 
+		"BaseChar2RN.placeHolderList[318]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R.lockInfluenceWeights" 
+		"BaseChar2RN.placeHolderList[319]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R.lockInfluenceWeights" 
+		"BaseChar2RN.placeHolderList[320]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R.lockInfluenceWeights" 
+		"BaseChar2RN.placeHolderList[321]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R.objectColorRGB" 
+		"BaseChar2RN.placeHolderList[322]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R.objectColorRGB" 
+		"BaseChar2RN.placeHolderList[323]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R.objectColorRGB" 
+		"BaseChar2RN.placeHolderList[324]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R|BaseChar2:Wrist_R.message" 
+		"BaseChar2RN.placeHolderList[325]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R|BaseChar2:Wrist_R.message" 
+		"BaseChar2RN.placeHolderList[326]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R|BaseChar2:Wrist_R.worldMatrix" 
+		"BaseChar2RN.placeHolderList[327]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R|BaseChar2:Wrist_R.worldMatrix" 
+		"BaseChar2RN.placeHolderList[328]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R|BaseChar2:Wrist_R.worldMatrix" 
+		"BaseChar2RN.placeHolderList[329]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R|BaseChar2:Wrist_R.lockInfluenceWeights" 
+		"BaseChar2RN.placeHolderList[330]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R|BaseChar2:Wrist_R.lockInfluenceWeights" 
+		"BaseChar2RN.placeHolderList[331]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R|BaseChar2:Wrist_R.lockInfluenceWeights" 
+		"BaseChar2RN.placeHolderList[332]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R|BaseChar2:Wrist_R.objectColorRGB" 
+		"BaseChar2RN.placeHolderList[333]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R|BaseChar2:Wrist_R.objectColorRGB" 
+		"BaseChar2RN.placeHolderList[334]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_R|BaseChar2:Elbow_R|BaseChar2:Wrist_R.objectColorRGB" 
+		"BaseChar2RN.placeHolderList[335]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L.message" 
+		"BaseChar2RN.placeHolderList[336]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L.message" 
+		"BaseChar2RN.placeHolderList[337]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L.message" 
+		"BaseChar2RN.placeHolderList[338]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L.worldMatrix" 
+		"BaseChar2RN.placeHolderList[339]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L.worldMatrix" 
+		"BaseChar2RN.placeHolderList[340]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L.worldMatrix" 
+		"BaseChar2RN.placeHolderList[341]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L.lockInfluenceWeights" 
+		"BaseChar2RN.placeHolderList[342]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L.lockInfluenceWeights" 
+		"BaseChar2RN.placeHolderList[343]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L.lockInfluenceWeights" 
+		"BaseChar2RN.placeHolderList[344]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L.objectColorRGB" 
+		"BaseChar2RN.placeHolderList[345]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L.objectColorRGB" 
+		"BaseChar2RN.placeHolderList[346]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L.objectColorRGB" 
+		"BaseChar2RN.placeHolderList[347]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L.message" 
+		"BaseChar2RN.placeHolderList[348]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L.message" 
+		"BaseChar2RN.placeHolderList[349]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L.worldMatrix" 
+		"BaseChar2RN.placeHolderList[350]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L.worldMatrix" 
+		"BaseChar2RN.placeHolderList[351]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L.worldMatrix" 
+		"BaseChar2RN.placeHolderList[352]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L.lockInfluenceWeights" 
+		"BaseChar2RN.placeHolderList[353]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L.lockInfluenceWeights" 
+		"BaseChar2RN.placeHolderList[354]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L.lockInfluenceWeights" 
+		"BaseChar2RN.placeHolderList[355]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L.objectColorRGB" 
+		"BaseChar2RN.placeHolderList[356]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L.objectColorRGB" 
+		"BaseChar2RN.placeHolderList[357]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L.objectColorRGB" 
+		"BaseChar2RN.placeHolderList[358]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L|BaseChar2:Wrist_L.message" 
+		"BaseChar2RN.placeHolderList[359]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L|BaseChar2:Wrist_L.message" 
+		"BaseChar2RN.placeHolderList[360]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L|BaseChar2:Wrist_L.worldMatrix" 
+		"BaseChar2RN.placeHolderList[361]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L|BaseChar2:Wrist_L.worldMatrix" 
+		"BaseChar2RN.placeHolderList[362]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L|BaseChar2:Wrist_L.worldMatrix" 
+		"BaseChar2RN.placeHolderList[363]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L|BaseChar2:Wrist_L.lockInfluenceWeights" 
+		"BaseChar2RN.placeHolderList[364]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L|BaseChar2:Wrist_L.lockInfluenceWeights" 
+		"BaseChar2RN.placeHolderList[365]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L|BaseChar2:Wrist_L.lockInfluenceWeights" 
+		"BaseChar2RN.placeHolderList[366]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L|BaseChar2:Wrist_L.objectColorRGB" 
+		"BaseChar2RN.placeHolderList[367]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L|BaseChar2:Wrist_L.objectColorRGB" 
+		"BaseChar2RN.placeHolderList[368]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Root|BaseChar2:Spine0|BaseChar2:Spine1|BaseChar2:Spine2|BaseChar2:Shoulder_L|BaseChar2:Elbow_L|BaseChar2:Wrist_L.objectColorRGB" 
+		"BaseChar2RN.placeHolderList[369]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Models|BaseChar2:BodyMesh1.instObjGroups" 
+		"BaseChar2RN.placeHolderList[370]" ""
+		5 4 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Models|BaseChar2:BodyMesh1|BaseChar2:BodyMesh1Shape.visibility" 
+		"BaseChar2RN.placeHolderList[371]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Models|BaseChar2:Face1.instObjGroups" 
+		"BaseChar2RN.placeHolderList[372]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Settings|BaseChar2:PartsSettings.bodyVisible" 
+		"BaseChar2RN.placeHolderList[373]" "BaseChar2:BodyMesh1Shape.v"
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Settings|BaseChar2:PartsSettings.bodyVisible" 
+		"BaseChar2RN.placeHolderList[374]" "BaseChar2:BodyMesh1Shape.v"
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Settings|BaseChar2:PartsSettings.message" 
+		"BaseChar2RN.placeHolderList[375]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Settings|BaseChar2:PartsSettings.hoodieVisible" 
+		"BaseChar2RN.placeHolderList[376]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Settings|BaseChar2:PartsSettings.shirtVisible" 
+		"BaseChar2RN.placeHolderList[377]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Settings|BaseChar2:PartsSettings.SmolBody" 
+		"BaseChar2RN.placeHolderList[378]" ""
+		5 3 "BaseChar2RN" "|BaseChar2:CharacterBase|BaseChar2:Rig|BaseChar2:Root|BaseChar2:Settings|BaseChar2:PartsSettings.SmolBody" 
+		"BaseChar2RN.placeHolderList[379]" ""
+		5 3 "BaseChar2RN" "BaseChar2:lambert3SG.message" "BaseChar2RN.placeHolderList[380]" 
 		""
-		5 4 "BaseChar2RN" "BaseChar2:lambert3SG.dagSetMembers" "BaseChar2RN.placeHolderList[191]" 
+		5 4 "BaseChar2RN" "BaseChar2:lambert3SG.dagSetMembers" "BaseChar2RN.placeHolderList[381]" 
 		"";
 	setAttr ".ptag" -type "string" "";
 lockNode -l 1 ;
@@ -11876,17 +11875,17 @@ createNode script -n "uiConfigurationScriptNode";
 		"// Maya Mel UI Configuration File.\n//\n//  This script is machine generated.  Edit at your own risk.\n//\n//\n\nglobal string $gMainPane;\nif (`paneLayout -exists $gMainPane`) {\n\n\tglobal int $gUseScenePanelConfig;\n\tint    $useSceneConfig = $gUseScenePanelConfig;\n\tint    $nodeEditorPanelVisible = stringArrayContains(\"nodeEditorPanel1\", `getPanel -vis`);\n\tint    $nodeEditorWorkspaceControlOpen = (`workspaceControl -exists nodeEditorPanel1Window` && `workspaceControl -q -visible nodeEditorPanel1Window`);\n\tint    $menusOkayInPanels = `optionVar -q allowMenusInPanels`;\n\tint    $nVisPanes = `paneLayout -q -nvp $gMainPane`;\n\tint    $nPanes = 0;\n\tstring $editorName;\n\tstring $panelName;\n\tstring $itemFilterName;\n\tstring $panelConfig;\n\n\t//\n\t//  get current state of the UI\n\t//\n\tsceneUIReplacement -update $gMainPane;\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Top View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tmodelPanel -edit -l (localizedPanelLabel(\"Top View\")) -mbv $menusOkayInPanels  $panelName;\n"
 		+ "\t\t$editorName = $panelName;\n        modelEditor -e \n            -camera \"|top\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 0\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 1\n            -activeComponentsXray 0\n            -displayTextures 0\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 32768\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n"
 		+ "            -depthOfFieldPreview 1\n            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n            -interactiveDisableShadows 0\n            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 1\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n"
-		+ "            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 954\n            -height 380\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            $editorName;\n"
+		+ "            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 1\n            -height 1\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            $editorName;\n"
 		+ "\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Side View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tmodelPanel -edit -l (localizedPanelLabel(\"Side View\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        modelEditor -e \n            -camera \"|side\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 0\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 1\n            -activeComponentsXray 0\n            -displayTextures 0\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n"
 		+ "            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 32768\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n            -depthOfFieldPreview 1\n            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n            -interactiveDisableShadows 0\n"
 		+ "            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 1\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n"
-		+ "            -shadows 0\n            -captureSequenceNumber -1\n            -width 953\n            -height 379\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Front View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tmodelPanel -edit -l (localizedPanelLabel(\"Front View\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        modelEditor -e \n            -camera \"|persp\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 0\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n"
+		+ "            -shadows 0\n            -captureSequenceNumber -1\n            -width 1\n            -height 1\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Front View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tmodelPanel -edit -l (localizedPanelLabel(\"Front View\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        modelEditor -e \n            -camera \"|persp\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 0\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n"
 		+ "            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 1\n            -activeComponentsXray 0\n            -displayTextures 1\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 32768\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n            -depthOfFieldPreview 1\n            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n"
 		+ "            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n            -interactiveDisableShadows 0\n            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 1\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n"
 		+ "            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 1914\n            -height 806\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Persp View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tmodelPanel -edit -l (localizedPanelLabel(\"Persp View\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n"
 		+ "        modelEditor -e \n            -camera \"|persp\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 0\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 1\n            -activeComponentsXray 0\n            -displayTextures 1\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 32768\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n            -depthOfFieldPreview 1\n"
 		+ "            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n            -interactiveDisableShadows 0\n            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 1\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n            -hulls 1\n            -grid 1\n"
-		+ "            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 953\n            -height 806\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n"
+		+ "            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 1914\n            -height 806\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n"
 		+ "\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"outlinerPanel\" (localizedPanelLabel(\"ToggledOutliner\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\toutlinerPanel -edit -l (localizedPanelLabel(\"ToggledOutliner\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        outlinerEditor -e \n            -showShapes 0\n            -showAssignedMaterials 0\n            -showTimeEditor 1\n            -showReferenceNodes 1\n            -showReferenceMembers 1\n            -showAttributes 0\n            -showConnected 0\n            -showAnimCurvesOnly 0\n            -showMuteInfo 0\n            -organizeByLayer 1\n            -organizeByClip 1\n            -showAnimLayerWeight 1\n            -autoExpandLayers 1\n            -autoExpand 0\n            -showDagOnly 1\n            -showAssets 1\n            -showContainedOnly 1\n            -showPublishedAsConnected 0\n            -showParentContainers 0\n            -showContainerContents 1\n            -ignoreDagHierarchy 0\n"
 		+ "            -expandConnections 0\n            -showUpstreamCurves 1\n            -showUnitlessCurves 1\n            -showCompounds 1\n            -showLeafs 1\n            -showNumericAttrsOnly 0\n            -highlightActive 1\n            -autoSelectNewObjects 0\n            -doNotSelectNewObjects 0\n            -dropIsParent 1\n            -transmitFilters 0\n            -setFilter \"defaultSetFilter\" \n            -showSetMembers 1\n            -allowMultiSelection 1\n            -alwaysToggleSelect 0\n            -directSelect 0\n            -isSet 0\n            -isSetMember 0\n            -showUfeItems 1\n            -displayMode \"DAG\" \n            -expandObjects 0\n            -setsIgnoreFilters 1\n            -containersIgnoreFilters 0\n            -editAttrName 0\n            -showAttrValues 0\n            -highlightSecondary 0\n            -showUVAttrsOnly 0\n            -showTextureNodesOnly 0\n            -attrAlphaOrder \"default\" \n            -animLayerFilterOptions \"allAffecting\" \n            -sortOrder \"none\" \n            -longNames 0\n"
 		+ "            -niceNames 1\n            -showNamespace 1\n            -showPinIcons 0\n            -mapMotionTrails 0\n            -ignoreHiddenAttribute 0\n            -ignoreOutlinerColor 0\n            -renderFilterVisible 0\n            -renderFilterIndex 0\n            -selectionOrder \"chronological\" \n            -expandAttribute 0\n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"outlinerPanel\" (localizedPanelLabel(\"Outliner\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\toutlinerPanel -edit -l (localizedPanelLabel(\"Outliner\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        outlinerEditor -e \n            -showShapes 0\n            -showAssignedMaterials 0\n            -showTimeEditor 1\n            -showReferenceNodes 0\n            -showReferenceMembers 0\n            -showAttributes 0\n            -showConnected 0\n            -showAnimCurvesOnly 0\n            -showMuteInfo 0\n"
@@ -12799,7 +12798,7 @@ createNode gameFbxExporter -n "gameExporterPreset1";
 	setAttr ".ft" 1;
 	setAttr ".fv" -type "string" "FBX201800";
 	setAttr ".exp" -type "string" "D:/Schoolwork/GAMES3660/LosingYourself/Maya/Losing Yourself//assets/Models/Characters/Faceless";
-	setAttr ".exf" -type "string" "FacelessWithHoodie";
+	setAttr ".exf" -type "string" "FacelessWithShirt";
 createNode gameFbxExporter -n "gameExporterPreset2";
 	rename -uid "97BFAD58-439A-C61C-1F51-84933823BE2F";
 	setAttr ".pn" -type "string" "Anim Default";
@@ -15040,30 +15039,53 @@ createNode file -n "file1";
 	setAttr ".cs" -type "string" "sRGB Encoded Rec.709 (sRGB)";
 createNode place2dTexture -n "place2dTexture1";
 	rename -uid "56BEA772-4B4A-3B2C-834B-FF8BE377919C";
+createNode file -n "pasted__file1";
+	rename -uid "5E8273F1-4014-7172-F14A-378EDCD87C53";
+	setAttr ".ftn" -type "string" "D:/Schoolwork/GAMES3660/LosingYourself/Maya/Losing Yourself//assets/Models/Characters/Faceless/TEX_FACELESS_HOODIE.png";
+	setAttr ".cs" -type "string" "sRGB Encoded Rec.709 (sRGB)";
+createNode place2dTexture -n "pasted__place2dTexture1";
+	rename -uid "D22D4549-4353-1E72-C3B8-95A121DD6A28";
+createNode standardSurface -n "MAT_shirt_skin03";
+	rename -uid "F368FC27-415D-6883-5A8E-EB8449F9DB99";
+createNode shadingEngine -n "standardSurface2SG";
+	rename -uid "1A9D3AAE-4D52-F906-6944-DA920906FF5A";
+	setAttr ".ihi" 0;
+	setAttr ".ro" yes;
+createNode materialInfo -n "materialInfo1";
+	rename -uid "095B700F-4123-C0CD-7A15-7497CA24A04D";
+createNode place2dTexture -n "pasted__place2dTexture2";
+	rename -uid "480100A7-4763-BF92-6604-BCBFE92D5690";
+createNode file -n "pasted__file2";
+	rename -uid "E93B0E27-4BB1-0A9F-FD0D-7D8E18BACC3E";
+	setAttr ".ftn" -type "string" "D:/Schoolwork/GAMES3660/LosingYourself/Maya/Losing Yourself//assets/Models/Characters/Faceless/TEX_FACELESS_HOODIE.png";
+	setAttr ".cs" -type "string" "sRGB Encoded Rec.709 (sRGB)";
+createNode file -n "file2";
+	rename -uid "64466DDC-4DBB-0E6D-B74B-238458F68859";
+	setAttr ".ftn" -type "string" "D:/Schoolwork/GAMES3660/LosingYourself/Maya/Losing Yourself//assets/Models/Characters/Faceless/TEX_FACELESS_CLOTHES.png";
+	setAttr ".cs" -type "string" "sRGB Encoded Rec.709 (sRGB)";
+createNode place2dTexture -n "place2dTexture2";
+	rename -uid "80B1E23D-44E6-A9F9-D18D-D6AAC1A44949";
 createNode nodeGraphEditorInfo -n "hyperShadePrimaryNodeEditorSavedTabsInfo";
-	rename -uid "7A0D4BC7-4FCE-FB53-1148-409A3F59514B";
+	rename -uid "1665BD21-42BF-4129-E229-99BF1EDA4E9B";
 	setAttr ".tgi[0].tn" -type "string" "Untitled_1";
-	setAttr ".tgi[0].vl" -type "double2" -511.19955471012372 -810.91630023533367 ;
-	setAttr ".tgi[0].vh" -type "double2" 1271.3880488134307 14.797355577416594 ;
-	setAttr -s 5 ".tgi[0].ni";
-	setAttr ".tgi[0].ni[0].x" 440;
-	setAttr ".tgi[0].ni[0].y" -105.71428680419922;
-	setAttr ".tgi[0].ni[0].nvs" 1971;
-	setAttr ".tgi[0].ni[1].x" 751.4285888671875;
-	setAttr ".tgi[0].ni[1].y" -41.428569793701172;
+	setAttr ".tgi[0].vl" -type "double2" -36.429444270160374 -853.84000389162895 ;
+	setAttr ".tgi[0].vh" -type "double2" 1607.5463665396001 -92.3328139345994 ;
+	setAttr -s 4 ".tgi[0].ni";
+	setAttr ".tgi[0].ni[0].x" 824.28570556640625;
+	setAttr ".tgi[0].ni[0].y" -150;
+	setAttr ".tgi[0].ni[0].nvs" 2387;
+	setAttr ".tgi[0].ni[1].x" 511.42855834960938;
+	setAttr ".tgi[0].ni[1].y" -172.85714721679688;
 	setAttr ".tgi[0].ni[1].nvs" 1923;
-	setAttr ".tgi[0].ni[2].x" 751.4285888671875;
-	setAttr ".tgi[0].ni[2].y" -217.14285278320312;
+	setAttr ".tgi[0].ni[2].x" 1172.857177734375;
+	setAttr ".tgi[0].ni[2].y" -172.85714721679688;
 	setAttr ".tgi[0].ni[2].nvs" 1923;
-	setAttr ".tgi[0].ni[3].x" 132.85714721679688;
-	setAttr ".tgi[0].ni[3].y" -105.71428680419922;
+	setAttr ".tgi[0].ni[3].x" 204.28572082519531;
+	setAttr ".tgi[0].ni[3].y" -195.71427917480469;
 	setAttr ".tgi[0].ni[3].nvs" 1923;
-	setAttr ".tgi[0].ni[4].x" -174.28572082519531;
-	setAttr ".tgi[0].ni[4].y" -128.57142639160156;
-	setAttr ".tgi[0].ni[4].nvs" 1923;
 select -ne :time1;
-	setAttr ".o" 16;
-	setAttr ".unw" 16;
+	setAttr ".o" 8;
+	setAttr ".unw" 8;
 select -ne :hardwareRenderingGlobals;
 	setAttr ".otfna" -type "stringArray" 22 "NURBS Curves" "NURBS Surfaces" "Polygons" "Subdiv Surface" "Particles" "Particle Instance" "Fluids" "Strokes" "Image Planes" "UI" "Lights" "Cameras" "Locators" "Joints" "IK Handles" "Deformers" "Motion Trails" "Components" "Hair Systems" "Follicles" "Misc. UI" "Ornaments"  ;
 	setAttr ".otfva" -type "Int32Array" 22 0 1 1 1 1 1
@@ -15072,29 +15094,29 @@ select -ne :hardwareRenderingGlobals;
 	setAttr ".fprt" yes;
 	setAttr ".rtfm" 1;
 select -ne :renderPartition;
-	setAttr -s 6 ".st";
+	setAttr -s 7 ".st";
 select -ne :renderGlobalsList1;
 select -ne :defaultShaderList1;
-	setAttr -s 10 ".s";
+	setAttr -s 11 ".s";
 select -ne :postProcessList1;
 	setAttr -s 2 ".p";
 select -ne :defaultRenderUtilityList1;
-	setAttr -s 11 ".u";
+	setAttr -s 14 ".u";
 select -ne :defaultRenderingList1;
 	setAttr -s 2 ".r";
 select -ne :defaultTextureList1;
-	setAttr -s 3 ".tx";
+	setAttr -s 6 ".tx";
 select -ne :standardSurface1;
 	setAttr ".bc" -type "float3" 0.40000001 0.40000001 0.40000001 ;
 	setAttr ".sr" 0.5;
 select -ne :openPBR_shader1;
 	setAttr ".sr" 0.5;
 select -ne :initialShadingGroup;
-	setAttr -s 3 ".dsm";
 	setAttr ".ro" yes;
 select -ne :initialParticleSE;
 	setAttr ".ro" yes;
 select -ne :initialMaterialInfo;
+	setAttr -s 3 ".t";
 select -ne :defaultRenderGlobals;
 	addAttr -ci true -h true -sn "dss" -ln "defaultSurfaceShader" -dt "string";
 	setAttr ".ren" -type "string" "arnold";
@@ -15116,199 +15138,199 @@ select -ne :hardwareRenderGlobals;
 	setAttr ".ctrs" 256;
 	setAttr ".btrs" 512;
 select -ne :ikSystem;
-connectAttr "BaseChar2RN.phl[1]" "bindPose1.m[1]";
-connectAttr "BaseChar2RN.phl[2]" "bindPose2.m[1]";
-connectAttr "BaseChar2RN.phl[3]" "bindPose1.m[2]";
-connectAttr "BaseChar2RN.phl[4]" "bindPose2.m[2]";
-connectAttr "BaseChar2RN.phl[5]" "skinCluster1.ma[0]";
-connectAttr "BaseChar2RN.phl[6]" "skinCluster2.ma[0]";
-connectAttr "BaseChar2RN.phl[7]" "skinCluster3.ma[0]";
-connectAttr "BaseChar2RN.phl[8]" "skinCluster1.lw[0]";
-connectAttr "BaseChar2RN.phl[9]" "skinCluster2.lw[0]";
-connectAttr "BaseChar2RN.phl[10]" "skinCluster3.lw[0]";
-connectAttr "BaseChar2RN.phl[11]" "skinCluster1.ifcl[0]";
-connectAttr "BaseChar2RN.phl[12]" "skinCluster2.ifcl[0]";
-connectAttr "BaseChar2RN.phl[13]" "skinCluster3.ifcl[0]";
-connectAttr "BaseChar2RN.phl[14]" "WithShirt.dsm" -na;
-connectAttr "BaseChar2RN.phl[15]" "bindPose1.m[3]";
-connectAttr "BaseChar2RN.phl[16]" "bindPose2.m[3]";
-connectAttr "BaseChar2RN.phl[17]" "skinCluster1.ma[1]";
-connectAttr "BaseChar2RN.phl[18]" "skinCluster2.ma[1]";
-connectAttr "BaseChar2RN.phl[19]" "skinCluster3.ma[1]";
-connectAttr "BaseChar2RN.phl[20]" "skinCluster1.lw[1]";
-connectAttr "BaseChar2RN.phl[21]" "skinCluster2.lw[1]";
-connectAttr "BaseChar2RN.phl[22]" "skinCluster3.lw[1]";
-connectAttr "BaseChar2RN.phl[23]" "skinCluster1.ifcl[1]";
-connectAttr "BaseChar2RN.phl[24]" "skinCluster2.ifcl[1]";
-connectAttr "BaseChar2RN.phl[25]" "skinCluster3.ifcl[1]";
-connectAttr "BaseChar2RN.phl[26]" "bindPose1.m[4]";
-connectAttr "BaseChar2RN.phl[27]" "bindPose2.m[4]";
-connectAttr "BaseChar2RN.phl[28]" "skinCluster1.ma[2]";
-connectAttr "BaseChar2RN.phl[29]" "skinCluster2.ma[2]";
-connectAttr "BaseChar2RN.phl[30]" "skinCluster3.ma[2]";
-connectAttr "BaseChar2RN.phl[31]" "skinCluster1.lw[2]";
-connectAttr "BaseChar2RN.phl[32]" "skinCluster2.lw[2]";
-connectAttr "BaseChar2RN.phl[33]" "skinCluster3.lw[2]";
-connectAttr "BaseChar2RN.phl[34]" "skinCluster1.ifcl[2]";
-connectAttr "BaseChar2RN.phl[35]" "skinCluster2.ifcl[2]";
-connectAttr "BaseChar2RN.phl[36]" "skinCluster3.ifcl[2]";
-connectAttr "BaseChar2RN.phl[37]" "bindPose1.m[5]";
-connectAttr "BaseChar2RN.phl[38]" "bindPose2.m[5]";
-connectAttr "BaseChar2RN.phl[39]" "skinCluster3.ma[3]";
-connectAttr "BaseChar2RN.phl[40]" "skinCluster3.lw[3]";
-connectAttr "BaseChar2RN.phl[41]" "skinCluster3.ifcl[3]";
-connectAttr "BaseChar2RN.phl[42]" "bindPose1.m[6]";
-connectAttr "BaseChar2RN.phl[43]" "bindPose2.m[6]";
-connectAttr "BaseChar2RN.phl[44]" "skinCluster3.ma[4]";
-connectAttr "BaseChar2RN.phl[45]" "skinCluster3.lw[4]";
-connectAttr "BaseChar2RN.phl[46]" "skinCluster3.ifcl[4]";
-connectAttr "BaseChar2RN.phl[47]" "bindPose1.m[7]";
-connectAttr "BaseChar2RN.phl[48]" "bindPose2.m[7]";
-connectAttr "BaseChar2RN.phl[49]" "skinCluster1.ma[5]";
-connectAttr "BaseChar2RN.phl[50]" "skinCluster2.ma[5]";
-connectAttr "BaseChar2RN.phl[51]" "skinCluster3.ma[5]";
-connectAttr "BaseChar2RN.phl[52]" "skinCluster1.lw[5]";
-connectAttr "BaseChar2RN.phl[53]" "skinCluster2.lw[5]";
-connectAttr "BaseChar2RN.phl[54]" "skinCluster3.lw[5]";
-connectAttr "BaseChar2RN.phl[55]" "skinCluster1.ifcl[5]";
-connectAttr "BaseChar2RN.phl[56]" "skinCluster2.ifcl[5]";
-connectAttr "BaseChar2RN.phl[57]" "skinCluster3.ifcl[5]";
-connectAttr "BaseChar2RN.phl[58]" "bindPose1.m[8]";
-connectAttr "BaseChar2RN.phl[59]" "bindPose2.m[8]";
-connectAttr "BaseChar2RN.phl[60]" "skinCluster3.ma[6]";
-connectAttr "BaseChar2RN.phl[61]" "skinCluster3.lw[6]";
-connectAttr "BaseChar2RN.phl[62]" "skinCluster3.ifcl[6]";
-connectAttr "BaseChar2RN.phl[63]" "bindPose1.m[9]";
-connectAttr "BaseChar2RN.phl[64]" "bindPose2.m[9]";
-connectAttr "BaseChar2RN.phl[65]" "skinCluster3.ma[7]";
-connectAttr "BaseChar2RN.phl[66]" "skinCluster3.lw[7]";
-connectAttr "BaseChar2RN.phl[67]" "skinCluster3.ifcl[7]";
-connectAttr "BaseChar2RN.phl[68]" "bindPose1.m[10]";
-connectAttr "BaseChar2RN.phl[69]" "bindPose2.m[10]";
-connectAttr "BaseChar2RN.phl[70]" "skinCluster2.ptt";
-connectAttr "BaseChar2RN.phl[71]" "skinCluster1.ma[8]";
-connectAttr "BaseChar2RN.phl[72]" "skinCluster2.ma[8]";
-connectAttr "BaseChar2RN.phl[73]" "skinCluster3.ma[8]";
-connectAttr "BaseChar2RN.phl[74]" "skinCluster1.lw[8]";
-connectAttr "BaseChar2RN.phl[75]" "skinCluster2.lw[8]";
-connectAttr "BaseChar2RN.phl[76]" "skinCluster3.lw[8]";
-connectAttr "BaseChar2RN.phl[77]" "skinCluster1.ifcl[8]";
-connectAttr "BaseChar2RN.phl[78]" "skinCluster2.ifcl[8]";
-connectAttr "BaseChar2RN.phl[79]" "skinCluster3.ifcl[8]";
-connectAttr "BaseChar2RN.phl[80]" "bindPose1.m[11]";
-connectAttr "BaseChar2RN.phl[81]" "bindPose2.m[11]";
-connectAttr "BaseChar2RN.phl[82]" "skinCluster1.ma[9]";
-connectAttr "BaseChar2RN.phl[83]" "skinCluster2.ma[9]";
-connectAttr "BaseChar2RN.phl[84]" "skinCluster3.ma[9]";
-connectAttr "BaseChar2RN.phl[85]" "skinCluster1.lw[9]";
-connectAttr "BaseChar2RN.phl[86]" "skinCluster2.lw[9]";
-connectAttr "BaseChar2RN.phl[87]" "skinCluster3.lw[9]";
-connectAttr "BaseChar2RN.phl[88]" "skinCluster1.ifcl[9]";
-connectAttr "BaseChar2RN.phl[89]" "skinCluster2.ifcl[9]";
-connectAttr "BaseChar2RN.phl[90]" "skinCluster3.ifcl[9]";
-connectAttr "BaseChar2RN.phl[91]" "bindPose1.m[12]";
-connectAttr "BaseChar2RN.phl[92]" "bindPose2.m[12]";
-connectAttr "BaseChar2RN.phl[93]" "skinCluster1.ma[10]";
-connectAttr "BaseChar2RN.phl[94]" "skinCluster2.ma[10]";
-connectAttr "BaseChar2RN.phl[95]" "skinCluster3.ma[10]";
-connectAttr "BaseChar2RN.phl[96]" "skinCluster1.lw[10]";
-connectAttr "BaseChar2RN.phl[97]" "skinCluster2.lw[10]";
-connectAttr "BaseChar2RN.phl[98]" "skinCluster3.lw[10]";
-connectAttr "BaseChar2RN.phl[99]" "skinCluster1.ifcl[10]";
-connectAttr "BaseChar2RN.phl[100]" "skinCluster2.ifcl[10]";
-connectAttr "BaseChar2RN.phl[101]" "skinCluster3.ifcl[10]";
-connectAttr "BaseChar2RN.phl[102]" "bindPose1.m[13]";
-connectAttr "BaseChar2RN.phl[103]" "bindPose2.m[13]";
-connectAttr "BaseChar2RN.phl[104]" "skinCluster1.ma[11]";
-connectAttr "BaseChar2RN.phl[105]" "skinCluster2.ma[11]";
-connectAttr "BaseChar2RN.phl[106]" "skinCluster3.ma[11]";
-connectAttr "BaseChar2RN.phl[107]" "skinCluster1.lw[11]";
-connectAttr "BaseChar2RN.phl[108]" "skinCluster2.lw[11]";
-connectAttr "BaseChar2RN.phl[109]" "skinCluster3.lw[11]";
-connectAttr "BaseChar2RN.phl[110]" "skinCluster1.ifcl[11]";
-connectAttr "BaseChar2RN.phl[111]" "skinCluster2.ifcl[11]";
-connectAttr "BaseChar2RN.phl[112]" "skinCluster3.ifcl[11]";
-connectAttr "BaseChar2RN.phl[113]" "bindPose1.m[14]";
-connectAttr "BaseChar2RN.phl[114]" "bindPose2.m[14]";
-connectAttr "BaseChar2RN.phl[115]" "skinCluster1.ma[12]";
-connectAttr "BaseChar2RN.phl[116]" "skinCluster2.ma[12]";
-connectAttr "BaseChar2RN.phl[117]" "skinCluster3.ma[12]";
-connectAttr "BaseChar2RN.phl[118]" "skinCluster1.lw[12]";
-connectAttr "BaseChar2RN.phl[119]" "skinCluster2.lw[12]";
-connectAttr "BaseChar2RN.phl[120]" "skinCluster3.lw[12]";
-connectAttr "BaseChar2RN.phl[121]" "skinCluster1.ifcl[12]";
-connectAttr "BaseChar2RN.phl[122]" "skinCluster2.ifcl[12]";
-connectAttr "BaseChar2RN.phl[123]" "skinCluster3.ifcl[12]";
-connectAttr "BaseChar2RN.phl[124]" "bindPose1.m[15]";
-connectAttr "BaseChar2RN.phl[125]" "bindPose2.m[15]";
-connectAttr "BaseChar2RN.phl[126]" "skinCluster1.ma[13]";
-connectAttr "BaseChar2RN.phl[127]" "skinCluster2.ma[13]";
-connectAttr "BaseChar2RN.phl[128]" "skinCluster3.ma[13]";
-connectAttr "BaseChar2RN.phl[129]" "skinCluster1.lw[13]";
-connectAttr "BaseChar2RN.phl[130]" "skinCluster2.lw[13]";
-connectAttr "BaseChar2RN.phl[131]" "skinCluster3.lw[13]";
-connectAttr "BaseChar2RN.phl[132]" "skinCluster1.ifcl[13]";
-connectAttr "BaseChar2RN.phl[133]" "skinCluster2.ifcl[13]";
-connectAttr "BaseChar2RN.phl[134]" "skinCluster3.ifcl[13]";
-connectAttr "BaseChar2RN.phl[135]" "bindPose1.m[16]";
-connectAttr "BaseChar2RN.phl[136]" "bindPose2.m[16]";
-connectAttr "BaseChar2RN.phl[137]" "skinCluster1.ma[14]";
-connectAttr "BaseChar2RN.phl[138]" "skinCluster2.ma[14]";
-connectAttr "BaseChar2RN.phl[139]" "skinCluster3.ma[14]";
-connectAttr "BaseChar2RN.phl[140]" "skinCluster1.lw[14]";
-connectAttr "BaseChar2RN.phl[141]" "skinCluster2.lw[14]";
-connectAttr "BaseChar2RN.phl[142]" "skinCluster3.lw[14]";
-connectAttr "BaseChar2RN.phl[143]" "skinCluster1.ifcl[14]";
-connectAttr "BaseChar2RN.phl[144]" "skinCluster2.ifcl[14]";
-connectAttr "BaseChar2RN.phl[145]" "skinCluster3.ifcl[14]";
-connectAttr "BaseChar2RN.phl[146]" "bindPose1.m[17]";
-connectAttr "BaseChar2RN.phl[147]" "skinCluster1.ptt";
-connectAttr "BaseChar2RN.phl[148]" "bindPose2.m[17]";
-connectAttr "BaseChar2RN.phl[149]" "skinCluster1.ma[15]";
-connectAttr "BaseChar2RN.phl[150]" "skinCluster2.ma[15]";
-connectAttr "BaseChar2RN.phl[151]" "skinCluster3.ma[15]";
-connectAttr "BaseChar2RN.phl[152]" "skinCluster1.lw[15]";
-connectAttr "BaseChar2RN.phl[153]" "skinCluster2.lw[15]";
-connectAttr "BaseChar2RN.phl[154]" "skinCluster3.lw[15]";
-connectAttr "BaseChar2RN.phl[155]" "skinCluster1.ifcl[15]";
-connectAttr "BaseChar2RN.phl[156]" "skinCluster2.ifcl[15]";
-connectAttr "BaseChar2RN.phl[157]" "skinCluster3.ifcl[15]";
-connectAttr "BaseChar2RN.phl[158]" "bindPose1.m[18]";
-connectAttr "BaseChar2RN.phl[159]" "bindPose2.m[18]";
-connectAttr "BaseChar2RN.phl[160]" "skinCluster1.ma[16]";
-connectAttr "BaseChar2RN.phl[161]" "skinCluster2.ma[16]";
-connectAttr "BaseChar2RN.phl[162]" "skinCluster3.ma[16]";
-connectAttr "BaseChar2RN.phl[163]" "skinCluster1.lw[16]";
-connectAttr "BaseChar2RN.phl[164]" "skinCluster2.lw[16]";
-connectAttr "BaseChar2RN.phl[165]" "skinCluster3.lw[16]";
-connectAttr "BaseChar2RN.phl[166]" "skinCluster1.ifcl[16]";
-connectAttr "BaseChar2RN.phl[167]" "skinCluster2.ifcl[16]";
-connectAttr "BaseChar2RN.phl[168]" "skinCluster3.ifcl[16]";
-connectAttr "BaseChar2RN.phl[169]" "bindPose1.m[19]";
-connectAttr "BaseChar2RN.phl[170]" "bindPose2.m[19]";
-connectAttr "BaseChar2RN.phl[171]" "skinCluster1.ma[17]";
-connectAttr "BaseChar2RN.phl[172]" "skinCluster2.ma[17]";
-connectAttr "BaseChar2RN.phl[173]" "skinCluster3.ma[17]";
-connectAttr "BaseChar2RN.phl[174]" "skinCluster1.lw[17]";
-connectAttr "BaseChar2RN.phl[175]" "skinCluster2.lw[17]";
-connectAttr "BaseChar2RN.phl[176]" "skinCluster3.lw[17]";
-connectAttr "BaseChar2RN.phl[177]" "skinCluster1.ifcl[17]";
-connectAttr "BaseChar2RN.phl[178]" "skinCluster2.ifcl[17]";
-connectAttr "BaseChar2RN.phl[179]" "skinCluster3.ifcl[17]";
-connectAttr "BaseChar2RN.phl[180]" "WithShirt.dsm" -na;
-connectAttr "multiplyDivide1.ox" "BaseChar2RN.phl[181]";
-connectAttr "BaseChar2RN.phl[182]" "WithShirt.dsm" -na;
-connectAttr "BaseChar2RN.phl[183]" "multiplyDivide2.i2x";
-connectAttr "BaseChar2RN.phl[184]" "multiplyDivide1.i2x";
-connectAttr "BaseChar2RN.phl[185]" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[8].dn"
+connectAttr "BaseChar2RN.phl[191]" "bindPose1.m[1]";
+connectAttr "BaseChar2RN.phl[192]" "bindPose2.m[1]";
+connectAttr "BaseChar2RN.phl[193]" "bindPose1.m[2]";
+connectAttr "BaseChar2RN.phl[194]" "bindPose2.m[2]";
+connectAttr "BaseChar2RN.phl[195]" "skinCluster1.ma[0]";
+connectAttr "BaseChar2RN.phl[196]" "skinCluster2.ma[0]";
+connectAttr "BaseChar2RN.phl[197]" "skinCluster3.ma[0]";
+connectAttr "BaseChar2RN.phl[198]" "skinCluster1.lw[0]";
+connectAttr "BaseChar2RN.phl[199]" "skinCluster2.lw[0]";
+connectAttr "BaseChar2RN.phl[200]" "skinCluster3.lw[0]";
+connectAttr "BaseChar2RN.phl[201]" "skinCluster1.ifcl[0]";
+connectAttr "BaseChar2RN.phl[202]" "skinCluster2.ifcl[0]";
+connectAttr "BaseChar2RN.phl[203]" "skinCluster3.ifcl[0]";
+connectAttr "BaseChar2RN.phl[204]" "WithShirt.dsm" -na;
+connectAttr "BaseChar2RN.phl[205]" "bindPose1.m[3]";
+connectAttr "BaseChar2RN.phl[206]" "bindPose2.m[3]";
+connectAttr "BaseChar2RN.phl[207]" "skinCluster1.ma[1]";
+connectAttr "BaseChar2RN.phl[208]" "skinCluster2.ma[1]";
+connectAttr "BaseChar2RN.phl[209]" "skinCluster3.ma[1]";
+connectAttr "BaseChar2RN.phl[210]" "skinCluster1.lw[1]";
+connectAttr "BaseChar2RN.phl[211]" "skinCluster2.lw[1]";
+connectAttr "BaseChar2RN.phl[212]" "skinCluster3.lw[1]";
+connectAttr "BaseChar2RN.phl[213]" "skinCluster1.ifcl[1]";
+connectAttr "BaseChar2RN.phl[214]" "skinCluster2.ifcl[1]";
+connectAttr "BaseChar2RN.phl[215]" "skinCluster3.ifcl[1]";
+connectAttr "BaseChar2RN.phl[216]" "bindPose1.m[4]";
+connectAttr "BaseChar2RN.phl[217]" "bindPose2.m[4]";
+connectAttr "BaseChar2RN.phl[218]" "skinCluster1.ma[2]";
+connectAttr "BaseChar2RN.phl[219]" "skinCluster2.ma[2]";
+connectAttr "BaseChar2RN.phl[220]" "skinCluster3.ma[2]";
+connectAttr "BaseChar2RN.phl[221]" "skinCluster1.lw[2]";
+connectAttr "BaseChar2RN.phl[222]" "skinCluster2.lw[2]";
+connectAttr "BaseChar2RN.phl[223]" "skinCluster3.lw[2]";
+connectAttr "BaseChar2RN.phl[224]" "skinCluster1.ifcl[2]";
+connectAttr "BaseChar2RN.phl[225]" "skinCluster2.ifcl[2]";
+connectAttr "BaseChar2RN.phl[226]" "skinCluster3.ifcl[2]";
+connectAttr "BaseChar2RN.phl[227]" "bindPose1.m[5]";
+connectAttr "BaseChar2RN.phl[228]" "bindPose2.m[5]";
+connectAttr "BaseChar2RN.phl[229]" "skinCluster3.ma[3]";
+connectAttr "BaseChar2RN.phl[230]" "skinCluster3.lw[3]";
+connectAttr "BaseChar2RN.phl[231]" "skinCluster3.ifcl[3]";
+connectAttr "BaseChar2RN.phl[232]" "bindPose1.m[6]";
+connectAttr "BaseChar2RN.phl[233]" "bindPose2.m[6]";
+connectAttr "BaseChar2RN.phl[234]" "skinCluster3.ma[4]";
+connectAttr "BaseChar2RN.phl[235]" "skinCluster3.lw[4]";
+connectAttr "BaseChar2RN.phl[236]" "skinCluster3.ifcl[4]";
+connectAttr "BaseChar2RN.phl[237]" "bindPose1.m[7]";
+connectAttr "BaseChar2RN.phl[238]" "bindPose2.m[7]";
+connectAttr "BaseChar2RN.phl[239]" "skinCluster1.ma[5]";
+connectAttr "BaseChar2RN.phl[240]" "skinCluster2.ma[5]";
+connectAttr "BaseChar2RN.phl[241]" "skinCluster3.ma[5]";
+connectAttr "BaseChar2RN.phl[242]" "skinCluster1.lw[5]";
+connectAttr "BaseChar2RN.phl[243]" "skinCluster2.lw[5]";
+connectAttr "BaseChar2RN.phl[244]" "skinCluster3.lw[5]";
+connectAttr "BaseChar2RN.phl[245]" "skinCluster1.ifcl[5]";
+connectAttr "BaseChar2RN.phl[246]" "skinCluster2.ifcl[5]";
+connectAttr "BaseChar2RN.phl[247]" "skinCluster3.ifcl[5]";
+connectAttr "BaseChar2RN.phl[248]" "bindPose1.m[8]";
+connectAttr "BaseChar2RN.phl[249]" "bindPose2.m[8]";
+connectAttr "BaseChar2RN.phl[250]" "skinCluster3.ma[6]";
+connectAttr "BaseChar2RN.phl[251]" "skinCluster3.lw[6]";
+connectAttr "BaseChar2RN.phl[252]" "skinCluster3.ifcl[6]";
+connectAttr "BaseChar2RN.phl[253]" "bindPose1.m[9]";
+connectAttr "BaseChar2RN.phl[254]" "bindPose2.m[9]";
+connectAttr "BaseChar2RN.phl[255]" "skinCluster3.ma[7]";
+connectAttr "BaseChar2RN.phl[256]" "skinCluster3.lw[7]";
+connectAttr "BaseChar2RN.phl[257]" "skinCluster3.ifcl[7]";
+connectAttr "BaseChar2RN.phl[258]" "bindPose1.m[10]";
+connectAttr "BaseChar2RN.phl[259]" "bindPose2.m[10]";
+connectAttr "BaseChar2RN.phl[260]" "skinCluster2.ptt";
+connectAttr "BaseChar2RN.phl[261]" "skinCluster1.ma[8]";
+connectAttr "BaseChar2RN.phl[262]" "skinCluster2.ma[8]";
+connectAttr "BaseChar2RN.phl[263]" "skinCluster3.ma[8]";
+connectAttr "BaseChar2RN.phl[264]" "skinCluster1.lw[8]";
+connectAttr "BaseChar2RN.phl[265]" "skinCluster2.lw[8]";
+connectAttr "BaseChar2RN.phl[266]" "skinCluster3.lw[8]";
+connectAttr "BaseChar2RN.phl[267]" "skinCluster1.ifcl[8]";
+connectAttr "BaseChar2RN.phl[268]" "skinCluster2.ifcl[8]";
+connectAttr "BaseChar2RN.phl[269]" "skinCluster3.ifcl[8]";
+connectAttr "BaseChar2RN.phl[270]" "bindPose1.m[11]";
+connectAttr "BaseChar2RN.phl[271]" "bindPose2.m[11]";
+connectAttr "BaseChar2RN.phl[272]" "skinCluster1.ma[9]";
+connectAttr "BaseChar2RN.phl[273]" "skinCluster2.ma[9]";
+connectAttr "BaseChar2RN.phl[274]" "skinCluster3.ma[9]";
+connectAttr "BaseChar2RN.phl[275]" "skinCluster1.lw[9]";
+connectAttr "BaseChar2RN.phl[276]" "skinCluster2.lw[9]";
+connectAttr "BaseChar2RN.phl[277]" "skinCluster3.lw[9]";
+connectAttr "BaseChar2RN.phl[278]" "skinCluster1.ifcl[9]";
+connectAttr "BaseChar2RN.phl[279]" "skinCluster2.ifcl[9]";
+connectAttr "BaseChar2RN.phl[280]" "skinCluster3.ifcl[9]";
+connectAttr "BaseChar2RN.phl[281]" "bindPose1.m[12]";
+connectAttr "BaseChar2RN.phl[282]" "bindPose2.m[12]";
+connectAttr "BaseChar2RN.phl[283]" "skinCluster1.ma[10]";
+connectAttr "BaseChar2RN.phl[284]" "skinCluster2.ma[10]";
+connectAttr "BaseChar2RN.phl[285]" "skinCluster3.ma[10]";
+connectAttr "BaseChar2RN.phl[286]" "skinCluster1.lw[10]";
+connectAttr "BaseChar2RN.phl[287]" "skinCluster2.lw[10]";
+connectAttr "BaseChar2RN.phl[288]" "skinCluster3.lw[10]";
+connectAttr "BaseChar2RN.phl[289]" "skinCluster1.ifcl[10]";
+connectAttr "BaseChar2RN.phl[290]" "skinCluster2.ifcl[10]";
+connectAttr "BaseChar2RN.phl[291]" "skinCluster3.ifcl[10]";
+connectAttr "BaseChar2RN.phl[292]" "bindPose1.m[13]";
+connectAttr "BaseChar2RN.phl[293]" "bindPose2.m[13]";
+connectAttr "BaseChar2RN.phl[294]" "skinCluster1.ma[11]";
+connectAttr "BaseChar2RN.phl[295]" "skinCluster2.ma[11]";
+connectAttr "BaseChar2RN.phl[296]" "skinCluster3.ma[11]";
+connectAttr "BaseChar2RN.phl[297]" "skinCluster1.lw[11]";
+connectAttr "BaseChar2RN.phl[298]" "skinCluster2.lw[11]";
+connectAttr "BaseChar2RN.phl[299]" "skinCluster3.lw[11]";
+connectAttr "BaseChar2RN.phl[300]" "skinCluster1.ifcl[11]";
+connectAttr "BaseChar2RN.phl[301]" "skinCluster2.ifcl[11]";
+connectAttr "BaseChar2RN.phl[302]" "skinCluster3.ifcl[11]";
+connectAttr "BaseChar2RN.phl[303]" "bindPose1.m[14]";
+connectAttr "BaseChar2RN.phl[304]" "bindPose2.m[14]";
+connectAttr "BaseChar2RN.phl[305]" "skinCluster1.ma[12]";
+connectAttr "BaseChar2RN.phl[306]" "skinCluster2.ma[12]";
+connectAttr "BaseChar2RN.phl[307]" "skinCluster3.ma[12]";
+connectAttr "BaseChar2RN.phl[308]" "skinCluster1.lw[12]";
+connectAttr "BaseChar2RN.phl[309]" "skinCluster2.lw[12]";
+connectAttr "BaseChar2RN.phl[310]" "skinCluster3.lw[12]";
+connectAttr "BaseChar2RN.phl[311]" "skinCluster1.ifcl[12]";
+connectAttr "BaseChar2RN.phl[312]" "skinCluster2.ifcl[12]";
+connectAttr "BaseChar2RN.phl[313]" "skinCluster3.ifcl[12]";
+connectAttr "BaseChar2RN.phl[314]" "bindPose1.m[15]";
+connectAttr "BaseChar2RN.phl[315]" "bindPose2.m[15]";
+connectAttr "BaseChar2RN.phl[316]" "skinCluster1.ma[13]";
+connectAttr "BaseChar2RN.phl[317]" "skinCluster2.ma[13]";
+connectAttr "BaseChar2RN.phl[318]" "skinCluster3.ma[13]";
+connectAttr "BaseChar2RN.phl[319]" "skinCluster1.lw[13]";
+connectAttr "BaseChar2RN.phl[320]" "skinCluster2.lw[13]";
+connectAttr "BaseChar2RN.phl[321]" "skinCluster3.lw[13]";
+connectAttr "BaseChar2RN.phl[322]" "skinCluster1.ifcl[13]";
+connectAttr "BaseChar2RN.phl[323]" "skinCluster2.ifcl[13]";
+connectAttr "BaseChar2RN.phl[324]" "skinCluster3.ifcl[13]";
+connectAttr "BaseChar2RN.phl[325]" "bindPose1.m[16]";
+connectAttr "BaseChar2RN.phl[326]" "bindPose2.m[16]";
+connectAttr "BaseChar2RN.phl[327]" "skinCluster1.ma[14]";
+connectAttr "BaseChar2RN.phl[328]" "skinCluster2.ma[14]";
+connectAttr "BaseChar2RN.phl[329]" "skinCluster3.ma[14]";
+connectAttr "BaseChar2RN.phl[330]" "skinCluster1.lw[14]";
+connectAttr "BaseChar2RN.phl[331]" "skinCluster2.lw[14]";
+connectAttr "BaseChar2RN.phl[332]" "skinCluster3.lw[14]";
+connectAttr "BaseChar2RN.phl[333]" "skinCluster1.ifcl[14]";
+connectAttr "BaseChar2RN.phl[334]" "skinCluster2.ifcl[14]";
+connectAttr "BaseChar2RN.phl[335]" "skinCluster3.ifcl[14]";
+connectAttr "BaseChar2RN.phl[336]" "bindPose1.m[17]";
+connectAttr "BaseChar2RN.phl[337]" "skinCluster1.ptt";
+connectAttr "BaseChar2RN.phl[338]" "bindPose2.m[17]";
+connectAttr "BaseChar2RN.phl[339]" "skinCluster1.ma[15]";
+connectAttr "BaseChar2RN.phl[340]" "skinCluster2.ma[15]";
+connectAttr "BaseChar2RN.phl[341]" "skinCluster3.ma[15]";
+connectAttr "BaseChar2RN.phl[342]" "skinCluster1.lw[15]";
+connectAttr "BaseChar2RN.phl[343]" "skinCluster2.lw[15]";
+connectAttr "BaseChar2RN.phl[344]" "skinCluster3.lw[15]";
+connectAttr "BaseChar2RN.phl[345]" "skinCluster1.ifcl[15]";
+connectAttr "BaseChar2RN.phl[346]" "skinCluster2.ifcl[15]";
+connectAttr "BaseChar2RN.phl[347]" "skinCluster3.ifcl[15]";
+connectAttr "BaseChar2RN.phl[348]" "bindPose1.m[18]";
+connectAttr "BaseChar2RN.phl[349]" "bindPose2.m[18]";
+connectAttr "BaseChar2RN.phl[350]" "skinCluster1.ma[16]";
+connectAttr "BaseChar2RN.phl[351]" "skinCluster2.ma[16]";
+connectAttr "BaseChar2RN.phl[352]" "skinCluster3.ma[16]";
+connectAttr "BaseChar2RN.phl[353]" "skinCluster1.lw[16]";
+connectAttr "BaseChar2RN.phl[354]" "skinCluster2.lw[16]";
+connectAttr "BaseChar2RN.phl[355]" "skinCluster3.lw[16]";
+connectAttr "BaseChar2RN.phl[356]" "skinCluster1.ifcl[16]";
+connectAttr "BaseChar2RN.phl[357]" "skinCluster2.ifcl[16]";
+connectAttr "BaseChar2RN.phl[358]" "skinCluster3.ifcl[16]";
+connectAttr "BaseChar2RN.phl[359]" "bindPose1.m[19]";
+connectAttr "BaseChar2RN.phl[360]" "bindPose2.m[19]";
+connectAttr "BaseChar2RN.phl[361]" "skinCluster1.ma[17]";
+connectAttr "BaseChar2RN.phl[362]" "skinCluster2.ma[17]";
+connectAttr "BaseChar2RN.phl[363]" "skinCluster3.ma[17]";
+connectAttr "BaseChar2RN.phl[364]" "skinCluster1.lw[17]";
+connectAttr "BaseChar2RN.phl[365]" "skinCluster2.lw[17]";
+connectAttr "BaseChar2RN.phl[366]" "skinCluster3.lw[17]";
+connectAttr "BaseChar2RN.phl[367]" "skinCluster1.ifcl[17]";
+connectAttr "BaseChar2RN.phl[368]" "skinCluster2.ifcl[17]";
+connectAttr "BaseChar2RN.phl[369]" "skinCluster3.ifcl[17]";
+connectAttr "BaseChar2RN.phl[370]" "WithShirt.dsm" -na;
+connectAttr "multiplyDivide1.ox" "BaseChar2RN.phl[371]";
+connectAttr "BaseChar2RN.phl[372]" "WithShirt.dsm" -na;
+connectAttr "BaseChar2RN.phl[373]" "multiplyDivide2.i2x";
+connectAttr "BaseChar2RN.phl[374]" "multiplyDivide1.i2x";
+connectAttr "BaseChar2RN.phl[375]" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[8].dn"
 		;
-connectAttr "BaseChar2RN.phl[186]" "HoodieShape.v";
-connectAttr "BaseChar2RN.phl[187]" "Shirt.v";
-connectAttr "BaseChar2RN.phl[188]" "multiplyDivide2.i1x";
-connectAttr "BaseChar2RN.phl[189]" "plusMinusAverage1.i1[1]";
-connectAttr "BaseChar2RN.phl[190]" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[3].dn"
+connectAttr "BaseChar2RN.phl[376]" "HoodieShape.v";
+connectAttr "BaseChar2RN.phl[377]" "Shirt.v";
+connectAttr "BaseChar2RN.phl[378]" "multiplyDivide2.i1x";
+connectAttr "BaseChar2RN.phl[379]" "plusMinusAverage1.i1[1]";
+connectAttr "BaseChar2RN.phl[380]" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[3].dn"
 		;
-connectAttr "BodyMeshSmolShape.iog" "BaseChar2RN.phl[191]";
+connectAttr "BodyMeshSmolShape.iog" "BaseChar2RN.phl[381]";
 connectAttr "multiplyDivide2.ox" "BodyMeshSmol.v";
 connectAttr "groupId1.id" "BodyMeshSmolShape.iog.og[4].gid";
 connectAttr "skinCluster3.og[0]" "BodyMeshSmolShape.i";
@@ -15317,8 +15339,10 @@ connectAttr "polyTweakUV2.uvtk[0]" "ShirtShape.uvst[0].uvtw";
 connectAttr "skinCluster1.og[0]" "HoodieShape.i";
 relationship "link" ":lightLinker1" ":initialShadingGroup.message" ":defaultLightSet.message";
 relationship "link" ":lightLinker1" ":initialParticleSE.message" ":defaultLightSet.message";
+relationship "link" ":lightLinker1" "standardSurface2SG.message" ":defaultLightSet.message";
 relationship "shadowLink" ":lightLinker1" ":initialShadingGroup.message" ":defaultLightSet.message";
 relationship "shadowLink" ":lightLinker1" ":initialParticleSE.message" ":defaultLightSet.message";
+relationship "shadowLink" ":lightLinker1" "standardSurface2SG.message" ":defaultLightSet.message";
 connectAttr "layerManager.dli[0]" "defaultLayer.id";
 connectAttr "renderLayerManager.rlmi[0]" "defaultRenderLayer.rlid";
 connectAttr "BaseChar2RNfosterParent1.msg" "BaseChar2RN.fp";
@@ -15421,16 +15445,88 @@ connectAttr "place2dTexture1.vt3" "file1.vt3";
 connectAttr "place2dTexture1.vc1" "file1.vc1";
 connectAttr "place2dTexture1.o" "file1.uv";
 connectAttr "place2dTexture1.ofs" "file1.fs";
-connectAttr ":openPBR_shader1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[0].dn"
+connectAttr ":defaultColorMgtGlobals.cme" "pasted__file1.cme";
+connectAttr ":defaultColorMgtGlobals.cfe" "pasted__file1.cmcf";
+connectAttr ":defaultColorMgtGlobals.cfp" "pasted__file1.cmcp";
+connectAttr ":defaultColorMgtGlobals.wsn" "pasted__file1.ws";
+connectAttr "pasted__place2dTexture1.c" "pasted__file1.c";
+connectAttr "pasted__place2dTexture1.tf" "pasted__file1.tf";
+connectAttr "pasted__place2dTexture1.rf" "pasted__file1.rf";
+connectAttr "pasted__place2dTexture1.mu" "pasted__file1.mu";
+connectAttr "pasted__place2dTexture1.mv" "pasted__file1.mv";
+connectAttr "pasted__place2dTexture1.s" "pasted__file1.s";
+connectAttr "pasted__place2dTexture1.wu" "pasted__file1.wu";
+connectAttr "pasted__place2dTexture1.wv" "pasted__file1.wv";
+connectAttr "pasted__place2dTexture1.re" "pasted__file1.re";
+connectAttr "pasted__place2dTexture1.of" "pasted__file1.of";
+connectAttr "pasted__place2dTexture1.r" "pasted__file1.ro";
+connectAttr "pasted__place2dTexture1.n" "pasted__file1.n";
+connectAttr "pasted__place2dTexture1.vt1" "pasted__file1.vt1";
+connectAttr "pasted__place2dTexture1.vt2" "pasted__file1.vt2";
+connectAttr "pasted__place2dTexture1.vt3" "pasted__file1.vt3";
+connectAttr "pasted__place2dTexture1.vc1" "pasted__file1.vc1";
+connectAttr "pasted__place2dTexture1.o" "pasted__file1.uv";
+connectAttr "pasted__place2dTexture1.ofs" "pasted__file1.fs";
+connectAttr "file2.oc" "MAT_shirt_skin03.bc";
+connectAttr "MAT_shirt_skin03.oc" "standardSurface2SG.ss";
+connectAttr "ShirtShape.iog" "standardSurface2SG.dsm" -na;
+connectAttr "standardSurface2SG.msg" "materialInfo1.sg";
+connectAttr "MAT_shirt_skin03.msg" "materialInfo1.m";
+connectAttr "file2.msg" "materialInfo1.t" -na;
+connectAttr ":defaultColorMgtGlobals.cme" "pasted__file2.cme";
+connectAttr ":defaultColorMgtGlobals.cfe" "pasted__file2.cmcf";
+connectAttr ":defaultColorMgtGlobals.cfp" "pasted__file2.cmcp";
+connectAttr ":defaultColorMgtGlobals.wsn" "pasted__file2.ws";
+connectAttr "pasted__place2dTexture2.c" "pasted__file2.c";
+connectAttr "pasted__place2dTexture2.tf" "pasted__file2.tf";
+connectAttr "pasted__place2dTexture2.rf" "pasted__file2.rf";
+connectAttr "pasted__place2dTexture2.mu" "pasted__file2.mu";
+connectAttr "pasted__place2dTexture2.mv" "pasted__file2.mv";
+connectAttr "pasted__place2dTexture2.s" "pasted__file2.s";
+connectAttr "pasted__place2dTexture2.wu" "pasted__file2.wu";
+connectAttr "pasted__place2dTexture2.wv" "pasted__file2.wv";
+connectAttr "pasted__place2dTexture2.re" "pasted__file2.re";
+connectAttr "pasted__place2dTexture2.of" "pasted__file2.of";
+connectAttr "pasted__place2dTexture2.r" "pasted__file2.ro";
+connectAttr "pasted__place2dTexture2.n" "pasted__file2.n";
+connectAttr "pasted__place2dTexture2.vt1" "pasted__file2.vt1";
+connectAttr "pasted__place2dTexture2.vt2" "pasted__file2.vt2";
+connectAttr "pasted__place2dTexture2.vt3" "pasted__file2.vt3";
+connectAttr "pasted__place2dTexture2.vc1" "pasted__file2.vc1";
+connectAttr "pasted__place2dTexture2.o" "pasted__file2.uv";
+connectAttr "pasted__place2dTexture2.ofs" "pasted__file2.fs";
+connectAttr ":defaultColorMgtGlobals.cme" "file2.cme";
+connectAttr ":defaultColorMgtGlobals.cfe" "file2.cmcf";
+connectAttr ":defaultColorMgtGlobals.cfp" "file2.cmcp";
+connectAttr ":defaultColorMgtGlobals.wsn" "file2.ws";
+connectAttr "place2dTexture2.c" "file2.c";
+connectAttr "place2dTexture2.tf" "file2.tf";
+connectAttr "place2dTexture2.rf" "file2.rf";
+connectAttr "place2dTexture2.mu" "file2.mu";
+connectAttr "place2dTexture2.mv" "file2.mv";
+connectAttr "place2dTexture2.s" "file2.s";
+connectAttr "place2dTexture2.wu" "file2.wu";
+connectAttr "place2dTexture2.wv" "file2.wv";
+connectAttr "place2dTexture2.re" "file2.re";
+connectAttr "place2dTexture2.of" "file2.of";
+connectAttr "place2dTexture2.r" "file2.ro";
+connectAttr "place2dTexture2.n" "file2.n";
+connectAttr "place2dTexture2.vt1" "file2.vt1";
+connectAttr "place2dTexture2.vt2" "file2.vt2";
+connectAttr "place2dTexture2.vt3" "file2.vt3";
+connectAttr "place2dTexture2.vc1" "file2.vc1";
+connectAttr "place2dTexture2.o" "file2.uv";
+connectAttr "place2dTexture2.ofs" "file2.fs";
+connectAttr "MAT_shirt_skin03.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[0].dn"
 		;
-connectAttr ":initialParticleSE.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[1].dn"
+connectAttr "file2.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[1].dn"
 		;
-connectAttr ":initialShadingGroup.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[2].dn"
+connectAttr "standardSurface2SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[2].dn"
 		;
-connectAttr "file1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[3].dn"
+connectAttr "place2dTexture2.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[3].dn"
 		;
-connectAttr "place2dTexture1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[4].dn"
-		;
+connectAttr "standardSurface2SG.pa" ":renderPartition.st" -na;
+connectAttr "MAT_shirt_skin03.msg" ":defaultShaderList1.s" -na;
 connectAttr "plusMinusAverage1.msg" ":defaultRenderUtilityList1.u" -na;
 connectAttr "floatConstant1.msg" ":defaultRenderUtilityList1.u" -na;
 connectAttr "multiplyDivide1.msg" ":defaultRenderUtilityList1.u" -na;
@@ -15439,12 +15535,19 @@ connectAttr "pasted__floatConstant1.msg" ":defaultRenderUtilityList1.u" -na;
 connectAttr "pasted__multiplyDivide1.msg" ":defaultRenderUtilityList1.u" -na;
 connectAttr "multiplyDivide2.msg" ":defaultRenderUtilityList1.u" -na;
 connectAttr "place2dTexture1.msg" ":defaultRenderUtilityList1.u" -na;
+connectAttr "pasted__place2dTexture1.msg" ":defaultRenderUtilityList1.u" -na;
+connectAttr "pasted__place2dTexture2.msg" ":defaultRenderUtilityList1.u" -na;
+connectAttr "place2dTexture2.msg" ":defaultRenderUtilityList1.u" -na;
 connectAttr "defaultRenderLayer.msg" ":defaultRenderingList1.r" -na;
 connectAttr "file1.msg" ":defaultTextureList1.tx" -na;
+connectAttr "pasted__file1.msg" ":defaultTextureList1.tx" -na;
+connectAttr "pasted__file2.msg" ":defaultTextureList1.tx" -na;
+connectAttr "file2.msg" ":defaultTextureList1.tx" -na;
 connectAttr "file1.oc" ":openPBR_shader1.bc";
 connectAttr "HoodieShape.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "ShirtShape.iog" ":initialShadingGroup.dsm" -na;
 connectAttr "file1.msg" ":initialMaterialInfo.t" -na;
+connectAttr "pasted__file1.msg" ":initialMaterialInfo.t" -na;
+connectAttr "pasted__file2.msg" ":initialMaterialInfo.t" -na;
 connectAttr "groupId1.msg" ":defaultLastHiddenSet.gn" -na;
 connectAttr "BodyMeshSmolShape.iog.og[4]" ":defaultLastHiddenSet.dsm" -na;
 // End of Faceless.ma
