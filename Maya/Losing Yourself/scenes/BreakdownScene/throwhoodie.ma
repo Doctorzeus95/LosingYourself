@@ -1,6 +1,6 @@
 //Maya ASCII 2026 scene
 //Name: throwhoodie.ma
-//Last modified: Thu, Dec 17, 2026 03:03:15 AM
+//Last modified: Thu, Dec 17, 2026 04:25:41 AM
 //Codeset: 1252
 file -rdi 1 -ns "hoodie" -rfn "FacelessRN1" -op "v=0;" -typ "mayaAscii" "D:/Schoolwork/GAMES3660/LosingYourself/Maya/Losing Yourself//assets/Models/Characters/Faceless/Faceless.ma";
 file -rdi 2 -ns "BaseChar2" -rfn "hoodie:BaseChar2RN" -op "v=0;" -typ "mayaAscii"
@@ -17,26 +17,27 @@ requires "stereoCamera" "10.0";
 requires -nodeType "gameFbxExporter" "gameFbxExporter" "1.0";
 requires -nodeType "aiOptions" -nodeType "aiAOVDriver" -nodeType "aiAOVFilter" -nodeType "aiImagerDenoiserOidn"
 		 "mtoa" "5.5.4.2";
+requires "stereoCamera" "10.0";
 currentUnit -l centimeter -a degree -t film;
 fileInfo "application" "maya";
 fileInfo "product" "Maya 2026";
 fileInfo "version" "2026";
 fileInfo "cutIdentifier" "202510291147-60ec9eda33";
 fileInfo "osv" "Windows 11 Pro v2009 (Build: 26300)";
-fileInfo "UUID" "F9373440-4AEF-B85D-F106-4CBC91925AE2";
+fileInfo "UUID" "17C21821-47FF-41DE-B79E-F7A4CF8B9BC4";
 createNode transform -s -n "persp";
 	rename -uid "57454DF6-4553-17B6-300A-128E73DD7479";
-	setAttr ".t" -type "double3" 891.86645574154693 714.81692581863331 118.85475318019667 ;
-	setAttr ".r" -type "double3" -42.938352764783225 -2408.2000000027201 2.5444437451708134e-14 ;
+	setAttr ".t" -type "double3" 301.46706503369558 69.410094797214981 77.427377176353374 ;
+	setAttr ".r" -type "double3" 9.8616472352326028 -2461.0000000025816 0 ;
 createNode camera -s -n "perspShape" -p "persp";
 	rename -uid "6C5238BF-4D38-8D6C-FB50-068CE3A41692";
 	setAttr -k off ".v";
 	setAttr ".fl" 34.999999999999993;
-	setAttr ".coi" 894.01824535160154;
+	setAttr ".coi" 129.01078357721713;
 	setAttr ".imn" -type "string" "persp";
 	setAttr ".den" -type "string" "persp_depth";
 	setAttr ".man" -type "string" "persp_mask";
-	setAttr ".tp" -type "double3" 234.15628814697266 71.393686056137085 19.472332954406738 ;
+	setAttr ".tp" -type "double3" 174.21234957036455 93.71432965251563 17.815582109083152 ;
 	setAttr ".hc" -type "string" "viewSet -p %camera";
 createNode transform -s -n "top";
 	rename -uid "6C24A308-40A9-B3F7-38AE-00AEEB0BA2E6";
@@ -105,7 +106,7 @@ createNode camera -n "ShotCamShape1" -p "ShotCam1";
 	setAttr ".dgc" -type "float3" 0 0 0 ;
 	setAttr ".ai_translator" -type "string" "perspective";
 createNode fosterParent -n "FacelessRN1fosterParent1";
-	rename -uid "5C27F840-4B22-75E2-FA15-569A1D3D23E0";
+	rename -uid "088E0DBE-43A3-74CC-4030-E98DA3E03643";
 createNode parentConstraint -n "Root_parentConstraint1" -p "FacelessRN1fosterParent1";
 	rename -uid "1717A3B6-4B24-76D4-2B19-03AABD20E841";
 	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "FKWrist_LW0" -dv 1 -min 0 -at "double";
@@ -121,25 +122,25 @@ createNode parentConstraint -n "Root_parentConstraint1" -p "FacelessRN1fosterPar
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" 75.485578735977384 -45.984995087851836 -145.75641834729359 ;
+	setAttr ".lr" -type "double3" -66.94442824361397 16.199039527079812 -97.939824041554232 ;
 	setAttr ".rst" -type "double3" 155.83790311763968 11.447728417025047 48.864111424667193 ;
 	setAttr ".rsrr" -type "double3" 0 116.41585434419528 0 ;
 	setAttr -k on ".w0";
 createNode lightLinker -s -n "lightLinker1";
-	rename -uid "79082E66-41D2-0A1A-F47F-CD95E919A8B2";
+	rename -uid "0E662FE3-47D7-A603-DB50-53880A3DA556";
 	setAttr -s 26 ".lnk";
 	setAttr -s 26 ".slnk";
 createNode shapeEditorManager -n "shapeEditorManager";
-	rename -uid "56BB31A5-4283-2473-2A55-AC9187D8199C";
+	rename -uid "BA592C6F-4D57-0360-2731-B9893615D6E8";
 createNode poseInterpolatorManager -n "poseInterpolatorManager";
-	rename -uid "AC13BA7C-4835-0C0A-A55F-07985743C299";
+	rename -uid "21D5C416-48D3-1DD1-2C2E-51947D944084";
 createNode displayLayerManager -n "layerManager";
-	rename -uid "E91285A8-483A-EC36-EB2D-0BA72A386617";
+	rename -uid "FA1DA4C9-4FDA-FA38-D39A-DA89A7FECA01";
 createNode displayLayer -n "defaultLayer";
 	rename -uid "A1FC05C6-4BBA-C659-3568-9EBE845D68B9";
 	setAttr ".ufem" -type "stringArray" 0  ;
 createNode renderLayerManager -n "renderLayerManager";
-	rename -uid "3F602D31-4D4C-4A17-3119-4A854A0FE705";
+	rename -uid "6ED60E5A-4C38-AAAE-E744-C59B63DA557F";
 createNode renderLayer -n "defaultRenderLayer";
 	rename -uid "A28F0ACB-41C3-3060-6BFE-DD9A117CE3CB";
 	setAttr ".g" yes;
@@ -1089,12 +1090,12 @@ createNode reference -n "FacelessRN1";
 		2 "hoodie:groupParts1" "inputRemoveComponent" " -type \"componentList\" 1 \"f[580:963]\""
 		
 		2 "hoodie:groupParts1" "groupId" " 359"
-		3 "hoodie:groupId1.groupId" "hoodie:groupParts1.groupId" ""
 		3 "hoodie:groupId1.groupId" "|hoodie:BaseChar2RNfosterParent1|hoodie:BodyMeshSmol|hoodie:BodyMeshSmolShape.instObjGroups.objectGroups[4].objectGroupId" 
 		""
 		3 "|hoodie:BaseChar2RNfosterParent1|hoodie:BodyMeshSmol|hoodie:BodyMeshSmolShape.instObjGroups.objectGroups[4]" 
 		":defaultLastHiddenSet.dagSetMembers" "-na"
 		3 "hoodie:groupId1.message" ":defaultLastHiddenSet.groupNodes" "-na"
+		3 "hoodie:groupId1.groupId" "hoodie:groupParts1.groupId" ""
 		"hoodie:BaseChar2RN" 1178
 		0 "|FacelessRN1fosterParent1|Root_parentConstraint1" "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root" 
 		"-s -r "
@@ -1620,15 +1621,6 @@ createNode reference -n "FacelessRN1";
 		"blendIKWristJointR" " -k 1 0"
 		2 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Spine|hoodie:BaseChar2:WaistUpper|hoodie:BaseChar2:Spine1|hoodie:BaseChar2:SpineShoulders|hoodie:BaseChar2:IKArm_L|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKShoulderJoint_L|hoodie:BaseChar2:IKElbowJoint_L|hoodie:BaseChar2:effector2" 
 		"blendIKWristJointL" " -k 1 0"
-		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_R|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_R|hoodie:BaseChar2:IKKneeJoint_R|hoodie:BaseChar2:IKAnkleJoint_R.translateX" 
-		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_R|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_R|hoodie:BaseChar2:IKKneeJoint_R|hoodie:BaseChar2:effector4.translateX" 
-		""
-		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_R|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_R|hoodie:BaseChar2:IKKneeJoint_R|hoodie:BaseChar2:IKAnkleJoint_R.translateY" 
-		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_R|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_R|hoodie:BaseChar2:IKKneeJoint_R|hoodie:BaseChar2:effector4.translateY" 
-		""
-		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_R|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_R|hoodie:BaseChar2:IKKneeJoint_R|hoodie:BaseChar2:IKAnkleJoint_R.translateZ" 
-		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_R|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_R|hoodie:BaseChar2:IKKneeJoint_R|hoodie:BaseChar2:effector4.translateZ" 
-		""
 		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Spine|hoodie:BaseChar2:WaistUpper|hoodie:BaseChar2:Spine1|hoodie:BaseChar2:SpineShoulders|hoodie:BaseChar2:IKArm_L|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKShoulderJoint_L|hoodie:BaseChar2:IKElbowJoint_L|hoodie:BaseChar2:IKWristJoint_L.translateX" 
 		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Spine|hoodie:BaseChar2:WaistUpper|hoodie:BaseChar2:Spine1|hoodie:BaseChar2:SpineShoulders|hoodie:BaseChar2:IKArm_L|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKShoulderJoint_L|hoodie:BaseChar2:IKElbowJoint_L|hoodie:BaseChar2:effector2.translateX" 
 		""
@@ -1637,24 +1629,6 @@ createNode reference -n "FacelessRN1";
 		""
 		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Spine|hoodie:BaseChar2:WaistUpper|hoodie:BaseChar2:Spine1|hoodie:BaseChar2:SpineShoulders|hoodie:BaseChar2:IKArm_L|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKShoulderJoint_L|hoodie:BaseChar2:IKElbowJoint_L|hoodie:BaseChar2:IKWristJoint_L.translateZ" 
 		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Spine|hoodie:BaseChar2:WaistUpper|hoodie:BaseChar2:Spine1|hoodie:BaseChar2:SpineShoulders|hoodie:BaseChar2:IKArm_L|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKShoulderJoint_L|hoodie:BaseChar2:IKElbowJoint_L|hoodie:BaseChar2:effector2.translateZ" 
-		""
-		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Spine|hoodie:BaseChar2:WaistUpper|hoodie:BaseChar2:Spine1|hoodie:BaseChar2:SpineShoulders|hoodie:BaseChar2:Head|hoodie:BaseChar2:Head_parentConstraint1.constraintTranslateX" 
-		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Spine|hoodie:BaseChar2:WaistUpper|hoodie:BaseChar2:Spine1|hoodie:BaseChar2:SpineShoulders|hoodie:BaseChar2:Head.translateX" 
-		""
-		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Spine|hoodie:BaseChar2:WaistUpper|hoodie:BaseChar2:Spine1|hoodie:BaseChar2:SpineShoulders|hoodie:BaseChar2:Head|hoodie:BaseChar2:Head_parentConstraint1.constraintTranslateY" 
-		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Spine|hoodie:BaseChar2:WaistUpper|hoodie:BaseChar2:Spine1|hoodie:BaseChar2:SpineShoulders|hoodie:BaseChar2:Head.translateY" 
-		""
-		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Spine|hoodie:BaseChar2:WaistUpper|hoodie:BaseChar2:Spine1|hoodie:BaseChar2:SpineShoulders|hoodie:BaseChar2:Head|hoodie:BaseChar2:Head_parentConstraint1.constraintTranslateZ" 
-		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Spine|hoodie:BaseChar2:WaistUpper|hoodie:BaseChar2:Spine1|hoodie:BaseChar2:SpineShoulders|hoodie:BaseChar2:Head.translateZ" 
-		""
-		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_L|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_L|hoodie:BaseChar2:IKKneeJoint_L|hoodie:BaseChar2:IKAnkleJoint_L.translateX" 
-		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_L|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_L|hoodie:BaseChar2:IKKneeJoint_L|hoodie:BaseChar2:effector3.translateX" 
-		""
-		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_L|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_L|hoodie:BaseChar2:IKKneeJoint_L|hoodie:BaseChar2:IKAnkleJoint_L.translateY" 
-		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_L|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_L|hoodie:BaseChar2:IKKneeJoint_L|hoodie:BaseChar2:effector3.translateY" 
-		""
-		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_L|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_L|hoodie:BaseChar2:IKKneeJoint_L|hoodie:BaseChar2:IKAnkleJoint_L.translateZ" 
-		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_L|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_L|hoodie:BaseChar2:IKKneeJoint_L|hoodie:BaseChar2:effector3.translateZ" 
 		""
 		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_L|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_L|hoodie:BaseChar2:IKKneeJoint_L|hoodie:BaseChar2:IKAnkleJoint_L|hoodie:BaseChar2:IKAnkleJoint_L_orientConstraint1.constraintRotateX" 
 		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_L|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_L|hoodie:BaseChar2:IKKneeJoint_L|hoodie:BaseChar2:IKAnkleJoint_L.rotateX" 
@@ -1665,6 +1639,15 @@ createNode reference -n "FacelessRN1";
 		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_L|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_L|hoodie:BaseChar2:IKKneeJoint_L|hoodie:BaseChar2:IKAnkleJoint_L|hoodie:BaseChar2:IKAnkleJoint_L_orientConstraint1.constraintRotateZ" 
 		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_L|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_L|hoodie:BaseChar2:IKKneeJoint_L|hoodie:BaseChar2:IKAnkleJoint_L.rotateZ" 
 		""
+		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_L|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_L|hoodie:BaseChar2:IKKneeJoint_L|hoodie:BaseChar2:IKAnkleJoint_L.translateX" 
+		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_L|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_L|hoodie:BaseChar2:IKKneeJoint_L|hoodie:BaseChar2:effector3.translateX" 
+		""
+		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_L|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_L|hoodie:BaseChar2:IKKneeJoint_L|hoodie:BaseChar2:IKAnkleJoint_L.translateY" 
+		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_L|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_L|hoodie:BaseChar2:IKKneeJoint_L|hoodie:BaseChar2:effector3.translateY" 
+		""
+		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_L|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_L|hoodie:BaseChar2:IKKneeJoint_L|hoodie:BaseChar2:IKAnkleJoint_L.translateZ" 
+		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_L|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_L|hoodie:BaseChar2:IKKneeJoint_L|hoodie:BaseChar2:effector3.translateZ" 
+		""
 		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Spine|hoodie:BaseChar2:WaistUpper|hoodie:BaseChar2:Spine1|hoodie:BaseChar2:SpineShoulders|hoodie:BaseChar2:IKArm_R|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKShoulderJoint_R|hoodie:BaseChar2:IKElbowJoint_R|hoodie:BaseChar2:IKWristJoint_R.translateX" 
 		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Spine|hoodie:BaseChar2:WaistUpper|hoodie:BaseChar2:Spine1|hoodie:BaseChar2:SpineShoulders|hoodie:BaseChar2:IKArm_R|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKShoulderJoint_R|hoodie:BaseChar2:IKElbowJoint_R|hoodie:BaseChar2:effector1.translateX" 
 		""
@@ -1674,6 +1657,15 @@ createNode reference -n "FacelessRN1";
 		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Spine|hoodie:BaseChar2:WaistUpper|hoodie:BaseChar2:Spine1|hoodie:BaseChar2:SpineShoulders|hoodie:BaseChar2:IKArm_R|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKShoulderJoint_R|hoodie:BaseChar2:IKElbowJoint_R|hoodie:BaseChar2:IKWristJoint_R.translateZ" 
 		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Spine|hoodie:BaseChar2:WaistUpper|hoodie:BaseChar2:Spine1|hoodie:BaseChar2:SpineShoulders|hoodie:BaseChar2:IKArm_R|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKShoulderJoint_R|hoodie:BaseChar2:IKElbowJoint_R|hoodie:BaseChar2:effector1.translateZ" 
 		""
+		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_R|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_R|hoodie:BaseChar2:IKKneeJoint_R|hoodie:BaseChar2:IKAnkleJoint_R.translateX" 
+		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_R|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_R|hoodie:BaseChar2:IKKneeJoint_R|hoodie:BaseChar2:effector4.translateX" 
+		""
+		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_R|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_R|hoodie:BaseChar2:IKKneeJoint_R|hoodie:BaseChar2:IKAnkleJoint_R.translateY" 
+		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_R|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_R|hoodie:BaseChar2:IKKneeJoint_R|hoodie:BaseChar2:effector4.translateY" 
+		""
+		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_R|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_R|hoodie:BaseChar2:IKKneeJoint_R|hoodie:BaseChar2:IKAnkleJoint_R.translateZ" 
+		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_R|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_R|hoodie:BaseChar2:IKKneeJoint_R|hoodie:BaseChar2:effector4.translateZ" 
+		""
 		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_R|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_R|hoodie:BaseChar2:IKKneeJoint_R|hoodie:BaseChar2:IKAnkleJoint_R|hoodie:BaseChar2:IKAnkleJoint_R_orientConstraint1.constraintRotateX" 
 		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_R|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_R|hoodie:BaseChar2:IKKneeJoint_R|hoodie:BaseChar2:IKAnkleJoint_R.rotateX" 
 		""
@@ -1682,6 +1674,15 @@ createNode reference -n "FacelessRN1";
 		""
 		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_R|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_R|hoodie:BaseChar2:IKKneeJoint_R|hoodie:BaseChar2:IKAnkleJoint_R|hoodie:BaseChar2:IKAnkleJoint_R_orientConstraint1.constraintRotateZ" 
 		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_R|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_R|hoodie:BaseChar2:IKKneeJoint_R|hoodie:BaseChar2:IKAnkleJoint_R.rotateZ" 
+		""
+		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Spine|hoodie:BaseChar2:WaistUpper|hoodie:BaseChar2:Spine1|hoodie:BaseChar2:SpineShoulders|hoodie:BaseChar2:Head|hoodie:BaseChar2:Head_parentConstraint1.constraintTranslateX" 
+		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Spine|hoodie:BaseChar2:WaistUpper|hoodie:BaseChar2:Spine1|hoodie:BaseChar2:SpineShoulders|hoodie:BaseChar2:Head.translateX" 
+		""
+		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Spine|hoodie:BaseChar2:WaistUpper|hoodie:BaseChar2:Spine1|hoodie:BaseChar2:SpineShoulders|hoodie:BaseChar2:Head|hoodie:BaseChar2:Head_parentConstraint1.constraintTranslateY" 
+		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Spine|hoodie:BaseChar2:WaistUpper|hoodie:BaseChar2:Spine1|hoodie:BaseChar2:SpineShoulders|hoodie:BaseChar2:Head.translateY" 
+		""
+		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Spine|hoodie:BaseChar2:WaistUpper|hoodie:BaseChar2:Spine1|hoodie:BaseChar2:SpineShoulders|hoodie:BaseChar2:Head|hoodie:BaseChar2:Head_parentConstraint1.constraintTranslateZ" 
+		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Spine|hoodie:BaseChar2:WaistUpper|hoodie:BaseChar2:Spine1|hoodie:BaseChar2:SpineShoulders|hoodie:BaseChar2:Head.translateZ" 
 		""
 		5 3 "FacelessRN1" "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig.instObjGroups" 
 		"FacelessRN1.placeHolderList[1]" ""
@@ -3558,7 +3559,7 @@ createNode script -n "uiConfigurationScriptNode";
 	setAttr ".st" 3;
 createNode script -n "sceneConfigurationScriptNode";
 	rename -uid "B2A33183-4A32-9348-132E-FF9092CB5B5A";
-	setAttr ".b" -type "string" "playbackOptions -min 0 -max 274 -ast 0 -aet 274 ";
+	setAttr ".b" -type "string" "playbackOptions -min 0 -max 292 -ast 0 -aet 292 ";
 	setAttr ".st" 6;
 createNode animCurveTA -n "Root_rotateX1";
 	rename -uid "45234A12-4885-EE40-F5DC-D5A51CBF2A88";
@@ -3732,20 +3733,29 @@ createNode animCurveTA -n "IKHipJoint_L_rotateX1";
 	rename -uid "A3415823-49FD-8962-5261-60A518C2DFA0";
 	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  21 -41.114780610313545 235 -45.530275667715436;
-	setAttr -s 2 ".kit[0:1]"  2 16;
+	setAttr -s 3 ".ktv[0:2]"  21 -41.114780610313545 235 -45.530275667715436
+		 275 -45.530275667715436;
+	setAttr -s 3 ".kit[0:2]"  2 16 1;
+	setAttr -s 3 ".kix[2]"  1;
+	setAttr -s 3 ".kiy[2]"  0;
 createNode animCurveTA -n "IKHipJoint_L_rotateY1";
 	rename -uid "CDD8FC1F-4399-684D-BEFF-8DBC4ED9CBBC";
 	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  21 -36.150801222116691 235 -7.1634460107470481;
-	setAttr -s 2 ".kit[0:1]"  2 16;
+	setAttr -s 3 ".ktv[0:2]"  21 -36.150801222116691 235 -7.1634460107470481
+		 275 -7.1634460107470481;
+	setAttr -s 3 ".kit[0:2]"  2 16 1;
+	setAttr -s 3 ".kix[2]"  1;
+	setAttr -s 3 ".kiy[2]"  0;
 createNode animCurveTA -n "IKHipJoint_L_rotateZ1";
 	rename -uid "44AA4E7C-4AC7-EAC6-A651-6A9C65ADEA5B";
 	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  21 -129.96240744155887 235 -95.671762890579856;
-	setAttr -s 2 ".kit[0:1]"  2 16;
+	setAttr -s 3 ".ktv[0:2]"  21 -129.96240744155887 235 -95.671762890579856
+		 275 -95.671762890579856;
+	setAttr -s 3 ".kit[0:2]"  2 16 1;
+	setAttr -s 3 ".kix[2]"  1;
+	setAttr -s 3 ".kiy[2]"  0;
 createNode animCurveTA -n "IKKneeJoint_L_rotateX1";
 	rename -uid "398293EE-4E4A-E47D-9BDA-DCB81613AF48";
 	setAttr ".tan" 2;
@@ -3809,20 +3819,29 @@ createNode animCurveTA -n "IKHipJoint_R_rotateX1";
 	rename -uid "851F58F7-4FE3-BDAF-F063-478C0E499F57";
 	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  21 3.0571337833334566 235 10.76112016025283;
-	setAttr -s 2 ".kit[0:1]"  2 16;
+	setAttr -s 3 ".ktv[0:2]"  21 3.0571337833334566 235 10.76112016025283
+		 275 10.76112016025283;
+	setAttr -s 3 ".kit[0:2]"  2 16 1;
+	setAttr -s 3 ".kix[2]"  1;
+	setAttr -s 3 ".kiy[2]"  0;
 createNode animCurveTA -n "IKHipJoint_R_rotateY1";
 	rename -uid "BE56CFC1-4324-C2ED-F710-91B3082E8CE3";
 	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  21 -0.58147800657395299 235 4.8203229221088009;
-	setAttr -s 2 ".kit[0:1]"  2 16;
+	setAttr -s 3 ".ktv[0:2]"  21 -0.58147800657395299 235 4.8203229221088009
+		 275 4.8203229221088009;
+	setAttr -s 3 ".kit[0:2]"  2 16 1;
+	setAttr -s 3 ".kix[2]"  1;
+	setAttr -s 3 ".kiy[2]"  0;
 createNode animCurveTA -n "IKHipJoint_R_rotateZ1";
 	rename -uid "9F79C0C8-4E21-7AFE-0D1F-528FA305AC25";
 	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  21 38.124248512777093 235 80.450271498255645;
-	setAttr -s 2 ".kit[0:1]"  2 16;
+	setAttr -s 3 ".ktv[0:2]"  21 38.124248512777093 235 80.450271498255645
+		 275 80.450271498255645;
+	setAttr -s 3 ".kit[0:2]"  2 16 1;
+	setAttr -s 3 ".kix[2]"  1;
+	setAttr -s 3 ".kiy[2]"  0;
 createNode animCurveTA -n "IKKneeJoint_R_rotateX1";
 	rename -uid "46F887EA-482C-3739-5B58-7D834AB73770";
 	setAttr ".tan" 2;
@@ -4119,20 +4138,29 @@ createNode animCurveTA -n "IKShoulderJoint_L_rotateX1";
 	rename -uid "D637D57E-4B67-B119-FE9C-139D0452F238";
 	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  21 -158.28165070531966 235 15.644867054365911;
-	setAttr -s 2 ".kit[0:1]"  2 16;
+	setAttr -s 3 ".ktv[0:2]"  21 -158.28165070531966 235 15.644867054365911
+		 275 15.644867054365911;
+	setAttr -s 3 ".kit[0:2]"  2 16 1;
+	setAttr -s 3 ".kix[2]"  1;
+	setAttr -s 3 ".kiy[2]"  0;
 createNode animCurveTA -n "IKShoulderJoint_L_rotateY1";
 	rename -uid "776ED5F4-4F4C-F14D-105D-7DA9B1864C6E";
 	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  21 1.6460280386273525 235 157.33317069512574;
-	setAttr -s 2 ".kit[0:1]"  2 16;
+	setAttr -s 3 ".ktv[0:2]"  21 1.6460280386273525 235 157.33317069512574
+		 275 157.33317069512574;
+	setAttr -s 3 ".kit[0:2]"  2 16 1;
+	setAttr -s 3 ".kix[2]"  1;
+	setAttr -s 3 ".kiy[2]"  0;
 createNode animCurveTA -n "IKShoulderJoint_L_rotateZ1";
 	rename -uid "0FCE7D30-4D07-FDB8-0F49-8B85A0F17508";
 	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  21 28.205161464061987 235 79.717662021340871;
-	setAttr -s 2 ".kit[0:1]"  2 16;
+	setAttr -s 3 ".ktv[0:2]"  21 28.205161464061987 235 79.717662021340871
+		 275 79.717662021340871;
+	setAttr -s 3 ".kit[0:2]"  2 16 1;
+	setAttr -s 3 ".kix[2]"  1;
+	setAttr -s 3 ".kiy[2]"  0;
 createNode animCurveTA -n "IKElbowJoint_L_rotateX1";
 	rename -uid "A59EAF4D-4B33-0EFD-C721-58B4D6990C6C";
 	setAttr ".tan" 2;
@@ -4191,20 +4219,29 @@ createNode animCurveTA -n "IKShoulderJoint_R_rotateX1";
 	rename -uid "0E85371A-4237-0C30-5FB6-D2B14C43EC56";
 	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  21 16.365045264848781 235 14.52805973429782;
-	setAttr -s 2 ".kit[0:1]"  2 16;
+	setAttr -s 3 ".ktv[0:2]"  21 16.365045264848781 235 14.52805973429782
+		 275 14.52805973429782;
+	setAttr -s 3 ".kit[0:2]"  2 16 1;
+	setAttr -s 3 ".kix[2]"  1;
+	setAttr -s 3 ".kiy[2]"  0;
 createNode animCurveTA -n "IKShoulderJoint_R_rotateY1";
 	rename -uid "E6790669-4F76-B302-AD1D-1193A39E69A5";
 	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  21 1.6751539781943487 235 23.014365555641497;
-	setAttr -s 2 ".kit[0:1]"  2 16;
+	setAttr -s 3 ".ktv[0:2]"  21 1.6751539781943487 235 23.014365555641497
+		 275 23.014365555641497;
+	setAttr -s 3 ".kit[0:2]"  2 16 1;
+	setAttr -s 3 ".kix[2]"  1;
+	setAttr -s 3 ".kiy[2]"  0;
 createNode animCurveTA -n "IKShoulderJoint_R_rotateZ1";
 	rename -uid "726F9298-4E06-EBA8-DA0A-D5AED1B9C273";
 	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  21 26.906422035008603 235 -107.83809471338888;
-	setAttr -s 2 ".kit[0:1]"  2 16;
+	setAttr -s 3 ".ktv[0:2]"  21 26.906422035008603 235 -107.83809471338888
+		 275 -107.83809471338888;
+	setAttr -s 3 ".kit[0:2]"  2 16 1;
+	setAttr -s 3 ".kix[2]"  1;
+	setAttr -s 3 ".kiy[2]"  0;
 createNode animCurveTA -n "IKElbowJoint_R_rotateX1";
 	rename -uid "E0DDD332-4F9E-6D95-2165-0985E3253CC8";
 	setAttr ".tan" 2;
@@ -7911,22 +7948,22 @@ createNode reference -n "FacelessRN";
 	setAttr ".phl[1557]" 0;
 	setAttr ".ed" -type "dataReferenceEdits" 
 		"FacelessRN"
-		"FacelessRN" 0
 		"Faceless:BaseChar2RN" 1
 		5 3 "FacelessRN" "Faceless:BaseChar2:lambert2.message" "FacelessRN.placeHolderList[778]" 
 		""
+		"FacelessRN" 0
 		"FacelessRN" 7
 		2 "|Faceless:BaseChar2RNfosterParent1|Faceless:Hoodie|Faceless:HoodieShape" 
 		"visibility" " -k 0"
 		2 "Faceless:groupParts1" "inputRemoveComponent" " -type \"componentList\" 1 \"f[580:963]\""
 		
 		2 "Faceless:groupParts1" "groupId" " 377"
-		3 "Faceless:groupId1.message" ":defaultLastHiddenSet.groupNodes" "-na"
-		3 "Faceless:groupId1.groupId" "Faceless:groupParts1.groupId" ""
 		3 "Faceless:groupId1.groupId" "|Faceless:BaseChar2RNfosterParent1|Faceless:BodyMeshSmol|Faceless:BodyMeshSmolShape.instObjGroups.objectGroups[4].objectGroupId" 
 		""
 		3 "|Faceless:BaseChar2RNfosterParent1|Faceless:BodyMeshSmol|Faceless:BodyMeshSmolShape.instObjGroups.objectGroups[4]" 
 		":defaultLastHiddenSet.dagSetMembers" "-na"
+		3 "Faceless:groupId1.message" ":defaultLastHiddenSet.groupNodes" "-na"
+		3 "Faceless:groupId1.groupId" "Faceless:groupParts1.groupId" ""
 		"Faceless:BaseChar2RN" 844
 		1 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_L|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_L|Faceless:BaseChar2:IKKneeJoint_L|Faceless:BaseChar2:IKAnkleJoint_L" 
 		"blendOrient1" "blendOrient1" " -ci 1 -k 1 -dv 1 -smn 0 -smx 1 -at \"double\""
@@ -8020,6 +8057,15 @@ createNode reference -n "FacelessRN";
 		
 		2 "Faceless:BaseChar2:file1" "viewNameUsed" " 0"
 		2 "Faceless:BaseChar2:file1" "viewNameStr" " -type \"string\" \"<N/A>\""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_L|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_L|Faceless:BaseChar2:IKKneeJoint_L|Faceless:BaseChar2:IKAnkleJoint_L.translateX" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_L|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_L|Faceless:BaseChar2:IKKneeJoint_L|Faceless:BaseChar2:effector3.translateX" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_L|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_L|Faceless:BaseChar2:IKKneeJoint_L|Faceless:BaseChar2:IKAnkleJoint_L.translateY" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_L|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_L|Faceless:BaseChar2:IKKneeJoint_L|Faceless:BaseChar2:effector3.translateY" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_L|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_L|Faceless:BaseChar2:IKKneeJoint_L|Faceless:BaseChar2:IKAnkleJoint_L.translateZ" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_L|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_L|Faceless:BaseChar2:IKKneeJoint_L|Faceless:BaseChar2:effector3.translateZ" 
+		""
 		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:IKArm_L|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKShoulderJoint_L|Faceless:BaseChar2:IKElbowJoint_L|Faceless:BaseChar2:IKWristJoint_L.translateX" 
 		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:IKArm_L|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKShoulderJoint_L|Faceless:BaseChar2:IKElbowJoint_L|Faceless:BaseChar2:effector2.translateX" 
 		""
@@ -8037,6 +8083,15 @@ createNode reference -n "FacelessRN";
 		""
 		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_R|Faceless:BaseChar2:IKKneeJoint_R|Faceless:BaseChar2:IKAnkleJoint_R|Faceless:BaseChar2:IKAnkleJoint_R_orientConstraint1.constraintRotateZ" 
 		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_R|Faceless:BaseChar2:IKKneeJoint_R|Faceless:BaseChar2:IKAnkleJoint_R.rotateZ" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_R|Faceless:BaseChar2:IKKneeJoint_R|Faceless:BaseChar2:IKAnkleJoint_R.translateX" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_R|Faceless:BaseChar2:IKKneeJoint_R|Faceless:BaseChar2:effector4.translateX" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_R|Faceless:BaseChar2:IKKneeJoint_R|Faceless:BaseChar2:IKAnkleJoint_R.translateY" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_R|Faceless:BaseChar2:IKKneeJoint_R|Faceless:BaseChar2:effector4.translateY" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_R|Faceless:BaseChar2:IKKneeJoint_R|Faceless:BaseChar2:IKAnkleJoint_R.translateZ" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_R|Faceless:BaseChar2:IKKneeJoint_R|Faceless:BaseChar2:effector4.translateZ" 
 		""
 		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_L|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_L|Faceless:BaseChar2:IKKneeJoint_L|Faceless:BaseChar2:IKAnkleJoint_L|Faceless:BaseChar2:IKAnkleJoint_L_orientConstraint1.constraintRotateX" 
 		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_L|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_L|Faceless:BaseChar2:IKKneeJoint_L|Faceless:BaseChar2:IKAnkleJoint_L.rotateX" 
@@ -8064,24 +8119,6 @@ createNode reference -n "FacelessRN";
 		""
 		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:Head|Faceless:BaseChar2:Head_parentConstraint1.constraintTranslateZ" 
 		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:Head.translateZ" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_R|Faceless:BaseChar2:IKKneeJoint_R|Faceless:BaseChar2:IKAnkleJoint_R.translateX" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_R|Faceless:BaseChar2:IKKneeJoint_R|Faceless:BaseChar2:effector4.translateX" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_R|Faceless:BaseChar2:IKKneeJoint_R|Faceless:BaseChar2:IKAnkleJoint_R.translateY" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_R|Faceless:BaseChar2:IKKneeJoint_R|Faceless:BaseChar2:effector4.translateY" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_R|Faceless:BaseChar2:IKKneeJoint_R|Faceless:BaseChar2:IKAnkleJoint_R.translateZ" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_R|Faceless:BaseChar2:IKKneeJoint_R|Faceless:BaseChar2:effector4.translateZ" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_L|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_L|Faceless:BaseChar2:IKKneeJoint_L|Faceless:BaseChar2:IKAnkleJoint_L.translateX" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_L|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_L|Faceless:BaseChar2:IKKneeJoint_L|Faceless:BaseChar2:effector3.translateX" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_L|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_L|Faceless:BaseChar2:IKKneeJoint_L|Faceless:BaseChar2:IKAnkleJoint_L.translateY" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_L|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_L|Faceless:BaseChar2:IKKneeJoint_L|Faceless:BaseChar2:effector3.translateY" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_L|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_L|Faceless:BaseChar2:IKKneeJoint_L|Faceless:BaseChar2:IKAnkleJoint_L.translateZ" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_L|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_L|Faceless:BaseChar2:IKKneeJoint_L|Faceless:BaseChar2:effector3.translateZ" 
 		""
 		5 4 "FacelessRN" "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig.visibility" 
 		"FacelessRN.placeHolderList[779]" ""
@@ -9704,30 +9741,36 @@ createNode animCurveTA -n "Core_rotateX";
 	rename -uid "5645A350-4ECA-6859-DC97-39AFF147FDF1";
 	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 8 ".ktv[0:7]"  21 21.321716110436622 62 22.578447626114936
+	setAttr -s 12 ".ktv[0:11]"  21 21.321716110436622 62 22.578447626114936
 		 70 25.293426001798839 94 -6.0715936094448901 108 -36.126902164359755 126 188.15989872673202
-		 196 190.57819755729983 200 190.57819755729983;
-	setAttr -s 8 ".kit[0:7]"  16 16 16 16 16 1 1 16;
-	setAttr -s 8 ".kix[5:7]"  1 1 1;
-	setAttr -s 8 ".kiy[5:7]"  0 0 0;
+		 196 190.57819755729983 200 190.57819755729983 211 190.57819755729983 235 190.57819755729983
+		 250 190.57819755729983 275 190.57819755729983;
+	setAttr -s 12 ".kit[0:11]"  16 16 16 16 16 1 1 16 
+		1 1 1 1;
+	setAttr -s 12 ".kix[5:11]"  1 1 1 1 1 1 1;
+	setAttr -s 12 ".kiy[5:11]"  0 0 0 0 0 0 0;
 createNode animCurveTA -n "Core_rotateY";
 	rename -uid "1A381893-42A4-D848-230A-C6A382907604";
 	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 5 ".ktv[0:4]"  21 5.7955191328279714 108 79.718469292416813
-		 126 46.56963857903397 196 44.540804720367561 200 44.540804720367561;
-	setAttr -s 5 ".kit[0:4]"  16 16 1 1 16;
-	setAttr -s 5 ".kix[2:4]"  1 1 1;
-	setAttr -s 5 ".kiy[2:4]"  0 0 0;
+	setAttr -s 9 ".ktv[0:8]"  21 5.7955191328279714 108 79.718469292416813
+		 126 46.56963857903397 196 44.540804720367561 200 44.540804720367561 211 44.540804720367561
+		 235 44.540804720367561 250 44.540804720367561 275 44.540804720367561;
+	setAttr -s 9 ".kit[0:8]"  16 16 1 1 16 1 1 1 
+		1;
+	setAttr -s 9 ".kix[2:8]"  1 1 1 1 1 1 1;
+	setAttr -s 9 ".kiy[2:8]"  0 0 0 0 0 0 0;
 createNode animCurveTA -n "Core_rotateZ";
 	rename -uid "3605015A-491F-DF24-7201-ECA6BF21D9A0";
 	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 5 ".ktv[0:4]"  21 2.2570856003282458 108 -32.813863294214535
-		 126 173.67091646685597 196 175.42986816638532 200 175.42986816638532;
-	setAttr -s 5 ".kit[0:4]"  16 16 1 1 16;
-	setAttr -s 5 ".kix[2:4]"  1 1 1;
-	setAttr -s 5 ".kiy[2:4]"  0 0 0;
+	setAttr -s 9 ".ktv[0:8]"  21 2.2570856003282458 108 -32.813863294214535
+		 126 173.67091646685597 196 175.42986816638532 200 175.42986816638532 211 175.42986816638532
+		 235 175.42986816638532 250 175.42986816638532 275 175.42986816638532;
+	setAttr -s 9 ".kit[0:8]"  16 16 1 1 16 1 1 1 
+		1;
+	setAttr -s 9 ".kix[2:8]"  1 1 1 1 1 1 1;
+	setAttr -s 9 ".kiy[2:8]"  0 0 0 0 0 0 0;
 createNode animCurveTA -n "Hips_rotateX";
 	rename -uid "9993E9B3-4FCB-9200-440A-6C8FB83F24F0";
 	setAttr ".tan" 16;
@@ -9856,40 +9899,58 @@ createNode animCurveTA -n "FKAnkle_R_rotateZ";
 	setAttr ".kot[0]"  5;
 createNode animCurveTA -n "IKHipJoint_L_rotateX";
 	rename -uid "DBC09D24-4219-5786-D7BA-2F8EDEC02CBF";
-	setAttr ".tan" 16;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  21 -18.693526495640313 235 -43.659984191275896;
-	setAttr -s 2 ".kot[0:1]"  5 5;
+	setAttr -s 3 ".ktv[0:2]"  21 -18.693526495640313 235 -43.659984191275896
+		 275 -43.659984191275896;
+	setAttr -s 3 ".kit[0:2]"  16 16 1;
+	setAttr -s 3 ".kix[2]"  1;
+	setAttr -s 3 ".kiy[2]"  0;
 createNode animCurveTA -n "IKHipJoint_L_rotateY";
 	rename -uid "EB5B387A-401F-179B-EB1A-77973550F679";
-	setAttr ".tan" 16;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  21 -28.728855351735014 235 -31.057449948787834;
-	setAttr -s 2 ".kot[0:1]"  5 5;
+	setAttr -s 3 ".ktv[0:2]"  21 -28.728855351735014 235 -31.057449948787834
+		 275 -31.057449948787834;
+	setAttr -s 3 ".kit[0:2]"  16 16 1;
+	setAttr -s 3 ".kix[2]"  1;
+	setAttr -s 3 ".kiy[2]"  0;
 createNode animCurveTA -n "IKHipJoint_L_rotateZ";
 	rename -uid "F3BA3F33-48E0-A434-C851-A7B99317A059";
-	setAttr ".tan" 16;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  21 -129.24526283536619 235 -123.53720679271231;
-	setAttr -s 2 ".kot[0:1]"  5 5;
+	setAttr -s 3 ".ktv[0:2]"  21 -129.24526283536619 235 -123.53720679271231
+		 275 -123.53720679271231;
+	setAttr -s 3 ".kit[0:2]"  16 16 1;
+	setAttr -s 3 ".kix[2]"  1;
+	setAttr -s 3 ".kiy[2]"  0;
 createNode animCurveTA -n "IKKneeJoint_L_rotateX";
 	rename -uid "DAEB202A-4DFD-1643-228E-EC9DABF1AF45";
-	setAttr ".tan" 16;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  21 2.3670356601268208 235 2.1543270279280202;
-	setAttr -s 2 ".kot[0:1]"  5 5;
+	setAttr -s 3 ".ktv[0:2]"  21 2.3670356601268208 235 2.1543270279280202
+		 275 2.1543270279280202;
+	setAttr -s 3 ".kit[0:2]"  16 16 1;
+	setAttr -s 3 ".kix[2]"  1;
+	setAttr -s 3 ".kiy[2]"  0;
 createNode animCurveTA -n "IKKneeJoint_L_rotateY";
 	rename -uid "456EDB3E-4AC4-EFF9-2AE2-109CB6096409";
-	setAttr ".tan" 16;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  21 2.1829574270592658 235 1.9867905943076891;
-	setAttr -s 2 ".kot[0:1]"  5 5;
+	setAttr -s 3 ".ktv[0:2]"  21 2.1829574270592658 235 1.9867905943076891
+		 275 1.9867905943076891;
+	setAttr -s 3 ".kit[0:2]"  16 16 1;
+	setAttr -s 3 ".kix[2]"  1;
+	setAttr -s 3 ".kiy[2]"  0;
 createNode animCurveTA -n "IKKneeJoint_L_rotateZ";
 	rename -uid "12369B68-40D2-968D-7357-75ABA5959B89";
-	setAttr ".tan" 16;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  21 -43.853561771752219 235 -40.55273475373906;
-	setAttr -s 2 ".kot[0:1]"  5 5;
+	setAttr -s 3 ".ktv[0:2]"  21 -43.853561771752219 235 -40.55273475373906
+		 275 -40.55273475373906;
+	setAttr -s 3 ".kit[0:2]"  16 16 1;
+	setAttr -s 3 ".kix[2]"  1;
+	setAttr -s 3 ".kiy[2]"  0;
 createNode pairBlend -n "pairBlend16";
 	rename -uid "38477E82-4B70-4E61-9D34-519C91FFB6D4";
 	setAttr ".txm" 2;
@@ -9933,40 +9994,58 @@ createNode animCurveTA -n "effector3_rotateZ";
 	setAttr ".kot[0]"  5;
 createNode animCurveTA -n "IKHipJoint_R_rotateX";
 	rename -uid "2DE8C04D-472E-ACA1-665E-FB9C7C40451A";
-	setAttr ".tan" 16;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  21 -2.2562259183759625 235 5.5591935434173427;
-	setAttr -s 2 ".kot[0:1]"  5 5;
+	setAttr -s 3 ".ktv[0:2]"  21 -2.2562259183759625 235 5.5591935434173427
+		 275 5.5591935434173427;
+	setAttr -s 3 ".kit[0:2]"  16 16 1;
+	setAttr -s 3 ".kix[2]"  1;
+	setAttr -s 3 ".kiy[2]"  0;
 createNode animCurveTA -n "IKHipJoint_R_rotateY";
 	rename -uid "910B5779-4058-095E-BCD2-E0BD433E2451";
-	setAttr ".tan" 16;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  21 -12.722505346213682 235 8.2903079524067333;
-	setAttr -s 2 ".kot[0:1]"  5 5;
+	setAttr -s 3 ".ktv[0:2]"  21 -12.722505346213682 235 8.2903079524067333
+		 275 8.2903079524067333;
+	setAttr -s 3 ".kit[0:2]"  16 16 1;
+	setAttr -s 3 ".kix[2]"  1;
+	setAttr -s 3 ".kiy[2]"  0;
 createNode animCurveTA -n "IKHipJoint_R_rotateZ";
 	rename -uid "83A3259F-4385-B3E4-D35F-F0B27A1E3167";
-	setAttr ".tan" 16;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  21 42.249399375821248 235 6.5818207613123363;
-	setAttr -s 2 ".kot[0:1]"  5 5;
+	setAttr -s 3 ".ktv[0:2]"  21 42.249399375821248 235 6.5818207613123363
+		 275 6.5818207613123363;
+	setAttr -s 3 ".kit[0:2]"  16 16 1;
+	setAttr -s 3 ".kix[2]"  1;
+	setAttr -s 3 ".kiy[2]"  0;
 createNode animCurveTA -n "IKKneeJoint_R_rotateX";
 	rename -uid "EFC9155A-4C69-BED2-6709-0997C987DAEA";
-	setAttr ".tan" 16;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  21 0.87259514557411888 235 0.84904250785307611;
-	setAttr -s 2 ".kot[0:1]"  5 5;
+	setAttr -s 3 ".ktv[0:2]"  21 0.87259514557411888 235 0.84904250785307611
+		 275 0.84904250785307611;
+	setAttr -s 3 ".kit[0:2]"  16 16 1;
+	setAttr -s 3 ".kix[2]"  1;
+	setAttr -s 3 ".kiy[2]"  0;
 createNode animCurveTA -n "IKKneeJoint_R_rotateY";
 	rename -uid "A188618A-4ED5-8144-74DF-1D9908C48C44";
-	setAttr ".tan" 16;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  21 0.58114530214774274 235 0.56545932814914457;
-	setAttr -s 2 ".kot[0:1]"  5 5;
+	setAttr -s 3 ".ktv[0:2]"  21 0.58114530214774274 235 0.56545932814914457
+		 275 0.56545932814914457;
+	setAttr -s 3 ".kit[0:2]"  16 16 1;
+	setAttr -s 3 ".kix[2]"  1;
+	setAttr -s 3 ".kiy[2]"  0;
 createNode animCurveTA -n "IKKneeJoint_R_rotateZ";
 	rename -uid "3E1734ED-4271-1D47-B8D7-A4A577BC071A";
-	setAttr ".tan" 16;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  21 -51.807835074966341 235 -50.512358771797267;
-	setAttr -s 2 ".kot[0:1]"  5 5;
+	setAttr -s 3 ".ktv[0:2]"  21 -51.807835074966341 235 -50.512358771797267
+		 275 -50.512358771797267;
+	setAttr -s 3 ".kit[0:2]"  16 16 1;
+	setAttr -s 3 ".kix[2]"  1;
+	setAttr -s 3 ".kiy[2]"  0;
 createNode pairBlend -n "pairBlend17";
 	rename -uid "90F24344-44DB-F364-16FF-829F6C28FA9D";
 	setAttr ".txm" 2;
@@ -10047,59 +10126,71 @@ createNode animCurveTA -n "Spine1_rotateZ";
 	setAttr -s 2 ".kot[0:1]"  5 5;
 createNode animCurveTA -n "SpineShoulders_rotateX";
 	rename -uid "762F242B-4B70-6360-0CBD-0383500AA872";
-	setAttr ".tan" 16;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  21 0 126 3.2653350359536928;
-	setAttr -s 2 ".kot[0:1]"  5 5;
+	setAttr -s 4 ".ktv[0:3]"  21 0 126 3.2653350359536928 211 2.4068655718056804
+		 250 2.4068655718056804;
+	setAttr -s 4 ".kit[0:3]"  16 16 16 1;
+	setAttr -s 4 ".kix[3]"  1;
+	setAttr -s 4 ".kiy[3]"  0;
 createNode animCurveTA -n "SpineShoulders_rotateY";
 	rename -uid "F3BE9C74-4620-2E12-7990-0B8C45AC5204";
-	setAttr ".tan" 16;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  21 0 126 -0.26956154805352622;
-	setAttr -s 2 ".kot[0:1]"  5 5;
+	setAttr -s 4 ".ktv[0:3]"  21 0 126 -0.26956154805352622 211 -0.23197331134696592
+		 250 -0.23197331134696592;
+	setAttr -s 4 ".kit[0:3]"  16 16 16 1;
+	setAttr -s 4 ".kix[3]"  1;
+	setAttr -s 4 ".kiy[3]"  0;
 createNode animCurveTA -n "SpineShoulders_rotateZ";
 	rename -uid "F6DE0C15-4E30-DD7B-9D23-91943406FEA7";
-	setAttr ".tan" 16;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  21 0 126 0.027230829745434528;
-	setAttr -s 2 ".kot[0:1]"  5 5;
+	setAttr -s 4 ".ktv[0:3]"  21 0 126 0.027230829745434528 211 0.0067651871525070831
+		 250 0.0067651871525070831;
+	setAttr -s 4 ".kit[0:3]"  16 16 16 1;
+	setAttr -s 4 ".kix[3]"  1;
+	setAttr -s 4 ".kiy[3]"  0;
 createNode animCurveTA -n "FKSShoulder_L_rotateX";
 	rename -uid "5E6ED1E9-43E1-34A2-EF80-72BE9A59C52E";
 	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 10 ".ktv[0:9]"  0 -1.5844312635367837 15 -1.5932213204770955
+	setAttr -s 14 ".ktv[0:13]"  0 -1.5844312635367837 15 -1.5932213204770955
 		 21 18.132268241301947 70 -7.5655508785195256 108 128.31248694418596 126 -140.24294171133658
-		 140 -119.45177504651072 191 -77.194574887540796 196 11.640630725042222 200 11.640630725042222;
-	setAttr -s 10 ".kit[0:9]"  16 16 16 16 16 1 16 16 
-		1 16;
-	setAttr -s 10 ".kix[5:9]"  1 0.92644973695552624 0.71400974967720787 
-		1 1;
-	setAttr -s 10 ".kiy[5:9]"  0 0.37641849701500657 0.70013575638292536 
-		0 0;
+		 140 -119.45177504651072 191 -77.194574887540796 196 11.640630725042222 200 11.640630725042222
+		 214 11.640630725042222 230 11.640630725042222 254 11.640630725042222 267 11.640630725042222;
+	setAttr -s 14 ".kit[0:13]"  16 16 16 16 16 1 16 16 
+		1 16 1 1 1 1;
+	setAttr -s 14 ".kix[5:13]"  1 0.92644973695552624 0.71400974967720787 
+		1 1 1 1 1 1;
+	setAttr -s 14 ".kiy[5:13]"  0 0.37641849701500657 0.70013575638292536 
+		0 0 0 0 0 0;
 createNode animCurveTA -n "FKSShoulder_L_rotateY";
 	rename -uid "72A243AC-43D1-7B73-E479-80BE86611505";
 	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 10 ".ktv[0:9]"  0 1.9112744629658494 15 -6.3156259251605675
+	setAttr -s 14 ".ktv[0:13]"  0 1.9112744629658494 15 -6.3156259251605675
 		 21 -26.991141734750947 70 -26.388106924297656 108 -20.642087462453862 126 -47.175568342800204
-		 140 -59.478111559684258 191 -66.739310924802922 196 -3.9004603969928553 200 -3.9004603969928553;
-	setAttr -s 10 ".kit[0:9]"  16 16 16 16 16 1 16 16 
-		1 16;
-	setAttr -s 10 ".kix[5:9]"  1 0.99214611624254834 1 1 1;
-	setAttr -s 10 ".kiy[5:9]"  0 -0.12508430766818074 0 0 0;
+		 140 -59.478111559684258 191 -66.739310924802922 196 -3.9004603969928553 200 -3.9004603969928553
+		 214 -3.9004603969928553 230 -3.9004603969928553 254 -3.9004603969928553 267 -3.9004603969928553;
+	setAttr -s 14 ".kit[0:13]"  16 16 16 16 16 1 16 16 
+		1 16 1 1 1 1;
+	setAttr -s 14 ".kix[5:13]"  1 0.99214611624254834 1 1 1 1 1 1 1;
+	setAttr -s 14 ".kiy[5:13]"  0 -0.12508430766818068 0 0 0 0 0 0 0;
 createNode animCurveTA -n "FKSShoulder_L_rotateZ";
 	rename -uid "62D6657C-4E8E-9633-80D5-1885006E70EE";
 	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 10 ".ktv[0:9]"  0 -80.974852090456196 15 -80.746687361036805
+	setAttr -s 14 ".ktv[0:13]"  0 -80.974852090456196 15 -80.746687361036805
 		 21 -62.877169397183366 70 -53.562242571882138 108 -175.1294374191676 126 61.571855382801772
-		 140 34.155320715475206 191 -3.7341551511522688 196 -67.009837872015339 200 -67.009837872015339;
-	setAttr -s 10 ".kit[0:9]"  16 16 16 16 16 1 16 16 
-		1 16;
-	setAttr -s 10 ".kix[5:9]"  1 0.92170181443962829 0.79742293862087199 
-		1 1;
-	setAttr -s 10 ".kiy[5:9]"  0 -0.38789916893272253 -0.60342079593037978 
-		0 0;
+		 140 34.155320715475206 191 -3.7341551511522688 196 -67.009837872015339 200 -67.009837872015339
+		 214 -67.009837872015339 230 -67.009837872015339 254 -67.009837872015339 267 -67.009837872015339;
+	setAttr -s 14 ".kit[0:13]"  16 16 16 16 16 1 16 16 
+		1 16 1 1 1 1;
+	setAttr -s 14 ".kix[5:13]"  1 0.92170181443962829 0.79742293862087199 
+		1 1 1 1 1 1;
+	setAttr -s 14 ".kiy[5:13]"  0 -0.38789916893272253 -0.60342079593037989 
+		0 0 0 0 0 0;
 createNode animCurveTA -n "FKElbow_L_rotateX";
 	rename -uid "7779F0DD-4FFE-1272-1BEE-BF8BB8833AFE";
 	setAttr ".tan" 16;
@@ -10143,29 +10234,35 @@ createNode animCurveTA -n "FKSShoulder_R_rotateX";
 	rename -uid "2BB518F5-4285-E258-3A59-D6A979913DD3";
 	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 5 ".ktv[0:4]"  21 -22.523516477531519 94 -23.110301353779377
-		 126 -41.36826321168386 196 -23.0947173210579 200 -23.0947173210579;
-	setAttr -s 5 ".kit[0:4]"  16 16 1 1 16;
-	setAttr -s 5 ".kix[2:4]"  1 1 1;
-	setAttr -s 5 ".kiy[2:4]"  0 0 0;
+	setAttr -s 9 ".ktv[0:8]"  21 -22.523516477531519 94 -23.110301353779377
+		 126 -41.36826321168386 196 -23.0947173210579 200 -23.0947173210579 214 -23.0947173210579
+		 230 -23.0947173210579 254 -23.0947173210579 267 -23.0947173210579;
+	setAttr -s 9 ".kit[0:8]"  16 16 1 1 16 1 1 1 
+		1;
+	setAttr -s 9 ".kix[2:8]"  1 1 1 1 1 1 1;
+	setAttr -s 9 ".kiy[2:8]"  0 0 0 0 0 0 0;
 createNode animCurveTA -n "FKSShoulder_R_rotateY";
 	rename -uid "AF7A064D-4017-2234-2DC9-7F9CFF40EF6E";
 	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 5 ".ktv[0:4]"  21 18.510619107962022 94 -22.262395438398016
-		 126 -56.658743317409225 196 -20.647312652511488 200 -20.647312652511488;
-	setAttr -s 5 ".kit[0:4]"  16 16 1 1 16;
-	setAttr -s 5 ".kix[2:4]"  1 1 1;
-	setAttr -s 5 ".kiy[2:4]"  0 0 0;
+	setAttr -s 9 ".ktv[0:8]"  21 18.510619107962022 94 -22.262395438398016
+		 126 -56.658743317409225 196 -20.647312652511488 200 -20.647312652511488 214 -20.647312652511488
+		 230 -20.647312652511488 254 -20.647312652511488 267 -20.647312652511488;
+	setAttr -s 9 ".kit[0:8]"  16 16 1 1 16 1 1 1 
+		1;
+	setAttr -s 9 ".kix[2:8]"  1 1 1 1 1 1 1;
+	setAttr -s 9 ".kiy[2:8]"  0 0 0 0 0 0 0;
 createNode animCurveTA -n "FKSShoulder_R_rotateZ";
 	rename -uid "FE9AFA26-426E-8224-7E8C-E6B3BBB5AEA2";
 	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 5 ".ktv[0:4]"  21 72.383565217958321 94 89.06756918595751
-		 126 116.22548174033435 196 103.12841565313497 200 103.12841565313497;
-	setAttr -s 5 ".kit[0:4]"  16 16 1 1 16;
-	setAttr -s 5 ".kix[2:4]"  1 1 1;
-	setAttr -s 5 ".kiy[2:4]"  0 0 0;
+	setAttr -s 9 ".ktv[0:8]"  21 72.383565217958321 94 89.06756918595751
+		 126 116.22548174033435 196 103.12841565313497 200 103.12841565313497 214 103.12841565313497
+		 230 103.12841565313497 254 103.12841565313497 267 103.12841565313497;
+	setAttr -s 9 ".kit[0:8]"  16 16 1 1 16 1 1 1 
+		1;
+	setAttr -s 9 ".kix[2:8]"  1 1 1 1 1 1 1;
+	setAttr -s 9 ".kiy[2:8]"  0 0 0 0 0 0 0;
 createNode animCurveTA -n "FKElbow_R_rotateX";
 	rename -uid "4BF439F6-4DE2-05E1-169C-3E82E017DC8E";
 	setAttr ".tan" 16;
@@ -10208,68 +10305,92 @@ createNode animCurveTA -n "Head_rotateX";
 	rename -uid "D881477D-47B2-A1D3-2177-CC8F5F2275B3";
 	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 8 ".ktv[0:7]"  0 13.965198756511272 15 16.951754984741957
+	setAttr -s 12 ".ktv[0:11]"  0 13.965198756511272 15 16.951754984741957
 		 21 10.311767634276777 70 16.032563341901753 126 2.2078199228795001 132 3.7196360385088711
-		 196 25.706713161592269 200 28.930579501628522;
-	setAttr -s 8 ".kit[0:7]"  16 16 16 16 16 16 1 16;
-	setAttr -s 8 ".kix[6:7]"  1 1;
-	setAttr -s 8 ".kiy[6:7]"  0 0;
+		 196 25.706713161592269 200 28.930579501628522 211 25.706713161592269 235 28.930579501628522
+		 250 25.706713161592269 275 28.930579501628522;
+	setAttr -s 12 ".kit[0:11]"  16 16 16 16 16 16 1 16 
+		1 1 1 1;
+	setAttr -s 12 ".kix[6:11]"  1 1 1 1 1 1;
+	setAttr -s 12 ".kiy[6:11]"  0 0 0 0 0 0;
 createNode animCurveTA -n "Head_rotateY";
 	rename -uid "F2169961-4A72-DB0B-E397-2B801CCDC03F";
 	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 7 ".ktv[0:6]"  0 -23.612423351133643 15 -20.284870730743478
+	setAttr -s 11 ".ktv[0:10]"  0 -23.612423351133643 15 -20.284870730743478
 		 21 -3.0631229498793591 126 -8.1213821964166932 132 1.4108023694285403 196 -5.600678313502935
-		 200 -6.5964059862925124;
-	setAttr -s 7 ".kit[0:6]"  16 16 16 16 16 1 16;
-	setAttr -s 7 ".kix[5:6]"  1 1;
-	setAttr -s 7 ".kiy[5:6]"  0 0;
+		 200 -6.5964059862925124 211 -5.600678313502935 235 -6.5964059862925124 250 -5.600678313502935
+		 275 -6.5964059862925124;
+	setAttr -s 11 ".kit[0:10]"  16 16 16 16 16 1 16 1 
+		1 1 1;
+	setAttr -s 11 ".kix[5:10]"  1 1 1 1 1 1;
+	setAttr -s 11 ".kiy[5:10]"  0 0 0 0 0 0;
 createNode animCurveTA -n "Head_rotateZ";
 	rename -uid "AC1B4B93-46D5-3AAB-1957-AA805829F467";
 	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 7 ".ktv[0:6]"  0 -3.9988758933711273 15 -6.6145356466556526
+	setAttr -s 11 ".ktv[0:10]"  0 -3.9988758933711273 15 -6.6145356466556526
 		 21 -0.0014378529510784268 126 13.853142363338714 132 15.151583149254579 196 14.942698880437209
-		 200 14.687229867206884;
-	setAttr -s 7 ".kit[0:6]"  16 16 16 16 16 1 16;
-	setAttr -s 7 ".kix[5:6]"  1 1;
-	setAttr -s 7 ".kiy[5:6]"  0 0;
+		 200 14.687229867206884 211 14.942698880437209 235 14.687229867206884 250 14.942698880437209
+		 275 14.687229867206884;
+	setAttr -s 11 ".kit[0:10]"  16 16 16 16 16 1 16 1 
+		1 1 1;
+	setAttr -s 11 ".kix[5:10]"  1 1 1 1 1 1;
+	setAttr -s 11 ".kiy[5:10]"  0 0 0 0 0 0;
 createNode animCurveTA -n "IKShoulderJoint_L_rotateX";
 	rename -uid "5A127C34-4301-E835-B12F-379477EC6255";
-	setAttr ".tan" 16;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  21 -90.74357755784159 235 120.32942712541623;
-	setAttr -s 2 ".kot[0:1]"  5 5;
+	setAttr -s 3 ".ktv[0:2]"  21 -90.74357755784159 235 120.32942712541623
+		 275 120.32942712541623;
+	setAttr -s 3 ".kit[0:2]"  16 16 1;
+	setAttr -s 3 ".kix[2]"  1;
+	setAttr -s 3 ".kiy[2]"  0;
 createNode animCurveTA -n "IKShoulderJoint_L_rotateY";
 	rename -uid "A3B2B597-4C5A-5501-47F5-82A5889CADB1";
-	setAttr ".tan" 16;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  21 -24.650160335242543 235 1.6055837066801484;
-	setAttr -s 2 ".kot[0:1]"  5 5;
+	setAttr -s 3 ".ktv[0:2]"  21 -24.650160335242543 235 1.6055837066801484
+		 275 1.6055837066801484;
+	setAttr -s 3 ".kit[0:2]"  16 16 1;
+	setAttr -s 3 ".kix[2]"  1;
+	setAttr -s 3 ".kiy[2]"  0;
 createNode animCurveTA -n "IKShoulderJoint_L_rotateZ";
 	rename -uid "E54DB3DC-45FD-DE68-2258-63ADB40900F1";
-	setAttr ".tan" 16;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  21 68.888948610903057 235 150.56462848430058;
-	setAttr -s 2 ".kot[0:1]"  5 5;
+	setAttr -s 3 ".ktv[0:2]"  21 68.888948610903057 235 150.56462848430058
+		 275 150.56462848430058;
+	setAttr -s 3 ".kit[0:2]"  16 16 1;
+	setAttr -s 3 ".kix[2]"  1;
+	setAttr -s 3 ".kiy[2]"  0;
 createNode animCurveTA -n "IKElbowJoint_L_rotateX";
 	rename -uid "10F56366-4912-49CC-F6AA-D688F6EC8870";
-	setAttr ".tan" 16;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  21 181.33025073408743 235 181.33026214990082;
-	setAttr -s 2 ".kot[0:1]"  5 5;
+	setAttr -s 3 ".ktv[0:2]"  21 181.33025073408743 235 181.33026214990082
+		 275 181.33026214990082;
+	setAttr -s 3 ".kit[0:2]"  16 16 1;
+	setAttr -s 3 ".kix[2]"  1;
+	setAttr -s 3 ".kiy[2]"  0;
 createNode animCurveTA -n "IKElbowJoint_L_rotateY";
 	rename -uid "78057A4C-483C-BDCC-3A67-FC90AAE2497D";
-	setAttr ".tan" 16;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  21 -23.549204740699576 235 -1.9524364159766976;
-	setAttr -s 2 ".kot[0:1]"  5 5;
+	setAttr -s 3 ".ktv[0:2]"  21 -23.549204740699576 235 -1.9524364159766976
+		 275 -1.9524364159766976;
+	setAttr -s 3 ".kit[0:2]"  16 16 1;
+	setAttr -s 3 ".kix[2]"  1;
+	setAttr -s 3 ".kiy[2]"  0;
 createNode animCurveTA -n "IKElbowJoint_L_rotateZ";
 	rename -uid "D7455217-42BF-837B-72F6-61ADE3D02FD1";
-	setAttr ".tan" 16;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  21 -131.74995028156306 235 0.00088653872878924876;
-	setAttr -s 2 ".kot[0:1]"  5 5;
+	setAttr -s 3 ".ktv[0:2]"  21 -131.74995028156306 235 0.00088653872878924876
+		 275 0.00088653872878924876;
+	setAttr -s 3 ".kit[0:2]"  16 16 1;
+	setAttr -s 3 ".kix[2]"  1;
+	setAttr -s 3 ".kiy[2]"  0;
 createNode animCurveTA -n "IKWristJoint_L_rotateX";
 	rename -uid "C4D740EA-4B77-D499-FD12-01A667E4B9F4";
 	setAttr ".tan" 16;
@@ -10308,22 +10429,31 @@ createNode animCurveTA -n "effector2_rotateZ";
 	setAttr ".kot[0]"  5;
 createNode animCurveTA -n "IKShoulderJoint_R_rotateX";
 	rename -uid "5D9FAB50-4FD2-507F-5530-04AA88399CA0";
-	setAttr ".tan" 16;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  21 25.397426606755829 235 -39.096642659472607;
-	setAttr -s 2 ".kot[0:1]"  5 5;
+	setAttr -s 3 ".ktv[0:2]"  21 25.397426606755829 235 -39.096642659472607
+		 275 -39.096642659472607;
+	setAttr -s 3 ".kit[0:2]"  16 16 1;
+	setAttr -s 3 ".kix[2]"  1;
+	setAttr -s 3 ".kiy[2]"  0;
 createNode animCurveTA -n "IKShoulderJoint_R_rotateY";
 	rename -uid "20C95301-40EB-9CC7-7FE0-6ABDAEC746CF";
-	setAttr ".tan" 16;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  21 -2.3053152007578959 235 -23.346193810106204;
-	setAttr -s 2 ".kot[0:1]"  5 5;
+	setAttr -s 3 ".ktv[0:2]"  21 -2.3053152007578959 235 -23.346193810106204
+		 275 -23.346193810106204;
+	setAttr -s 3 ".kit[0:2]"  16 16 1;
+	setAttr -s 3 ".kix[2]"  1;
+	setAttr -s 3 ".kiy[2]"  0;
 createNode animCurveTA -n "IKShoulderJoint_R_rotateZ";
 	rename -uid "496E3C4F-49B3-B84F-A20B-FC82AECE713E";
-	setAttr ".tan" 16;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  21 33.112842881583859 235 137.55791014543377;
-	setAttr -s 2 ".kot[0:1]"  5 5;
+	setAttr -s 3 ".ktv[0:2]"  21 33.112842881583859 235 137.55791014543377
+		 275 137.55791014543377;
+	setAttr -s 3 ".kit[0:2]"  16 16 1;
+	setAttr -s 3 ".kix[2]"  1;
+	setAttr -s 3 ".kiy[2]"  0;
 createNode animCurveTA -n "IKElbowJoint_R_rotateX";
 	rename -uid "764F8D2B-4235-3436-B8C4-BCA7804B5654";
 	setAttr ".tan" 16;
@@ -11626,32 +11756,38 @@ createNode animCurveTL -n "Core_translateX";
 	rename -uid "2EF7772A-4769-9987-60CA-419014CA1B3A";
 	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 7 ".ktv[0:6]"  21 1.1949253092605043 62 1.0469287822859354
+	setAttr -s 11 ".ktv[0:10]"  21 1.1949253092605043 62 1.0469287822859354
 		 70 1.1011582713340351 126 24.701248578734827 140 12.312458128119182 196 9.8608326343587684
-		 200 9.4066909799716836;
-	setAttr -s 7 ".kit[0:6]"  16 16 16 1 16 1 16;
-	setAttr -s 7 ".kix[3:6]"  1 1 1 1;
-	setAttr -s 7 ".kiy[3:6]"  0 0 0 0;
+		 200 9.4066909799716836 211 9.7213437120017741 235 9.4066909799716836 250 9.7213437120017741
+		 275 9.4066909799716836;
+	setAttr -s 11 ".kit[0:10]"  16 16 16 1 16 1 16 1 
+		1 1 1;
+	setAttr -s 11 ".kix[3:10]"  1 1 1 1 1 1 1 1;
+	setAttr -s 11 ".kiy[3:10]"  0 0 0 0 0 0 0 0;
 createNode animCurveTL -n "Core_translateY";
 	rename -uid "9B6184B3-4498-4E71-CEDF-BA85ED23C66F";
 	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 7 ".ktv[0:6]"  21 -8.4782235791732745 62 -10.069339092311992
+	setAttr -s 11 ".ktv[0:10]"  21 -8.4782235791732745 62 -10.069339092311992
 		 70 -11.309474891954764 126 -13.00335942708891 140 -9.7791321996128744 196 -7.627591655997791
-		 200 -9.7581548246785008;
-	setAttr -s 7 ".kit[0:6]"  16 16 16 1 16 1 16;
-	setAttr -s 7 ".kix[3:6]"  1 0.476888871179039 1 1;
-	setAttr -s 7 ".kiy[3:6]"  0 0.87896359682616088 0 0;
+		 200 -9.7581548246785008 211 -8.2819909112561749 235 -9.7581548246785008 250 -8.2819909112561749
+		 275 -9.7581548246785008;
+	setAttr -s 11 ".kit[0:10]"  16 16 16 1 16 1 16 1 
+		1 1 1;
+	setAttr -s 11 ".kix[3:10]"  1 0.476888871179039 1 1 1 1 1 1;
+	setAttr -s 11 ".kiy[3:10]"  0 0.87896359682616088 0 0 0 0 0 0;
 createNode animCurveTL -n "Core_translateZ";
 	rename -uid "8C34FCF8-4468-799B-80BB-1CA48F581465";
 	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 7 ".ktv[0:6]"  21 -1.6314670903576853 62 -1.6860433585958554
+	setAttr -s 11 ".ktv[0:10]"  21 -1.6314670903576853 62 -1.6860433585958554
 		 70 -2.1961730518464595 126 -19.598001947912252 140 -7.8753613315387669 196 -2.6351778002924564
-		 200 -2.3476699345154004;
-	setAttr -s 7 ".kit[0:6]"  16 16 16 1 16 1 16;
-	setAttr -s 7 ".kix[3:6]"  1 0.16945787733213169 1 1;
-	setAttr -s 7 ".kiy[3:6]"  0 0.98553743095332924 0 0;
+		 200 -2.3476699345154004 211 -2.5468701941105629 235 -2.3476699345154004 250 -2.5468701941105629
+		 275 -2.3476699345154004;
+	setAttr -s 11 ".kit[0:10]"  16 16 16 1 16 1 16 1 
+		1 1 1;
+	setAttr -s 11 ".kix[3:10]"  1 0.16945787733213169 1 1 1 1 1 1;
+	setAttr -s 11 ".kiy[3:10]"  0 0.98553743095332924 0 0 0 0 0 0;
 createNode animCurveTU -n "Core_scaleX";
 	rename -uid "761371A2-4438-09EC-109D-6DB754E4FD49";
 	setAttr ".tan" 16;
@@ -12575,49 +12711,69 @@ createNode animCurveTU -n "FKArm_L_visibility";
 	setAttr ".kot[0]"  5;
 createNode animCurveTU -n "FKSShoulder_L_visibility";
 	rename -uid "42FBC374-4633-701E-2D13-C7819454AFC5";
-	setAttr ".tan" 9;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr ".ktv[0]"  21 1;
-	setAttr ".kot[0]"  5;
+	setAttr -s 4 ".ktv[0:3]"  21 1 200 1 230 1 267 1;
+	setAttr -s 4 ".kit[0:3]"  9 9 1 1;
+	setAttr -s 4 ".kix[2:3]"  1 1;
+	setAttr -s 4 ".kiy[2:3]"  0 0;
 createNode animCurveTL -n "FKSShoulder_L_translateX";
 	rename -uid "6B2EC801-4270-8C82-6E18-48BB72630FFB";
-	setAttr ".tan" 16;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 5 ".ktv[0:4]"  21 -1.9707567946532274 126 10.18263708565382
-		 129 5.8489813851149579 131 2.2727474797052731 140 0;
-	setAttr -s 5 ".kot[0:4]"  5 5 5 5 5;
+	setAttr -s 10 ".ktv[0:9]"  21 -1.9707567946532274 126 10.18263708565382
+		 129 5.8489813851149579 131 2.2727474797052731 140 0 200 0 214 -0.0064249361993853607
+		 230 0 254 -0.0064249361993853607 267 0;
+	setAttr -s 10 ".kit[0:9]"  16 16 16 16 16 16 16 1 
+		16 1;
+	setAttr -s 10 ".kix[7:9]"  1 1 1;
+	setAttr -s 10 ".kiy[7:9]"  0 0 0;
 createNode animCurveTL -n "FKSShoulder_L_translateY";
 	rename -uid "C76C3C62-44F5-D23F-3370-46B49387FE1C";
-	setAttr ".tan" 16;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 5 ".ktv[0:4]"  21 -0.44415128379937385 126 26.08430804036227
-		 129 4.6992938734000438 131 -12.383198015323849 140 0;
-	setAttr -s 5 ".kot[0:4]"  5 5 5 5 5;
+	setAttr -s 10 ".ktv[0:9]"  21 -0.44415128379937385 126 26.08430804036227
+		 129 4.6992938734000438 131 -12.383198015323849 140 0 200 0 214 0.23389424818394453
+		 230 0 254 0.23389424818394453 267 0;
+	setAttr -s 10 ".kit[0:9]"  16 16 16 16 16 16 16 1 
+		16 1;
+	setAttr -s 10 ".kix[7:9]"  1 1 1;
+	setAttr -s 10 ".kiy[7:9]"  0 0 0;
 createNode animCurveTL -n "FKSShoulder_L_translateZ";
 	rename -uid "C97C4ACC-4D8C-14AF-5329-F3A85994571B";
-	setAttr ".tan" 16;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 5 ".ktv[0:4]"  21 4.6082765219304909 126 36.415018741565383
-		 129 13.229816942114944 131 -6.0850555293918367 140 0;
-	setAttr -s 5 ".kot[0:4]"  5 5 5 5 5;
+	setAttr -s 10 ".ktv[0:9]"  21 4.6082765219304909 126 36.415018741565383
+		 129 13.229816942114944 131 -6.0850555293918367 140 0 200 0 214 -0.25403435505747829
+		 230 0 254 -0.25403435505747829 267 0;
+	setAttr -s 10 ".kit[0:9]"  16 16 16 16 16 16 16 1 
+		16 1;
+	setAttr -s 10 ".kix[7:9]"  1 1 1;
+	setAttr -s 10 ".kiy[7:9]"  0 0 0;
 createNode animCurveTU -n "FKSShoulder_L_scaleX";
 	rename -uid "3A45F6EB-4B83-EA60-9958-C6B32F5EE936";
-	setAttr ".tan" 16;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr ".ktv[0]"  21 1;
-	setAttr ".kot[0]"  5;
+	setAttr -s 4 ".ktv[0:3]"  21 1 200 1 230 1 267 1;
+	setAttr -s 4 ".kit[0:3]"  16 16 1 1;
+	setAttr -s 4 ".kix[2:3]"  1 1;
+	setAttr -s 4 ".kiy[2:3]"  0 0;
 createNode animCurveTU -n "FKSShoulder_L_scaleY";
 	rename -uid "DF624B0A-49FA-2495-4F1E-B290B6C46625";
-	setAttr ".tan" 16;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr ".ktv[0]"  21 1;
-	setAttr ".kot[0]"  5;
+	setAttr -s 4 ".ktv[0:3]"  21 1 200 1 230 1 267 1;
+	setAttr -s 4 ".kit[0:3]"  16 16 1 1;
+	setAttr -s 4 ".kix[2:3]"  1 1;
+	setAttr -s 4 ".kiy[2:3]"  0 0;
 createNode animCurveTU -n "FKSShoulder_L_scaleZ";
 	rename -uid "FE09C3CB-4EBB-3744-0856-1FACC4B79A20";
-	setAttr ".tan" 16;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr ".ktv[0]"  21 1;
-	setAttr ".kot[0]"  5;
+	setAttr -s 4 ".ktv[0:3]"  21 1 200 1 230 1 267 1;
+	setAttr -s 4 ".kit[0:3]"  16 16 1 1;
+	setAttr -s 4 ".kix[2:3]"  1 1;
+	setAttr -s 4 ".kiy[2:3]"  0 0;
 createNode animCurveTU -n "FKElbow_L_visibility";
 	rename -uid "A4D6F71A-4CBE-9131-9DC1-27B8D9F131A5";
 	setAttr ".tan" 9;
@@ -12710,46 +12866,63 @@ createNode animCurveTU -n "FKArm_R_visibility";
 	setAttr ".kot[0]"  5;
 createNode animCurveTU -n "FKSShoulder_R_visibility";
 	rename -uid "E778F90C-4ACC-A5D9-7762-86B6B0235B0D";
-	setAttr ".tan" 9;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr ".ktv[0]"  21 1;
-	setAttr ".kot[0]"  5;
+	setAttr -s 4 ".ktv[0:3]"  21 1 200 1 230 1 267 1;
+	setAttr -s 4 ".kit[0:3]"  9 9 1 1;
+	setAttr -s 4 ".kix[2:3]"  1 1;
+	setAttr -s 4 ".kiy[2:3]"  0 0;
 createNode animCurveTL -n "FKSShoulder_R_translateX";
 	rename -uid "C92A5216-4FAF-7253-20B2-2792D1EF62B0";
-	setAttr ".tan" 16;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr ".ktv[0]"  21 0;
-	setAttr ".kot[0]"  5;
+	setAttr -s 6 ".ktv[0:5]"  21 0 200 0 214 0.070741834491671318 230 0
+		 254 0.070741834491671318 267 0;
+	setAttr -s 6 ".kit[0:5]"  16 16 16 1 16 1;
+	setAttr -s 6 ".kix[3:5]"  1 1 1;
+	setAttr -s 6 ".kiy[3:5]"  0 0 0;
 createNode animCurveTL -n "FKSShoulder_R_translateY";
 	rename -uid "0FF85141-451F-4AC3-D966-E49B0042A000";
-	setAttr ".tan" 16;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr ".ktv[0]"  21 0;
-	setAttr ".kot[0]"  5;
+	setAttr -s 6 ".ktv[0:5]"  21 0 200 0 214 0.4042392182052531 230 0
+		 254 0.4042392182052531 267 0;
+	setAttr -s 6 ".kit[0:5]"  16 16 16 1 16 1;
+	setAttr -s 6 ".kix[3:5]"  1 1 1;
+	setAttr -s 6 ".kiy[3:5]"  0 0 0;
 createNode animCurveTL -n "FKSShoulder_R_translateZ";
 	rename -uid "CC855E53-4AC6-198E-7C8C-5691B96F6241";
-	setAttr ".tan" 16;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr ".ktv[0]"  21 0;
-	setAttr ".kot[0]"  5;
+	setAttr -s 6 ".ktv[0:5]"  21 0 200 0 214 -0.4083304046331771 230 0
+		 254 -0.4083304046331771 267 0;
+	setAttr -s 6 ".kit[0:5]"  16 16 16 1 16 1;
+	setAttr -s 6 ".kix[3:5]"  1 1 1;
+	setAttr -s 6 ".kiy[3:5]"  0 0 0;
 createNode animCurveTU -n "FKSShoulder_R_scaleX";
 	rename -uid "1A6420AC-4CD6-B8DD-B008-82A34E0BF6EE";
-	setAttr ".tan" 16;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr ".ktv[0]"  21 1;
-	setAttr ".kot[0]"  5;
+	setAttr -s 4 ".ktv[0:3]"  21 1 200 1 230 1 267 1;
+	setAttr -s 4 ".kit[0:3]"  16 16 1 1;
+	setAttr -s 4 ".kix[2:3]"  1 1;
+	setAttr -s 4 ".kiy[2:3]"  0 0;
 createNode animCurveTU -n "FKSShoulder_R_scaleY";
 	rename -uid "E325BDDF-4E59-B147-326C-568FB11180DE";
-	setAttr ".tan" 16;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr ".ktv[0]"  21 1;
-	setAttr ".kot[0]"  5;
+	setAttr -s 4 ".ktv[0:3]"  21 1 200 1 230 1 267 1;
+	setAttr -s 4 ".kit[0:3]"  16 16 1 1;
+	setAttr -s 4 ".kix[2:3]"  1 1;
+	setAttr -s 4 ".kiy[2:3]"  0 0;
 createNode animCurveTU -n "FKSShoulder_R_scaleZ";
 	rename -uid "D24541FB-43A5-5B1F-D77B-D9A59324E51C";
-	setAttr ".tan" 16;
+	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr ".ktv[0]"  21 1;
-	setAttr ".kot[0]"  5;
+	setAttr -s 4 ".ktv[0:3]"  21 1 200 1 230 1 267 1;
+	setAttr -s 4 ".kit[0:3]"  16 16 1 1;
+	setAttr -s 4 ".kix[2:3]"  1 1;
+	setAttr -s 4 ".kiy[2:3]"  0 0;
 createNode animCurveTU -n "FKElbow_R_visibility";
 	rename -uid "50849AEC-4657-CE02-8B6D-4B8739A8FD94";
 	setAttr ".tan" 9;
@@ -13529,8 +13702,8 @@ createNode nodeGraphEditorInfo -n "MayaNodeEditorSavedTabsInfo";
 	setAttr ".tgi[0].vl" -type "double2" -938.69043889026955 -223.21427684454727 ;
 	setAttr ".tgi[0].vh" -type "double2" 941.0713911766112 220.83332455820545 ;
 select -ne :time1;
-	setAttr ".o" -3;
-	setAttr ".unw" -3;
+	setAttr ".o" 289;
+	setAttr ".unw" 289;
 select -ne :hardwareRenderingGlobals;
 	setAttr ".otfna" -type "stringArray" 22 "NURBS Curves" "NURBS Surfaces" "Polygons" "Subdiv Surface" "Particles" "Particle Instance" "Fluids" "Strokes" "Image Planes" "UI" "Lights" "Cameras" "Locators" "Joints" "IK Handles" "Deformers" "Motion Trails" "Components" "Hair Systems" "Follicles" "Misc. UI" "Ornaments"  ;
 	setAttr ".otfva" -type "Int32Array" 22 0 1 1 1 1 1
@@ -13611,8 +13784,8 @@ connectAttr "FacelessRN1.phl[17]" "Root_parentConstraint1.cro";
 connectAttr "Root_scaleX1.o" "FacelessRN1.phl[18]";
 connectAttr "Root_scaleY1.o" "FacelessRN1.phl[19]";
 connectAttr "Root_scaleZ1.o" "FacelessRN1.phl[20]";
-connectAttr "FacelessRN1.phl[21]" "character1.dnsm[318]";
-connectAttr "FacelessRN1.phl[22]" "pairBlend15.w";
+connectAttr "FacelessRN1.phl[21]" "pairBlend15.w";
+connectAttr "FacelessRN1.phl[22]" "character1.dnsm[318]";
 connectAttr "character1.uv[15]" "FacelessRN1.phl[23]";
 connectAttr "Root_visibility1.o" "FacelessRN1.phl[24]";
 connectAttr "FacelessRN1.phl[25]" "Root_parentConstraint1.cpim";
@@ -14275,8 +14448,8 @@ connectAttr "character1.av[49]" "FacelessRN1.phl[661]";
 connectAttr "Head_scaleX1.o" "FacelessRN1.phl[662]";
 connectAttr "Head_scaleY1.o" "FacelessRN1.phl[663]";
 connectAttr "Head_scaleZ1.o" "FacelessRN1.phl[664]";
-connectAttr "FacelessRN1.phl[665]" "pairBlend12.w";
-connectAttr "FacelessRN1.phl[666]" "character1.dnsm[97]";
+connectAttr "FacelessRN1.phl[665]" "character1.dnsm[97]";
+connectAttr "FacelessRN1.phl[666]" "pairBlend12.w";
 connectAttr "character1.uv[2]" "FacelessRN1.phl[667]";
 connectAttr "Head_visibility1.o" "FacelessRN1.phl[668]";
 connectAttr "FacelessRN1.phl[669]" "set1.dsm" -na;
@@ -15092,8 +15265,8 @@ connectAttr "character1.av[37]" "FacelessRN.phl[1326]";
 connectAttr "Head_scaleX.o" "FacelessRN.phl[1327]";
 connectAttr "Head_scaleY.o" "FacelessRN.phl[1328]";
 connectAttr "Head_scaleZ.o" "FacelessRN.phl[1329]";
-connectAttr "FacelessRN.phl[1330]" "pairBlend20.w";
-connectAttr "FacelessRN.phl[1331]" "character1.dnsm[72]";
+connectAttr "FacelessRN.phl[1330]" "character1.dnsm[72]";
+connectAttr "FacelessRN.phl[1331]" "pairBlend20.w";
 connectAttr "character1.uv[1]" "FacelessRN.phl[1332]";
 connectAttr "Head_visibility.o" "FacelessRN.phl[1333]";
 connectAttr "Head_parentConstraint1_nodeState.o" "FacelessRN.phl[1334]";
