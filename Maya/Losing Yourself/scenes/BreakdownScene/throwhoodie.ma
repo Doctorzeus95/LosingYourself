@@ -1,6 +1,6 @@
 //Maya ASCII 2026 scene
 //Name: throwhoodie.ma
-//Last modified: Thu, Dec 17, 2026 04:25:41 AM
+//Last modified: Thu, Dec 17, 2026 04:48:56 AM
 //Codeset: 1252
 file -rdi 1 -ns "hoodie" -rfn "FacelessRN1" -op "v=0;" -typ "mayaAscii" "D:/Schoolwork/GAMES3660/LosingYourself/Maya/Losing Yourself//assets/Models/Characters/Faceless/Faceless.ma";
 file -rdi 2 -ns "BaseChar2" -rfn "hoodie:BaseChar2RN" -op "v=0;" -typ "mayaAscii"
@@ -24,7 +24,7 @@ fileInfo "product" "Maya 2026";
 fileInfo "version" "2026";
 fileInfo "cutIdentifier" "202510291147-60ec9eda33";
 fileInfo "osv" "Windows 11 Pro v2009 (Build: 26300)";
-fileInfo "UUID" "17C21821-47FF-41DE-B79E-F7A4CF8B9BC4";
+fileInfo "UUID" "B662D278-436D-559E-7E67-8CA3DDBAFFCB";
 createNode transform -s -n "persp";
 	rename -uid "57454DF6-4553-17B6-300A-128E73DD7479";
 	setAttr ".t" -type "double3" 301.46706503369558 69.410094797214981 77.427377176353374 ;
@@ -106,7 +106,7 @@ createNode camera -n "ShotCamShape1" -p "ShotCam1";
 	setAttr ".dgc" -type "float3" 0 0 0 ;
 	setAttr ".ai_translator" -type "string" "perspective";
 createNode fosterParent -n "FacelessRN1fosterParent1";
-	rename -uid "088E0DBE-43A3-74CC-4030-E98DA3E03643";
+	rename -uid "F2DCB9FB-4FCD-BF7F-F8FA-04864BAA3492";
 createNode parentConstraint -n "Root_parentConstraint1" -p "FacelessRN1fosterParent1";
 	rename -uid "1717A3B6-4B24-76D4-2B19-03AABD20E841";
 	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "FKWrist_LW0" -dv 1 -min 0 -at "double";
@@ -3559,7 +3559,7 @@ createNode script -n "uiConfigurationScriptNode";
 	setAttr ".st" 3;
 createNode script -n "sceneConfigurationScriptNode";
 	rename -uid "B2A33183-4A32-9348-132E-FF9092CB5B5A";
-	setAttr ".b" -type "string" "playbackOptions -min 0 -max 292 -ast 0 -aet 292 ";
+	setAttr ".b" -type "string" "playbackOptions -min 0 -max 289 -ast 0 -aet 295 ";
 	setAttr ".st" 6;
 createNode animCurveTA -n "Root_rotateX1";
 	rename -uid "45234A12-4885-EE40-F5DC-D5A51CBF2A88";
@@ -7134,8 +7134,8 @@ createNode gameFbxExporter -n "gameExporterPreset2";
 	setAttr ".eti" 2;
 	setAttr ".esi" 2;
 	setAttr ".ssn" -type "string" "";
-	setAttr ".ac[0].acn" -type "string" "hoodie";
-	setAttr ".ac[0].ace" 274;
+	setAttr ".ac[0].acn" -type "string" "faceless";
+	setAttr ".ac[0].ace" 289;
 	setAttr ".spt" 2;
 	setAttr ".ic" no;
 	setAttr ".ebm" yes;
@@ -10341,29 +10341,29 @@ createNode animCurveTA -n "IKShoulderJoint_L_rotateX";
 	rename -uid "5A127C34-4301-E835-B12F-379477EC6255";
 	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 3 ".ktv[0:2]"  21 -90.74357755784159 235 120.32942712541623
-		 275 120.32942712541623;
-	setAttr -s 3 ".kit[0:2]"  16 16 1;
-	setAttr -s 3 ".kix[2]"  1;
-	setAttr -s 3 ".kiy[2]"  0;
+	setAttr -s 4 ".ktv[0:3]"  21 -90.74357755784159 235 120.32942712541623
+		 275 120.32942712541623 289 121.24011516328437;
+	setAttr -s 4 ".kit[0:3]"  16 16 1 16;
+	setAttr -s 4 ".kix[2:3]"  1 1;
+	setAttr -s 4 ".kiy[2:3]"  0 0;
 createNode animCurveTA -n "IKShoulderJoint_L_rotateY";
 	rename -uid "A3B2B597-4C5A-5501-47F5-82A5889CADB1";
 	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 3 ".ktv[0:2]"  21 -24.650160335242543 235 1.6055837066801484
-		 275 1.6055837066801484;
-	setAttr -s 3 ".kit[0:2]"  16 16 1;
-	setAttr -s 3 ".kix[2]"  1;
-	setAttr -s 3 ".kiy[2]"  0;
+	setAttr -s 4 ".ktv[0:3]"  21 -24.650160335242543 235 1.6055837066801484
+		 275 1.6055837066801484 289 2.0148623425644008;
+	setAttr -s 4 ".kit[0:3]"  16 16 1 16;
+	setAttr -s 4 ".kix[2:3]"  1 1;
+	setAttr -s 4 ".kiy[2:3]"  0 0;
 createNode animCurveTA -n "IKShoulderJoint_L_rotateZ";
 	rename -uid "E54DB3DC-45FD-DE68-2258-63ADB40900F1";
 	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 3 ".ktv[0:2]"  21 68.888948610903057 235 150.56462848430058
-		 275 150.56462848430058;
-	setAttr -s 3 ".kit[0:2]"  16 16 1;
-	setAttr -s 3 ".kix[2]"  1;
-	setAttr -s 3 ".kiy[2]"  0;
+	setAttr -s 4 ".ktv[0:3]"  21 68.888948610903057 235 150.56462848430058
+		 275 150.56462848430058 289 150.61936259731743;
+	setAttr -s 4 ".kit[0:3]"  16 16 1 16;
+	setAttr -s 4 ".kix[2:3]"  1 1;
+	setAttr -s 4 ".kiy[2:3]"  0 0;
 createNode animCurveTA -n "IKElbowJoint_L_rotateX";
 	rename -uid "10F56366-4912-49CC-F6AA-D688F6EC8870";
 	setAttr ".tan" 5;
@@ -10431,29 +10431,29 @@ createNode animCurveTA -n "IKShoulderJoint_R_rotateX";
 	rename -uid "5D9FAB50-4FD2-507F-5530-04AA88399CA0";
 	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 3 ".ktv[0:2]"  21 25.397426606755829 235 -39.096642659472607
-		 275 -39.096642659472607;
-	setAttr -s 3 ".kit[0:2]"  16 16 1;
-	setAttr -s 3 ".kix[2]"  1;
-	setAttr -s 3 ".kiy[2]"  0;
+	setAttr -s 4 ".ktv[0:3]"  21 25.397426606755829 235 -39.096642659472607
+		 275 -39.096642659472607 289 -38.395094265089625;
+	setAttr -s 4 ".kit[0:3]"  16 16 1 16;
+	setAttr -s 4 ".kix[2:3]"  1 1;
+	setAttr -s 4 ".kiy[2:3]"  0 0;
 createNode animCurveTA -n "IKShoulderJoint_R_rotateY";
 	rename -uid "20C95301-40EB-9CC7-7FE0-6ABDAEC746CF";
 	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 3 ".ktv[0:2]"  21 -2.3053152007578959 235 -23.346193810106204
-		 275 -23.346193810106204;
-	setAttr -s 3 ".kit[0:2]"  16 16 1;
-	setAttr -s 3 ".kix[2]"  1;
-	setAttr -s 3 ".kiy[2]"  0;
+	setAttr -s 4 ".ktv[0:3]"  21 -2.3053152007578959 235 -23.346193810106204
+		 275 -23.346193810106204 289 -22.764258040893537;
+	setAttr -s 4 ".kit[0:3]"  16 16 1 16;
+	setAttr -s 4 ".kix[2:3]"  1 1;
+	setAttr -s 4 ".kiy[2:3]"  0 0;
 createNode animCurveTA -n "IKShoulderJoint_R_rotateZ";
 	rename -uid "496E3C4F-49B3-B84F-A20B-FC82AECE713E";
 	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 3 ".ktv[0:2]"  21 33.112842881583859 235 137.55791014543377
-		 275 137.55791014543377;
-	setAttr -s 3 ".kit[0:2]"  16 16 1;
-	setAttr -s 3 ".kix[2]"  1;
-	setAttr -s 3 ".kiy[2]"  0;
+	setAttr -s 4 ".ktv[0:3]"  21 33.112842881583859 235 137.55791014543377
+		 275 137.55791014543377 289 137.3515377766293;
+	setAttr -s 4 ".kit[0:3]"  16 16 1 16;
+	setAttr -s 4 ".kix[2:3]"  1 1;
+	setAttr -s 4 ".kiy[2:3]"  0 0;
 createNode animCurveTA -n "IKElbowJoint_R_rotateX";
 	rename -uid "764F8D2B-4235-3436-B8C4-BCA7804B5654";
 	setAttr ".tan" 16;
