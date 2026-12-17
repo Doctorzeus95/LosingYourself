@@ -1,6 +1,6 @@
 //Maya ASCII 2026 scene
 //Name: throwhoodie.ma
-//Last modified: Thu, Dec 17, 2026 02:30:09 AM
+//Last modified: Thu, Dec 17, 2026 03:03:15 AM
 //Codeset: 1252
 file -rdi 1 -ns "hoodie" -rfn "FacelessRN1" -op "v=0;" -typ "mayaAscii" "D:/Schoolwork/GAMES3660/LosingYourself/Maya/Losing Yourself//assets/Models/Characters/Faceless/Faceless.ma";
 file -rdi 2 -ns "BaseChar2" -rfn "hoodie:BaseChar2RN" -op "v=0;" -typ "mayaAscii"
@@ -23,7 +23,7 @@ fileInfo "product" "Maya 2026";
 fileInfo "version" "2026";
 fileInfo "cutIdentifier" "202510291147-60ec9eda33";
 fileInfo "osv" "Windows 11 Pro v2009 (Build: 26300)";
-fileInfo "UUID" "C296F173-4BF7-6E3B-885A-BAB6E471F2D5";
+fileInfo "UUID" "F9373440-4AEF-B85D-F106-4CBC91925AE2";
 createNode transform -s -n "persp";
 	rename -uid "57454DF6-4553-17B6-300A-128E73DD7479";
 	setAttr ".t" -type "double3" 891.86645574154693 714.81692581863331 118.85475318019667 ;
@@ -105,7 +105,7 @@ createNode camera -n "ShotCamShape1" -p "ShotCam1";
 	setAttr ".dgc" -type "float3" 0 0 0 ;
 	setAttr ".ai_translator" -type "string" "perspective";
 createNode fosterParent -n "FacelessRN1fosterParent1";
-	rename -uid "AB3157AA-42C4-7CEB-4BBB-C188599CE81F";
+	rename -uid "5C27F840-4B22-75E2-FA15-569A1D3D23E0";
 createNode parentConstraint -n "Root_parentConstraint1" -p "FacelessRN1fosterParent1";
 	rename -uid "1717A3B6-4B24-76D4-2B19-03AABD20E841";
 	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "FKWrist_LW0" -dv 1 -min 0 -at "double";
@@ -121,25 +121,25 @@ createNode parentConstraint -n "Root_parentConstraint1" -p "FacelessRN1fosterPar
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" -66.94442824361397 16.199039527079805 -98.799449130993366 ;
+	setAttr ".lr" -type "double3" 75.485578735977384 -45.984995087851836 -145.75641834729359 ;
 	setAttr ".rst" -type "double3" 155.83790311763968 11.447728417025047 48.864111424667193 ;
 	setAttr ".rsrr" -type "double3" 0 116.41585434419528 0 ;
 	setAttr -k on ".w0";
 createNode lightLinker -s -n "lightLinker1";
-	rename -uid "2F75FA99-42E3-6DB9-AB8C-6F8713FAB702";
+	rename -uid "79082E66-41D2-0A1A-F47F-CD95E919A8B2";
 	setAttr -s 26 ".lnk";
 	setAttr -s 26 ".slnk";
 createNode shapeEditorManager -n "shapeEditorManager";
-	rename -uid "478A2AC9-4729-7B2D-AC97-E0BE672D7FB0";
+	rename -uid "56BB31A5-4283-2473-2A55-AC9187D8199C";
 createNode poseInterpolatorManager -n "poseInterpolatorManager";
-	rename -uid "FA015C6A-49C5-7ECD-EB61-178BB38DD3E9";
+	rename -uid "AC13BA7C-4835-0C0A-A55F-07985743C299";
 createNode displayLayerManager -n "layerManager";
-	rename -uid "AA42069D-440F-7D29-2E47-0EA7FA410FEE";
+	rename -uid "E91285A8-483A-EC36-EB2D-0BA72A386617";
 createNode displayLayer -n "defaultLayer";
 	rename -uid "A1FC05C6-4BBA-C659-3568-9EBE845D68B9";
 	setAttr ".ufem" -type "stringArray" 0  ;
 createNode renderLayerManager -n "renderLayerManager";
-	rename -uid "411868ED-4012-0ED0-96E2-95B517379E7E";
+	rename -uid "3F602D31-4D4C-4A17-3119-4A854A0FE705";
 createNode renderLayer -n "defaultRenderLayer";
 	rename -uid "A28F0ACB-41C3-3060-6BFE-DD9A117CE3CB";
 	setAttr ".g" yes;
@@ -1079,11 +1079,13 @@ createNode reference -n "FacelessRN1";
 		"FacelessRN1" 0
 		"Faceless1:BaseChar2RN" 0
 		"hoodie:BaseChar2RN" 0
-		"FacelessRN1" 9
+		"FacelessRN1" 10
 		2 "|hoodie:Faceless" "visibility" " 1"
 		2 "|hoodie:BaseChar2RNfosterParent1|hoodie:Shirt|hoodie:ShirtShape" "visibility" 
 		" -k 0 1"
 		2 "|hoodie:BaseChar2RNfosterParent1|hoodie:Hoodie" "visibility" " 1"
+		2 "|hoodie:BaseChar2RNfosterParent1|hoodie:Hoodie|hoodie:HoodieShape" "visibility" 
+		" -k 0"
 		2 "hoodie:groupParts1" "inputRemoveComponent" " -type \"componentList\" 1 \"f[580:963]\""
 		
 		2 "hoodie:groupParts1" "groupId" " 359"
@@ -1618,15 +1620,6 @@ createNode reference -n "FacelessRN1";
 		"blendIKWristJointR" " -k 1 0"
 		2 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Spine|hoodie:BaseChar2:WaistUpper|hoodie:BaseChar2:Spine1|hoodie:BaseChar2:SpineShoulders|hoodie:BaseChar2:IKArm_L|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKShoulderJoint_L|hoodie:BaseChar2:IKElbowJoint_L|hoodie:BaseChar2:effector2" 
 		"blendIKWristJointL" " -k 1 0"
-		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Spine|hoodie:BaseChar2:WaistUpper|hoodie:BaseChar2:Spine1|hoodie:BaseChar2:SpineShoulders|hoodie:BaseChar2:Head|hoodie:BaseChar2:Head_parentConstraint1.constraintTranslateX" 
-		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Spine|hoodie:BaseChar2:WaistUpper|hoodie:BaseChar2:Spine1|hoodie:BaseChar2:SpineShoulders|hoodie:BaseChar2:Head.translateX" 
-		""
-		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Spine|hoodie:BaseChar2:WaistUpper|hoodie:BaseChar2:Spine1|hoodie:BaseChar2:SpineShoulders|hoodie:BaseChar2:Head|hoodie:BaseChar2:Head_parentConstraint1.constraintTranslateY" 
-		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Spine|hoodie:BaseChar2:WaistUpper|hoodie:BaseChar2:Spine1|hoodie:BaseChar2:SpineShoulders|hoodie:BaseChar2:Head.translateY" 
-		""
-		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Spine|hoodie:BaseChar2:WaistUpper|hoodie:BaseChar2:Spine1|hoodie:BaseChar2:SpineShoulders|hoodie:BaseChar2:Head|hoodie:BaseChar2:Head_parentConstraint1.constraintTranslateZ" 
-		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Spine|hoodie:BaseChar2:WaistUpper|hoodie:BaseChar2:Spine1|hoodie:BaseChar2:SpineShoulders|hoodie:BaseChar2:Head.translateZ" 
-		""
 		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_R|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_R|hoodie:BaseChar2:IKKneeJoint_R|hoodie:BaseChar2:IKAnkleJoint_R.translateX" 
 		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_R|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_R|hoodie:BaseChar2:IKKneeJoint_R|hoodie:BaseChar2:effector4.translateX" 
 		""
@@ -1635,15 +1628,6 @@ createNode reference -n "FacelessRN1";
 		""
 		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_R|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_R|hoodie:BaseChar2:IKKneeJoint_R|hoodie:BaseChar2:IKAnkleJoint_R.translateZ" 
 		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_R|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_R|hoodie:BaseChar2:IKKneeJoint_R|hoodie:BaseChar2:effector4.translateZ" 
-		""
-		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_L|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_L|hoodie:BaseChar2:IKKneeJoint_L|hoodie:BaseChar2:IKAnkleJoint_L|hoodie:BaseChar2:IKAnkleJoint_L_orientConstraint1.constraintRotateX" 
-		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_L|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_L|hoodie:BaseChar2:IKKneeJoint_L|hoodie:BaseChar2:IKAnkleJoint_L.rotateX" 
-		""
-		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_L|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_L|hoodie:BaseChar2:IKKneeJoint_L|hoodie:BaseChar2:IKAnkleJoint_L|hoodie:BaseChar2:IKAnkleJoint_L_orientConstraint1.constraintRotateY" 
-		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_L|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_L|hoodie:BaseChar2:IKKneeJoint_L|hoodie:BaseChar2:IKAnkleJoint_L.rotateY" 
-		""
-		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_L|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_L|hoodie:BaseChar2:IKKneeJoint_L|hoodie:BaseChar2:IKAnkleJoint_L|hoodie:BaseChar2:IKAnkleJoint_L_orientConstraint1.constraintRotateZ" 
-		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_L|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_L|hoodie:BaseChar2:IKKneeJoint_L|hoodie:BaseChar2:IKAnkleJoint_L.rotateZ" 
 		""
 		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Spine|hoodie:BaseChar2:WaistUpper|hoodie:BaseChar2:Spine1|hoodie:BaseChar2:SpineShoulders|hoodie:BaseChar2:IKArm_L|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKShoulderJoint_L|hoodie:BaseChar2:IKElbowJoint_L|hoodie:BaseChar2:IKWristJoint_L.translateX" 
 		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Spine|hoodie:BaseChar2:WaistUpper|hoodie:BaseChar2:Spine1|hoodie:BaseChar2:SpineShoulders|hoodie:BaseChar2:IKArm_L|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKShoulderJoint_L|hoodie:BaseChar2:IKElbowJoint_L|hoodie:BaseChar2:effector2.translateX" 
@@ -1654,14 +1638,32 @@ createNode reference -n "FacelessRN1";
 		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Spine|hoodie:BaseChar2:WaistUpper|hoodie:BaseChar2:Spine1|hoodie:BaseChar2:SpineShoulders|hoodie:BaseChar2:IKArm_L|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKShoulderJoint_L|hoodie:BaseChar2:IKElbowJoint_L|hoodie:BaseChar2:IKWristJoint_L.translateZ" 
 		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Spine|hoodie:BaseChar2:WaistUpper|hoodie:BaseChar2:Spine1|hoodie:BaseChar2:SpineShoulders|hoodie:BaseChar2:IKArm_L|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKShoulderJoint_L|hoodie:BaseChar2:IKElbowJoint_L|hoodie:BaseChar2:effector2.translateZ" 
 		""
-		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_R|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_R|hoodie:BaseChar2:IKKneeJoint_R|hoodie:BaseChar2:IKAnkleJoint_R|hoodie:BaseChar2:IKAnkleJoint_R_orientConstraint1.constraintRotateX" 
-		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_R|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_R|hoodie:BaseChar2:IKKneeJoint_R|hoodie:BaseChar2:IKAnkleJoint_R.rotateX" 
+		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Spine|hoodie:BaseChar2:WaistUpper|hoodie:BaseChar2:Spine1|hoodie:BaseChar2:SpineShoulders|hoodie:BaseChar2:Head|hoodie:BaseChar2:Head_parentConstraint1.constraintTranslateX" 
+		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Spine|hoodie:BaseChar2:WaistUpper|hoodie:BaseChar2:Spine1|hoodie:BaseChar2:SpineShoulders|hoodie:BaseChar2:Head.translateX" 
 		""
-		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_R|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_R|hoodie:BaseChar2:IKKneeJoint_R|hoodie:BaseChar2:IKAnkleJoint_R|hoodie:BaseChar2:IKAnkleJoint_R_orientConstraint1.constraintRotateY" 
-		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_R|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_R|hoodie:BaseChar2:IKKneeJoint_R|hoodie:BaseChar2:IKAnkleJoint_R.rotateY" 
+		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Spine|hoodie:BaseChar2:WaistUpper|hoodie:BaseChar2:Spine1|hoodie:BaseChar2:SpineShoulders|hoodie:BaseChar2:Head|hoodie:BaseChar2:Head_parentConstraint1.constraintTranslateY" 
+		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Spine|hoodie:BaseChar2:WaistUpper|hoodie:BaseChar2:Spine1|hoodie:BaseChar2:SpineShoulders|hoodie:BaseChar2:Head.translateY" 
 		""
-		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_R|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_R|hoodie:BaseChar2:IKKneeJoint_R|hoodie:BaseChar2:IKAnkleJoint_R|hoodie:BaseChar2:IKAnkleJoint_R_orientConstraint1.constraintRotateZ" 
-		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_R|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_R|hoodie:BaseChar2:IKKneeJoint_R|hoodie:BaseChar2:IKAnkleJoint_R.rotateZ" 
+		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Spine|hoodie:BaseChar2:WaistUpper|hoodie:BaseChar2:Spine1|hoodie:BaseChar2:SpineShoulders|hoodie:BaseChar2:Head|hoodie:BaseChar2:Head_parentConstraint1.constraintTranslateZ" 
+		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Spine|hoodie:BaseChar2:WaistUpper|hoodie:BaseChar2:Spine1|hoodie:BaseChar2:SpineShoulders|hoodie:BaseChar2:Head.translateZ" 
+		""
+		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_L|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_L|hoodie:BaseChar2:IKKneeJoint_L|hoodie:BaseChar2:IKAnkleJoint_L.translateX" 
+		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_L|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_L|hoodie:BaseChar2:IKKneeJoint_L|hoodie:BaseChar2:effector3.translateX" 
+		""
+		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_L|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_L|hoodie:BaseChar2:IKKneeJoint_L|hoodie:BaseChar2:IKAnkleJoint_L.translateY" 
+		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_L|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_L|hoodie:BaseChar2:IKKneeJoint_L|hoodie:BaseChar2:effector3.translateY" 
+		""
+		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_L|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_L|hoodie:BaseChar2:IKKneeJoint_L|hoodie:BaseChar2:IKAnkleJoint_L.translateZ" 
+		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_L|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_L|hoodie:BaseChar2:IKKneeJoint_L|hoodie:BaseChar2:effector3.translateZ" 
+		""
+		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_L|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_L|hoodie:BaseChar2:IKKneeJoint_L|hoodie:BaseChar2:IKAnkleJoint_L|hoodie:BaseChar2:IKAnkleJoint_L_orientConstraint1.constraintRotateX" 
+		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_L|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_L|hoodie:BaseChar2:IKKneeJoint_L|hoodie:BaseChar2:IKAnkleJoint_L.rotateX" 
+		""
+		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_L|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_L|hoodie:BaseChar2:IKKneeJoint_L|hoodie:BaseChar2:IKAnkleJoint_L|hoodie:BaseChar2:IKAnkleJoint_L_orientConstraint1.constraintRotateY" 
+		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_L|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_L|hoodie:BaseChar2:IKKneeJoint_L|hoodie:BaseChar2:IKAnkleJoint_L.rotateY" 
+		""
+		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_L|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_L|hoodie:BaseChar2:IKKneeJoint_L|hoodie:BaseChar2:IKAnkleJoint_L|hoodie:BaseChar2:IKAnkleJoint_L_orientConstraint1.constraintRotateZ" 
+		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_L|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_L|hoodie:BaseChar2:IKKneeJoint_L|hoodie:BaseChar2:IKAnkleJoint_L.rotateZ" 
 		""
 		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Spine|hoodie:BaseChar2:WaistUpper|hoodie:BaseChar2:Spine1|hoodie:BaseChar2:SpineShoulders|hoodie:BaseChar2:IKArm_R|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKShoulderJoint_R|hoodie:BaseChar2:IKElbowJoint_R|hoodie:BaseChar2:IKWristJoint_R.translateX" 
 		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Spine|hoodie:BaseChar2:WaistUpper|hoodie:BaseChar2:Spine1|hoodie:BaseChar2:SpineShoulders|hoodie:BaseChar2:IKArm_R|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKShoulderJoint_R|hoodie:BaseChar2:IKElbowJoint_R|hoodie:BaseChar2:effector1.translateX" 
@@ -1672,14 +1674,14 @@ createNode reference -n "FacelessRN1";
 		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Spine|hoodie:BaseChar2:WaistUpper|hoodie:BaseChar2:Spine1|hoodie:BaseChar2:SpineShoulders|hoodie:BaseChar2:IKArm_R|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKShoulderJoint_R|hoodie:BaseChar2:IKElbowJoint_R|hoodie:BaseChar2:IKWristJoint_R.translateZ" 
 		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Spine|hoodie:BaseChar2:WaistUpper|hoodie:BaseChar2:Spine1|hoodie:BaseChar2:SpineShoulders|hoodie:BaseChar2:IKArm_R|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKShoulderJoint_R|hoodie:BaseChar2:IKElbowJoint_R|hoodie:BaseChar2:effector1.translateZ" 
 		""
-		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_L|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_L|hoodie:BaseChar2:IKKneeJoint_L|hoodie:BaseChar2:IKAnkleJoint_L.translateX" 
-		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_L|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_L|hoodie:BaseChar2:IKKneeJoint_L|hoodie:BaseChar2:effector3.translateX" 
+		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_R|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_R|hoodie:BaseChar2:IKKneeJoint_R|hoodie:BaseChar2:IKAnkleJoint_R|hoodie:BaseChar2:IKAnkleJoint_R_orientConstraint1.constraintRotateX" 
+		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_R|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_R|hoodie:BaseChar2:IKKneeJoint_R|hoodie:BaseChar2:IKAnkleJoint_R.rotateX" 
 		""
-		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_L|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_L|hoodie:BaseChar2:IKKneeJoint_L|hoodie:BaseChar2:IKAnkleJoint_L.translateY" 
-		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_L|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_L|hoodie:BaseChar2:IKKneeJoint_L|hoodie:BaseChar2:effector3.translateY" 
+		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_R|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_R|hoodie:BaseChar2:IKKneeJoint_R|hoodie:BaseChar2:IKAnkleJoint_R|hoodie:BaseChar2:IKAnkleJoint_R_orientConstraint1.constraintRotateY" 
+		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_R|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_R|hoodie:BaseChar2:IKKneeJoint_R|hoodie:BaseChar2:IKAnkleJoint_R.rotateY" 
 		""
-		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_L|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_L|hoodie:BaseChar2:IKKneeJoint_L|hoodie:BaseChar2:IKAnkleJoint_L.translateZ" 
-		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_L|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_L|hoodie:BaseChar2:IKKneeJoint_L|hoodie:BaseChar2:effector3.translateZ" 
+		3 "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_R|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_R|hoodie:BaseChar2:IKKneeJoint_R|hoodie:BaseChar2:IKAnkleJoint_R|hoodie:BaseChar2:IKAnkleJoint_R_orientConstraint1.constraintRotateZ" 
+		"|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig|hoodie:BaseChar2:Root|hoodie:BaseChar2:Core|hoodie:BaseChar2:Hips|hoodie:BaseChar2:IKLeg_R|hoodie:BaseChar2:Joints|hoodie:BaseChar2:IKHipJoint_R|hoodie:BaseChar2:IKKneeJoint_R|hoodie:BaseChar2:IKAnkleJoint_R.rotateZ" 
 		""
 		5 3 "FacelessRN1" "|hoodie:Faceless|hoodie:BaseChar2:CharacterBase|hoodie:BaseChar2:Rig.instObjGroups" 
 		"FacelessRN1.placeHolderList[1]" ""
@@ -4195,7 +4197,7 @@ createNode animCurveTA -n "IKShoulderJoint_R_rotateY1";
 	rename -uid "E6790669-4F76-B302-AD1D-1193A39E69A5";
 	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  21 1.6751539781943487 235 23.014365555641493;
+	setAttr -s 2 ".ktv[0:1]"  21 1.6751539781943487 235 23.014365555641497;
 	setAttr -s 2 ".kit[0:1]"  2 16;
 createNode animCurveTA -n "IKShoulderJoint_R_rotateZ1";
 	rename -uid "726F9298-4E06-EBA8-DA0A-D5AED1B9C273";
@@ -7909,20 +7911,22 @@ createNode reference -n "FacelessRN";
 	setAttr ".phl[1557]" 0;
 	setAttr ".ed" -type "dataReferenceEdits" 
 		"FacelessRN"
+		"FacelessRN" 0
 		"Faceless:BaseChar2RN" 1
 		5 3 "FacelessRN" "Faceless:BaseChar2:lambert2.message" "FacelessRN.placeHolderList[778]" 
 		""
-		"FacelessRN" 0
-		"FacelessRN" 6
+		"FacelessRN" 7
+		2 "|Faceless:BaseChar2RNfosterParent1|Faceless:Hoodie|Faceless:HoodieShape" 
+		"visibility" " -k 0"
 		2 "Faceless:groupParts1" "inputRemoveComponent" " -type \"componentList\" 1 \"f[580:963]\""
 		
 		2 "Faceless:groupParts1" "groupId" " 377"
+		3 "Faceless:groupId1.message" ":defaultLastHiddenSet.groupNodes" "-na"
+		3 "Faceless:groupId1.groupId" "Faceless:groupParts1.groupId" ""
 		3 "Faceless:groupId1.groupId" "|Faceless:BaseChar2RNfosterParent1|Faceless:BodyMeshSmol|Faceless:BodyMeshSmolShape.instObjGroups.objectGroups[4].objectGroupId" 
 		""
 		3 "|Faceless:BaseChar2RNfosterParent1|Faceless:BodyMeshSmol|Faceless:BodyMeshSmolShape.instObjGroups.objectGroups[4]" 
 		":defaultLastHiddenSet.dagSetMembers" "-na"
-		3 "Faceless:groupId1.groupId" "Faceless:groupParts1.groupId" ""
-		3 "Faceless:groupId1.message" ":defaultLastHiddenSet.groupNodes" "-na"
 		"Faceless:BaseChar2RN" 844
 		1 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_L|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_L|Faceless:BaseChar2:IKKneeJoint_L|Faceless:BaseChar2:IKAnkleJoint_L" 
 		"blendOrient1" "blendOrient1" " -ci 1 -k 1 -dv 1 -smn 0 -smx 1 -at \"double\""
@@ -8016,15 +8020,6 @@ createNode reference -n "FacelessRN";
 		
 		2 "Faceless:BaseChar2:file1" "viewNameUsed" " 0"
 		2 "Faceless:BaseChar2:file1" "viewNameStr" " -type \"string\" \"<N/A>\""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_R|Faceless:BaseChar2:IKKneeJoint_R|Faceless:BaseChar2:IKAnkleJoint_R.translateX" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_R|Faceless:BaseChar2:IKKneeJoint_R|Faceless:BaseChar2:effector4.translateX" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_R|Faceless:BaseChar2:IKKneeJoint_R|Faceless:BaseChar2:IKAnkleJoint_R.translateY" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_R|Faceless:BaseChar2:IKKneeJoint_R|Faceless:BaseChar2:effector4.translateY" 
-		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_R|Faceless:BaseChar2:IKKneeJoint_R|Faceless:BaseChar2:IKAnkleJoint_R.translateZ" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_R|Faceless:BaseChar2:IKKneeJoint_R|Faceless:BaseChar2:effector4.translateZ" 
-		""
 		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:IKArm_L|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKShoulderJoint_L|Faceless:BaseChar2:IKElbowJoint_L|Faceless:BaseChar2:IKWristJoint_L.translateX" 
 		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:IKArm_L|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKShoulderJoint_L|Faceless:BaseChar2:IKElbowJoint_L|Faceless:BaseChar2:effector2.translateX" 
 		""
@@ -8052,6 +8047,15 @@ createNode reference -n "FacelessRN";
 		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_L|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_L|Faceless:BaseChar2:IKKneeJoint_L|Faceless:BaseChar2:IKAnkleJoint_L|Faceless:BaseChar2:IKAnkleJoint_L_orientConstraint1.constraintRotateZ" 
 		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_L|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_L|Faceless:BaseChar2:IKKneeJoint_L|Faceless:BaseChar2:IKAnkleJoint_L.rotateZ" 
 		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:IKArm_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKShoulderJoint_R|Faceless:BaseChar2:IKElbowJoint_R|Faceless:BaseChar2:IKWristJoint_R.translateX" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:IKArm_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKShoulderJoint_R|Faceless:BaseChar2:IKElbowJoint_R|Faceless:BaseChar2:effector1.translateX" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:IKArm_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKShoulderJoint_R|Faceless:BaseChar2:IKElbowJoint_R|Faceless:BaseChar2:IKWristJoint_R.translateY" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:IKArm_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKShoulderJoint_R|Faceless:BaseChar2:IKElbowJoint_R|Faceless:BaseChar2:effector1.translateY" 
+		""
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:IKArm_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKShoulderJoint_R|Faceless:BaseChar2:IKElbowJoint_R|Faceless:BaseChar2:IKWristJoint_R.translateZ" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:IKArm_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKShoulderJoint_R|Faceless:BaseChar2:IKElbowJoint_R|Faceless:BaseChar2:effector1.translateZ" 
+		""
 		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:Head|Faceless:BaseChar2:Head_parentConstraint1.constraintTranslateX" 
 		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:Head.translateX" 
 		""
@@ -8061,14 +8065,14 @@ createNode reference -n "FacelessRN";
 		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:Head|Faceless:BaseChar2:Head_parentConstraint1.constraintTranslateZ" 
 		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:Head.translateZ" 
 		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:IKArm_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKShoulderJoint_R|Faceless:BaseChar2:IKElbowJoint_R|Faceless:BaseChar2:IKWristJoint_R.translateX" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:IKArm_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKShoulderJoint_R|Faceless:BaseChar2:IKElbowJoint_R|Faceless:BaseChar2:effector1.translateX" 
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_R|Faceless:BaseChar2:IKKneeJoint_R|Faceless:BaseChar2:IKAnkleJoint_R.translateX" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_R|Faceless:BaseChar2:IKKneeJoint_R|Faceless:BaseChar2:effector4.translateX" 
 		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:IKArm_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKShoulderJoint_R|Faceless:BaseChar2:IKElbowJoint_R|Faceless:BaseChar2:IKWristJoint_R.translateY" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:IKArm_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKShoulderJoint_R|Faceless:BaseChar2:IKElbowJoint_R|Faceless:BaseChar2:effector1.translateY" 
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_R|Faceless:BaseChar2:IKKneeJoint_R|Faceless:BaseChar2:IKAnkleJoint_R.translateY" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_R|Faceless:BaseChar2:IKKneeJoint_R|Faceless:BaseChar2:effector4.translateY" 
 		""
-		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:IKArm_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKShoulderJoint_R|Faceless:BaseChar2:IKElbowJoint_R|Faceless:BaseChar2:IKWristJoint_R.translateZ" 
-		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Spine|Faceless:BaseChar2:WaistUpper|Faceless:BaseChar2:Spine1|Faceless:BaseChar2:SpineShoulders|Faceless:BaseChar2:IKArm_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKShoulderJoint_R|Faceless:BaseChar2:IKElbowJoint_R|Faceless:BaseChar2:effector1.translateZ" 
+		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_R|Faceless:BaseChar2:IKKneeJoint_R|Faceless:BaseChar2:IKAnkleJoint_R.translateZ" 
+		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_R|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_R|Faceless:BaseChar2:IKKneeJoint_R|Faceless:BaseChar2:effector4.translateZ" 
 		""
 		3 "|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_L|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_L|Faceless:BaseChar2:IKKneeJoint_L|Faceless:BaseChar2:IKAnkleJoint_L.translateX" 
 		"|Faceless:Faceless|Faceless:BaseChar2:CharacterBase|Faceless:BaseChar2:Rig|Faceless:BaseChar2:Root|Faceless:BaseChar2:Core|Faceless:BaseChar2:Hips|Faceless:BaseChar2:IKLeg_L|Faceless:BaseChar2:Joints|Faceless:BaseChar2:IKHipJoint_L|Faceless:BaseChar2:IKKneeJoint_L|Faceless:BaseChar2:effector3.translateX" 
@@ -9955,7 +9959,7 @@ createNode animCurveTA -n "IKKneeJoint_R_rotateY";
 	rename -uid "A188618A-4ED5-8144-74DF-1D9908C48C44";
 	setAttr ".tan" 16;
 	setAttr ".wgt" no;
-	setAttr -s 2 ".ktv[0:1]"  21 0.58114530214774274 235 0.56545932814914446;
+	setAttr -s 2 ".ktv[0:1]"  21 0.58114530214774274 235 0.56545932814914457;
 	setAttr -s 2 ".kot[0:1]"  5 5;
 createNode animCurveTA -n "IKKneeJoint_R_rotateZ";
 	rename -uid "3E1734ED-4271-1D47-B8D7-A4A577BC071A";
@@ -13525,8 +13529,8 @@ createNode nodeGraphEditorInfo -n "MayaNodeEditorSavedTabsInfo";
 	setAttr ".tgi[0].vl" -type "double2" -938.69043889026955 -223.21427684454727 ;
 	setAttr ".tgi[0].vh" -type "double2" 941.0713911766112 220.83332455820545 ;
 select -ne :time1;
-	setAttr ".o" 235;
-	setAttr ".unw" 235;
+	setAttr ".o" -3;
+	setAttr ".unw" -3;
 select -ne :hardwareRenderingGlobals;
 	setAttr ".otfna" -type "stringArray" 22 "NURBS Curves" "NURBS Surfaces" "Polygons" "Subdiv Surface" "Particles" "Particle Instance" "Fluids" "Strokes" "Image Planes" "UI" "Lights" "Cameras" "Locators" "Joints" "IK Handles" "Deformers" "Motion Trails" "Components" "Hair Systems" "Follicles" "Misc. UI" "Ornaments"  ;
 	setAttr ".otfva" -type "Int32Array" 22 0 1 1 1 1 1
@@ -13586,7 +13590,7 @@ select -ne :hardwareRenderGlobals;
 	setAttr ".btrs" 512;
 select -ne :characterPartition;
 select -ne :ikSystem;
-	setAttr -s 5 ".sol";
+	setAttr -s 2 ".sol";
 connectAttr "FacelessRN1.phl[1]" "set1.dsm" -na;
 connectAttr "FacelessRN1.phl[2]" "character1.dnsm[324]";
 connectAttr "pairBlend15.otx" "FacelessRN1.phl[3]";
@@ -13607,8 +13611,8 @@ connectAttr "FacelessRN1.phl[17]" "Root_parentConstraint1.cro";
 connectAttr "Root_scaleX1.o" "FacelessRN1.phl[18]";
 connectAttr "Root_scaleY1.o" "FacelessRN1.phl[19]";
 connectAttr "Root_scaleZ1.o" "FacelessRN1.phl[20]";
-connectAttr "FacelessRN1.phl[21]" "pairBlend15.w";
-connectAttr "FacelessRN1.phl[22]" "character1.dnsm[318]";
+connectAttr "FacelessRN1.phl[21]" "character1.dnsm[318]";
+connectAttr "FacelessRN1.phl[22]" "pairBlend15.w";
 connectAttr "character1.uv[15]" "FacelessRN1.phl[23]";
 connectAttr "Root_visibility1.o" "FacelessRN1.phl[24]";
 connectAttr "FacelessRN1.phl[25]" "Root_parentConstraint1.cpim";
@@ -14271,8 +14275,8 @@ connectAttr "character1.av[49]" "FacelessRN1.phl[661]";
 connectAttr "Head_scaleX1.o" "FacelessRN1.phl[662]";
 connectAttr "Head_scaleY1.o" "FacelessRN1.phl[663]";
 connectAttr "Head_scaleZ1.o" "FacelessRN1.phl[664]";
-connectAttr "FacelessRN1.phl[665]" "character1.dnsm[97]";
-connectAttr "FacelessRN1.phl[666]" "pairBlend12.w";
+connectAttr "FacelessRN1.phl[665]" "pairBlend12.w";
+connectAttr "FacelessRN1.phl[666]" "character1.dnsm[97]";
 connectAttr "character1.uv[2]" "FacelessRN1.phl[667]";
 connectAttr "Head_visibility1.o" "FacelessRN1.phl[668]";
 connectAttr "FacelessRN1.phl[669]" "set1.dsm" -na;
@@ -15088,8 +15092,8 @@ connectAttr "character1.av[37]" "FacelessRN.phl[1326]";
 connectAttr "Head_scaleX.o" "FacelessRN.phl[1327]";
 connectAttr "Head_scaleY.o" "FacelessRN.phl[1328]";
 connectAttr "Head_scaleZ.o" "FacelessRN.phl[1329]";
-connectAttr "FacelessRN.phl[1330]" "character1.dnsm[72]";
-connectAttr "FacelessRN.phl[1331]" "pairBlend20.w";
+connectAttr "FacelessRN.phl[1330]" "pairBlend20.w";
+connectAttr "FacelessRN.phl[1331]" "character1.dnsm[72]";
 connectAttr "character1.uv[1]" "FacelessRN.phl[1332]";
 connectAttr "Head_visibility.o" "FacelessRN.phl[1333]";
 connectAttr "Head_parentConstraint1_nodeState.o" "FacelessRN.phl[1334]";
