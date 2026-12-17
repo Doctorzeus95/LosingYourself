@@ -1,6 +1,6 @@
 //Maya ASCII 2026 scene
 //Name: AnimationScene.ma
-//Last modified: Wed, Dec 16, 2026 10:11:40 PM
+//Last modified: Wed, Dec 16, 2026 10:14:03 PM
 //Codeset: 1252
 file -rdi 1 -ns "LecHall" -rfn "LecHallRN" -op "v=0;" -typ "mayaAscii" "C:/Users/andyj/OneDrive/Documents/GitHub/LosingYourself/Maya/Losing Yourself//scenes/LectureHall/LecHall.ma";
 file -rdi 1 -ns "Faceless" -rfn "FacelessRN" -op "v=0;" -typ "mayaAscii" "C:/Users/andyj/OneDrive/Documents/GitHub/LosingYourself/Maya/Losing Yourself//assets/Models/Characters/Faceless/Faceless.ma";
@@ -23,12 +23,12 @@ fileInfo "product" "Maya 2026";
 fileInfo "version" "2026";
 fileInfo "cutIdentifier" "202510291147-60ec9eda33";
 fileInfo "osv" "Windows 11 Pro v2009 (Build: 26300)";
-fileInfo "UUID" "BFAC8F28-4471-B045-4796-52868D9A6E5A";
+fileInfo "UUID" "1051DC1C-4F7E-F757-409B-E1B7CA969220";
 fileInfo "exportedFrom" "C:/Users/andyj/OneDrive/Documents/GitHub/LosingYourself/Maya/Losing Yourself/scenes/LectureHall/AnimationScene/AnimationScene.ma";
 createNode transform -s -n "persp";
 	rename -uid "D01DCBFD-401F-EC67-3D36-E8BF56C6A671";
 	setAttr ".v" no;
-	setAttr ".t" -type "double3" 184.15947547773388 497.61297185537347 221.55118989614351 ;
+	setAttr ".t" -type "double3" 682.11518080168742 802.49595262018465 727.22668174005071 ;
 	setAttr ".r" -type "double3" -23.248212047841601 -2835.4407021870497 2.2318909292597975e-15 ;
 	setAttr ".rp" -type "double3" 0 2.8421709430404007e-14 0 ;
 	setAttr ".rpt" -type "double3" -4.3940343089391621e-15 1.1723497499142998e-14 -2.0828399049646231e-14 ;
@@ -38,7 +38,7 @@ createNode camera -s -n "perspShape" -p "persp";
 	setAttr ".rnd" no;
 	setAttr ".fl" 34.999999999999979;
 	setAttr ".fcp" 100000;
-	setAttr ".coi" 991.92109603799952;
+	setAttr ".coi" 1764.3336926962165;
 	setAttr ".imn" -type "string" "persp";
 	setAttr ".den" -type "string" "persp_depth";
 	setAttr ".man" -type "string" "persp_mask";
